@@ -1,0 +1,805 @@
+# Locked values — see DECISIONS.md. Agents: extend, don't change locked values.
+models:                       # both run the full design; select with --model A|B
+  A:
+    provider: gemini
+    name: gemini-3.5-flash-lite   # confirm exact API id
+    knowledge_cutoff: 2026-03     # model card (some domains 2025-01)
+    pricing_per_million_usd:
+      input: 0.30
+      cached_input: 0.03
+      output: 2.50               # includes thinking tokens
+  B:
+    provider: openai
+    name: gpt-5.6-luna
+    knowledge_cutoff: 2026-02-16
+    pricing_per_million_usd:
+      input: 0.20
+      cached_input: 0.02
+      output: 1.20               # includes reasoning tokens
+generation:                   # identical for both models
+  prompt_version: v4          # v3 plus the locked false-premise definition
+  thinking_level: low         # locked for both models
+  temperature: null           # provider default (1.0), do not send
+  max_output_tokens: 1024     # 256 let reasoning consume the answer budget
+  save_thought_summaries: true
+  truncation_retries: 1       # retries of a truncated answer (attempt is in the cache key)
+runs:
+  n_repeats_test: 5
+  n_repeats_dev: 1
+split:
+  dev_frac: 0.30
+  dev_check_frac_of_dev: 0.33
+  seed: 42
+  # constrained rerandomization: seeds seed … seed+n_candidates-1.
+  n_candidates: 1000
+  dev_frac_tolerance: 0.02          # dev = 30 % ± 2 pp
+  dev_check_tolerance: 0.03         # dev-check = 1/3 of dev ± 3 pp
+  test_temporal_tolerance: 0.03     # test temporal share = overall ± 3 pp
+  rt_large_label_min_questions: 10  # labels with ≥ 10 questions …
+  rt_large_label_min_dev_tune: 3    # … need ≥ 3 in dev-tune
+  rt_small_label_min_dev: 1         # smaller labels need ≥ 1 in dev
+  subdomain_min_questions: 5        # sub-domains below this are pooled as Other
+  min_dev_per_subdomain: 1          # every raw sub-domain has ≥ 1 question in dev
+  # dev-internal rerandomization: seeds inner_seed … inner_seed+n_inner_candidates-1.
+  inner_seed: 42
+  n_inner_candidates: 10000
+  inner_rt_min_dev_check: 1         # RT labels with ≥ 10 questions: ≥ 1 in dev-check (≥ 3 in dev-tune as above)
+benchmark:
+  schema_version: 1
+scoring:                      # Deterministic rules; tune/validate on dev only
+  numeric_relative_tolerance: 0.000001
+  numeric_absolute_tolerance: 0.000000001
+  # numeric answer outside the tolerance of gold and every alias but within ±x (relative)
+  # of one of them -> MANUAL "near accepted value". null = off; per question via the match
+  # rule argument, e.g. `tol_abs:0.02;manual_band_rel=0.05`.
+  manual_band_rel: null
+  abstain_phrases: [insufficient evidence, not enough evidence]
+  yes_values: ['yes', 'true']
+  no_values: ['no', 'false']
+  false_premise_rejection_prefixes: [none, neither, false premise, 'false premise:', the premise is false]
+  # (B): no prefix but one of these anywhere in the answer -> MANUAL ("possible rejection without prefix")
+  false_premise_rejection_patterns: [has no, have no, there is no, there are no, never, does not exist,
+    do not exist, no such, not a, is not, did not, no spacecraft, no one, nobody, none]
+  empty_set_phrases: [none, no planets, no rovers, empty]
+  threshold_ge_phrases: [at least, more than, over]
+  threshold_gt_phrases: [more than, over]
+  contradiction_pairs: {later: earlier, yes: no, before: after, more: less, true: false}
+  count_units: [moon, moons, planet, planets, object, objects, ring, rings, satellite, satellites,  # additions: domain count nouns
+    asteroid, asteroids, exoplanet, exoplanets, constellation, constellations, star, stars, galaxy, galaxies,
+    mission, missions, source, sources, dwarf planet, dwarf planets]
+  yes_no_precedes_manual: true   # Yes/No gold scored mechanically even under a row-level `manual` rule
+  number_multipliers:
+    thousand: 1000
+    million: 1000000
+    billion: 1000000000
+  unit_definitions:
+    m:
+      dimension: length
+      to_base: 1
+      aliases: [meter, meters, metre, metres]
+    km:
+      dimension: length
+      to_base: 1000
+      aliases: [kilometer, kilometers, kilometre, kilometres]
+    au:
+      dimension: length
+      to_base: 149597870700
+      aliases: [astronomical unit, astronomical units]
+    s:
+      dimension: time
+      to_base: 1
+      aliases: [second, seconds]
+    min:
+      dimension: time
+      to_base: 60
+      aliases: [minute, minutes]
+    h:
+      dimension: time
+      to_base: 3600
+      aliases: [hour, hours]
+    day:
+      dimension: time
+      to_base: 86400
+      aliases: [days]
+    year:
+      dimension: time
+      to_base: 31557600
+      aliases: [years, yr, yrs]
+    kg:
+      dimension: mass
+      to_base: 1
+      aliases: [kilogram, kilograms]
+    percent:
+      dimension: ratio
+      to_base: 0.01
+      aliases: ['%']
+    gauss:
+      dimension: magnetic_field
+      to_base: 1
+      aliases: [G]
+analysis:                     # docs/analysis_plan.md (proposal §7.5, §8)
+  models: [A, B]              # each model analysed separately; one Holm family over both
+  rq12_tcond: T0              # RQ1/RQ2 use the S2/S3 runs at T0
+  temporal_conditions: [T0, T1, T2]
+  alpha: 0.05                 # Holm-Bonferroni family of 18 comparisons
+  ci_level: 0.95              # Wilson CI and paired-difference CI
+  audit_fraction: 0.15        # Stratified AUTO audit (ceil per stratum, >= 1 each); up to 1.0 = all AUTO pairs
+  agreement_warning_below: 0.95   # warn when audit agreement is below this
+  audit_seed: 42
+budget:
+  soft_warning_usd: 20        # report when crossed; do not stop required runs
+model_check:
+  questions: data/model_check_questions.json
+  n_questions: 20
+  n_repeats: 5
+  thinking_levels: [low, medium]
+  max_output_tokens: 1024          # 256 let reasoning consume the full budget
+  projected_keep_questions: 225
+  conditions_per_model: 8     # S0, S1, and S2/S3 × T0/T1/T2
+  projection_headroom: 0.25
+web_snapshot:
+  expected_scenario_a_urls: 956
+  timeout_seconds: 30
+  max_retries: 2
+  same_host_delay_seconds: 1
+  retry_backoff_seconds: [2, 5]
+  user_agent: "astro-qa-thesis-research/1.0 (academic research)"
+  dry_run_size: 20
+  date_sample_size: 30
+  date_sample_seed: 20261016
+corpus:                       # change only by user decision after review
+  chunk_words: 300            # compatibility alias of C300
+  chunk_overlap_words: 50     # compatibility alias of C300
+  # `sliding` = one word stream per document, chunk = overlap + chunk_words new
+  # words + sentence completion; `blocks` = the chunker (variants keep their old meaning).
+  chunker: sliding
+  default_variant: C100       # the only variant built under `sliding`
+  variants:
+    C100: {chunk_words: 100, chunk_overlap_words: 20}   # 100 new + 20 overlap
+    C140: {chunk_words: 140, chunk_overlap_words: 30}
+    C200: {chunk_words: 200, chunk_overlap_words: 40}
+    C300: {chunk_words: 300, chunk_overlap_words: 50}
+  selected_variant: null      # set only after dev-tune comparison + user approval
+  min_chunk_words: 40         # `blocks` only
+  sentence_extend_max_words: 20   # finish the last sentence, at most this many extra words
+  min_document_words: 40      # documents with fewer body words give no chunk (`sliding`)
+  prefix_title: true          # title prefix on every chunk except the first (it holds [Title: …])
+  prefix_section: true        # prefix = section the chunk starts in (not at its own heading)
+  # domain-neutral abbreviations whose final period does not end a sentence (case-sensitive)
+  non_sentence_abbreviations: ["e.g.", "i.e.", "et al.", "Dr.", "Mr.", "Mrs.", "Ms.", "Prof.", "St.", "No.", "Nos.", "Fig.", "Figs.", "Eq.", "Ref.", "Vol.", "vs.", "approx.", "ca.", "cf.", "Jan.", "Feb.", "Mar.", "Apr.", "Jun.", "Jul.", "Aug.", "Sep.", "Sept.", "Oct.", "Nov.", "Dec."]
+  scanned_chars_per_page: 200
+  dry_run_documents: 30
+  # No page date from these domains in the T2 filter (and the prefix); T1 uses
+  # only their revision (modified) date.
+  page_date_exclude_domains: [wikipedia.org]
+  pdf_extractor: pdfplumber
+retrieval:                    # retriever (proposal §6.3); tune only on dev-tune
+  method: rrf_dense_sparse_bm25   # the only method; anything else raises (no silent fallback)
+  model_name: BAAI/bge-m3     # dense + sparse, local only
+  model_revision: 5617a9f61b028005a4858fdac845db406aefb181  # local Hugging Face snapshot; pin before indexing
+  use_fp16: true              # applied only when CUDA is available
+  encode_batch_size: 16
+  encode_max_length: 1024     # tokens; C300 chunks + prefix fit
+  rrf_k: 60                   # , unweighted
+  bm25_k1: 1.5                # rank_bm25 defaults
+  bm25_b: 0.75
+  pool_size: 100              # candidates per component list before RRF
+  budget_words: 1000          # primary evidence budget (600 / 1,500 = sensitivity)
+  budget:                     # per-question budget: min(base + per_entity*(n-1), cap) words
+    base: 1000                # analysed entities, except configured closed-class candidates
+    per_entity: 200
+    cap: 4000
+    # origin: domain definitions (membership fixed by definition),
+    closed_classes: [planet, terrestrial_planet, gas_giant, ice_giant, dwarf_planet, constellation]
+  chunk_store: null           # null -> paths.corpus_chunks
+  # `top_k` = S1/S2 send k_total units (S2: round-robin entity part + order key,
+  # T2 filter reserve); `budget_fill` = the earlier selection (fill budget(q) words). Fixed by design.
+  selection: top_k
+  k_total: 40                 # units per question for S1 and S2
+  k_entity_max: 30            # S2 entity part = min(k_per_entity * n, k_entity_max)
+  k_per_entity: 3             # round-robin passes / picks per entity
+  entity_mode_max_entities: 10   # (was 13): more entities (or none) -> S2 question mode
+  s2_entity_query: question_entity   # question + entity + predicate words; entity_predicate = "<entity> <predicate>"
+  s2_entity_pools: separate   # own pool per entity, not merged | merged | none (question pool only)
+  s2_entity_order: block      # an entity takes all its picks before the next | round_robin
+  word_cap: 15000             # shared S1/S2/S3 word cap (top_k), replaces budget(q) as the limit
+  # Opt-in RAG analogue of KG claim validation; default off.
+  t2_record_claim_validation: false
+  # Absent/false = earlier behaviour. S2 predicate check over every attribute_synonyms
+  # phrase (+ simple plural/singular; query keeps the first synonym); S2 units also name an entity
+  # through its question_analysis.entity_adjectives adjective ("Martian" -> Mars).
+  s2_predicate_all_synonyms: true
+  s2_entity_adjectives: true
+  # T2 rules v2 only: picks after an entity's time slots only from units without an
+  # in-text date (page date allowed), then the normal v2 ladder.
+  s2_third_slot_undated: false
+kg:                           # Fact Bank + registry + KG (proposal §6.1, §6.5, §6.8.3)
+  fact_bank: data/kg/fact_bank.csv          # filled by the user from fact_bank_template.csv
+  registry: data/kg/registry.csv            # filled by the user from registry_template.csv
+  triples: data/kg/build/triples.jsonl      # written by `python -m src.kg.build`
+  registry_build: data/kg/build/registry.json
+  manifest: data/kg/build/manifest.json
+  list_separator: ';'                       # separates aliases in registry.csv
+  # valid_from with year/month precision is placed at the start of its period for the
+  # "latest valid_from <= target" pick (user-confirmed 2026-10-17). Prefer exact days; if the
+  # source gives only the month and the document's publication date is in that month, use the
+  # publication day (valid_from_basis = pub_date_same_month). Units: required for numbers/counts,
+  # free text (AU / km / ly allowed), keep one unit per attribute where possible.
+  valid_from_anchor: start
+  # presentation only; absent values reproduce the earlier KG lines/order.
+  evidence_undated_suffix: false
+  evidence_attribute_display: spaced
+  evidence_order: attribute_first
+  # S3 T2 `after` sends only facts with valid_from >= start; true restores the earlier rule
+  # (also send the fact in force at start). Undated static facts are kept either way.
+  t2_after_include_start_state: false
+  # (user OK 2026-10-20): an S3 category question filtered by an ordinary
+  # attribute also keeps the members' kg.record_attributes facts (budget still caps). false = the earlier rule.
+  category_keep_record_facts: true
+  # (user OK 2026-10-20): T2 selects each kg.record_attributes attribute across
+  # ALL holders (as_of: latest valid_from <= target; after: valid_from >= start).
+  # Ordinary attributes stay per (entity, attribute); T0/T1 unchanged. false = the earlier rule.
+  t2_record_cross_holder: true
+  # Membership attributes = dated class history of an entity (registry categories are
+  # static). An S3 category question always also keeps every member's facts of these attributes,
+  # whatever the attribute filter (budget still caps); T2 selects them per entity as usual
+  # (latest valid_from <= target; the same rule for after). false = the earlier rule.
+  membership_attributes: [classification]
+  category_keep_membership_facts: true
+  # A category question over a closed class (retrieval.budget.closed_classes) also
+  # keeps every member's scope facts (where it belongs), like the membership keep; T2 selects them as
+  # usual, budget still caps. Open classes and named entities unchanged. Absent = false.
+  category_keep_scope_facts: true
+  scope_attributes: [parent_body, orbital_region]
+  # S3 T2 record question with an explicit date (as_of / within; `after` unchanged)
+  # whose record T2 leaves empty also gets the earliest later record + that holder's other facts
+  # (dated events and undated facts, no other record attributes) within budget. No verdict in code.
+  t2_record_successor_fallback: true
+  # Opt-in Explicit-year "first/earliest ... detected/discovered" claim validation.
+  # When the target year has no record, expose the earliest later record plus its dated
+  # and undated supporting facts. Default false preserves the legacy route exactly.
+  t2_record_claim_validation: false
+  # (generalises): S3 T2 with an explicit date (as_of / within; `after` unchanged)
+  # — every group the question asks for (analysed attribute(s) per entity/member; a record
+  # attribute across holders, with the bundle) that has dated facts but none left after T2
+  # gets its earliest fact dated after the target end. No analysed attribute: named-entity
+  # questions use every dated (entity, attribute) group, at most t2_empty_group_max successors;
+  # category/class-route questions get none. On = runs as the record case (once). Absent = false.
+  t2_empty_group_successor: true
+  t2_empty_group_max: 10
+  # (provisional, keep or drop after dev-tune): S3 named-entity questions also get the
+  # facts whose value names a linked entity or alias (list values split on list_separator), then
+  # those subjects' facts, after the direct facts, at most reverse_neighbour_max_subjects subjects.
+  reverse_neighbours: true
+  reverse_neighbour_max_subjects: 20
+  # True restores the earlier restrictive named-entity attribute filter;
+  # false keeps all-direct-facts behaviour. Absent = false.
+  named_entity_attribute_filter: false
+  # Plural trigger words for numbered-series expansion ("<Family> missions"); absent =
+  # [mission, missions]. series_trigger_window > 0 also matches a trigger up to that many words before
+  # the family name ("missions of the <Family> program"); absent/0 = after the name only.
+  series_triggers: [mission, missions, flight, flights, launch, launches]  # origin: domain vocabulary
+  series_trigger_window: 3
+  # Record attributes whose value belongs to each entity. T2 selects them per
+  # (entity, attribute) (not across holders); in a category question they follow the ordinary
+  # category path (members' facts + keeps); treats them as (entity, attribute) groups.
+  # Without a category the all-holders record path stays. Absent/empty = behaviour before this option.
+  per_entity_record_attributes: [first_spacecraft_visit]
+  # false = category questions do not get unasked per-entity record facts via the keep.
+  category_keep_per_entity_records: false
+  # analysed attribute -> fallback attributes for an entity that has no fact of it (same information, other unit).
+  attribute_fallbacks: {semi_major_axis_au: [semi_major_axis], mean_density: [density]}
+  # Record attribute -> {cue: <question_analysis.record_cues key>, class: <kg category>}.
+  # Filled by the author (generic, class-level); empty = phrase path only.
+  # Filled 2026-10-24 (user OK): class = category the question names; shared {cue, class} pairs
+  # (longest/astronaut, first/exoplanet) are intended -> class route (all record facts of the class).
+  # Optional `core` = short core terms of the record's meaning (<= 4 tokens, lemma-matched), read
+  # only while question_analysis.record_core_terms is on (see there).
+  record_attribute_meta:
+    record_most_distant_galaxy: {cue: farthest, class: galaxy}
+    record_most_distant_star: {cue: farthest, class: star}
+    record_most_distant_spacecraft: {cue: farthest, class: spacecraft}
+    record_longest_single_spaceflight: {cue: longest, class: astronaut}
+    record_longest_single_spaceflight_by_nation: {cue: longest, class: astronaut}
+    record_longest_cumulative_spaceflight: {cue: longest, class: astronaut}
+    record_first_repeat_spaceflight: {cue: first, class: astronaut, core: [twice, repeat spaceflight, second spaceflight, second time]}  # core: domain vocabulary
+    record_largest_constellation: {cue: largest, class: constellation}
+    record_most_eccentric_exoplanet: {cue: most, class: exoplanet}
+    record_shortest_exoplanet_orbital_period: {cue: shortest, class: exoplanet}
+    record_most_planets_star_system: {cue: most, class: planetary_system}
+    record_largest_astronomical_camera: {cue: largest, class: telescope}
+    record_first_directly_imaged_exoplanet: {cue: first, class: exoplanet, core: [directly imaged, direct imaging, direct image]}  # core: domain vocabulary
+    record_first_exoplanet_atmospheric_water: {cue: first, class: exoplanet, core: [water, water vapour, water vapor]}  # core: domain vocabulary
+    record_first_ringed_kbo: {cue: first, class: kuiper_belt_object}
+    record_first_gravitational_wave_detection: {cue: first, class: gravitational_wave_event}
+    first_spacecraft_visit: {cue: first, class: spacecraft, core: [visit, visited]}  # core: domain vocabulary
+  # Atomic entity-attribute names only (§6.1). kind: number/count need a unit; date = ISO
+  # YYYY, YYYY-MM or YYYY-MM-DD; text = no unit. DRAFT list — the user extends it.
+  attributes:
+    moon_count: {kind: count}
+    ring_count: {kind: count}
+    mass: {kind: number}
+    mean_radius: {kind: number}
+    equatorial_radius: {kind: number}
+    semi_major_axis: {kind: number}
+    semi_major_axis_au: {kind: number}   # user 2026-10-19: same distance in AU next to 10^6 km
+    orbital_period: {kind: number}
+    rotation_period: {kind: number}
+    perihelion_distance: {kind: number}
+    aphelion_distance: {kind: number}
+    discovery_date: {kind: date}
+    discoverer: {kind: text}
+    classification: {kind: text}
+    parent_body: {kind: text}
+    # batch (user-approved 2026-10-19): ordinary atomic attributes. Record attributes go under kg.record_attributes.
+    planet_count: {kind: count}
+    dwarf_planet_count_iau: {kind: count}
+    confirmed_exoplanet_count: {kind: count}
+    catalogued_count: {kind: count}
+    source_count: {kind: count}
+    count: {kind: count}
+    surface_gravity: {kind: number}
+    mean_density: {kind: number}
+    orbital_eccentricity: {kind: number}
+    area: {kind: number}
+    distance: {kind: number}
+    redshift: {kind: number}
+    magnetic_field_strength: {kind: number}
+    surface_temperature: {kind: number}
+    returned_sample_mass: {kind: number}
+    observing_wavelength: {kind: number}
+    observed_by: {kind: text}       # instrument/collaboration is a separate atomic relation
+    hubble_constant: {kind: number}
+    camera_resolution: {kind: number}
+    dark_matter_fraction_of_matter: {kind: number}
+    dark_matter_fraction_of_energy_density: {kind: number}
+    single_flight_duration: {kind: number}
+    launch_date: {kind: date}
+    detection_date: {kind: date}
+    release_date: {kind: date}
+    planned_launch_date: {kind: date}
+    lunar_landing_date: {kind: date}
+    atmospheric_entry_date: {kind: date}
+    crewed_launch_target: {kind: date}
+    orbital_region: {kind: text}
+    rotation_direction: {kind: text}
+    magnetic_field_source: {kind: text}
+    designation: {kind: text}
+    nickname: {kind: text}
+    iau_abbreviation: {kind: text}
+    operational_status: {kind: text}
+    power_source: {kind: text}
+    operator: {kind: text}
+    location_region: {kind: text}
+    exited_region: {kind: text}
+    crew_member: {kind: text}
+    crew_role: {kind: text}
+    detector: {kind: text}
+    detection_method: {kind: text}
+    discovered_by: {kind: text}
+    confirmation_status: {kind: text}
+    habitability_classification: {kind: text}
+    atmosphere_status: {kind: text}
+    counterpart: {kind: text}
+    crewed_launch_status: {kind: text}
+    agency_status: {kind: text}
+    own_crewed_vehicle_in_service: {kind: text}
+    naked_eye_visibility: {kind: text}
+    program_goal: {kind: text}
+    crewed: {kind: text}
+    central_body: {kind: text}
+    location: {kind: text}
+    surface_liquid_water: {kind: text}
+    crewed_landing: {kind: text}
+    ring_material: {kind: text}
+    tidal_locking: {kind: text}
+    flyby_of: {kind: text}
+    orbit_insertion_of: {kind: text}
+    # Approved atomic attributes from the locked verified Fact Bank (audit, 2026-10-23).
+    optical_counterpart: {kind: text}
+    announced_by: {kind: text}
+    natural_satellite: {kind: text}
+    designation_status: {kind: text}
+    characteristic_magnetic_field_range: {kind: number}
+    subclass_of: {kind: text}
+    distance_from_earth: {kind: number}
+    distance_estimate_refined_by: {kind: text}
+    instrument_of: {kind: text}
+    gravitational_force_on_moon: {kind: number}
+    returned_sample_body: {kind: text}
+    surface_sample_return_status: {kind: text}
+    next_expected_return: {kind: text}
+    documented_maximum: {kind: number}
+    detected_by: {kind: text}
+    entered_atmosphere_of: {kind: text}
+    landing_status: {kind: text}
+    mission_outcome: {kind: text}
+    surface_type: {kind: text}
+    melting_point: {kind: number}
+    density: {kind: number}
+  # open-class record and milestone facts (source-stated, with validity history).
+  # Exempt from the forbidden-word check below (shape check only); a name may not also be in
+  # kg.attributes. Every Fact Bank row using one needs an exception_note (manifest warning).
+  record_attributes:
+    record_most_distant_galaxy: {kind: text}
+    record_most_distant_star: {kind: text}
+    record_most_distant_spacecraft: {kind: text}
+    record_longest_single_spaceflight: {kind: number}
+    record_longest_single_spaceflight_by_nation: {kind: text}
+    record_longest_cumulative_spaceflight: {kind: number}
+    record_first_repeat_spaceflight: {kind: text}
+    record_largest_constellation: {kind: text}
+    record_most_eccentric_exoplanet: {kind: text}
+    record_shortest_exoplanet_orbital_period: {kind: text}
+    record_most_planets_star_system: {kind: text}
+    record_largest_astronomical_camera: {kind: text}
+    record_first_directly_imaged_exoplanet: {kind: text}
+    record_first_exoplanet_atmospheric_water: {kind: text}
+    record_first_ringed_kbo: {kind: text}
+    record_first_gravitational_wave_detection: {kind: text}
+    first_spacecraft_visit: {kind: text}
+  # Guideline, not yet a hard rule (user, 2026-10-17): a match is an error unless the row has an
+  # exception_note, then it is a manifest warning (= reported deviation from §6.1).
+  # Attribute names are split on '_'; a name is rejected if any part is a comparative,
+  # superlative, ranking or cross-entity word, or if it starts with a question word
+  # (question-shaped predicates, docs/pilot_lessons.md "Avoid" 2/8).
+  forbidden_attribute_words: [most, least, largest, smallest, biggest, highest, lowest,
+    heaviest, lightest, farthest, closest, nearest, fastest, slowest, hottest, coldest,
+    than, more, less, rank, ranked, ranking, compared, vs, versus, same, beyond, first,
+    only, total, all]
+  forbidden_attribute_first_words: [how, what, which, who, when, where, why, is, are,
+    was, were, does, did, has, have, can]
+  # Whole words rejected inside text values (a value must not state a derived conclusion).
+  forbidden_value_words: [most, least, largest, smallest, biggest, highest, lowest, heaviest,
+    lightest, farthest, closest, nearest, fastest, slowest, hottest, coldest, more, less,
+    than, ranked, first, only]
+  # Category labels for the shared candidate registry (§6.5). kuiper_belt_object follows
+  # (trans-Neptunian belt incl. the scattered disc, so Eris is a member). DRAFT list.
+  categories: [planet, terrestrial_planet, gas_giant, ice_giant, dwarf_planet, moon,
+    kuiper_belt_object, trans_neptunian_object, asteroid, comet, star, spacecraft,
+    # (user OK 2026-10-19): open classes for record facts and named-entity classes.
+    exoplanet, telescope, galaxy, constellation, astronaut, space_agency, rover, space_rover, space_mission,
+    gravitational_wave_event, gravitational_wave_observatory, observatory_network,
+    # (user OK 2026-10-20): registry classes for entities outside the classes above.
+    hypothetical_body, planetary_system, concept, detection_method, population, catalog,
+    measurement, black_hole, meteor_shower, surface_feature, asterism, space_program,
+    # type-label entities need two flat candidate sets; registry membership does not inherit.
+    compact_star_type, neutron_star_type, astronomical_instrument, planetary_ring_system]
+question_analysis:            # question analysis (proposal §6.2, §6.5). DRAFT lexicons written
+  # from domain vocabulary and the KG schema only (no benchmark questions read); tune on dev-tune only.
+  # Category word -> registry categories. `terms` are singular (plural forms -s/-es/-ies are added);
+  # `registry` = kg categories queried for a plain mention, `solar_system` = those queried when the
+  # question says "Solar System" (plain "planet(s)" includes exoplanets). A registry category
+  # missing from kg.categories gives no members and is logged (missing_registry_categories).
+  categories:
+    planet: {terms: [planet], registry: [planet, exoplanet], solar_system: [planet]}
+    exoplanet: {terms: [exoplanet, extrasolar planet], registry: [exoplanet], solar_system: []}
+    dwarf_planet: {terms: [dwarf planet], registry: [dwarf_planet], solar_system: [dwarf_planet]}
+    terrestrial_planet: {terms: [terrestrial planet, rocky planet, inner planet], registry: [terrestrial_planet], solar_system: [terrestrial_planet]}
+    gas_giant: {terms: [gas giant], registry: [gas_giant], solar_system: [gas_giant]}
+    ice_giant: {terms: [ice giant], registry: [ice_giant], solar_system: [ice_giant]}
+    moon: {terms: [moon, natural satellite], registry: [moon], solar_system: [moon]}
+    kuiper_belt_object: {terms: [kuiper belt object, kuiper belt, KBO], registry: [kuiper_belt_object], solar_system: [kuiper_belt_object]}
+    trans_neptunian_object: {terms: [trans-neptunian object, TNO], registry: [trans_neptunian_object], solar_system: [trans_neptunian_object]}
+    asteroid: {terms: [asteroid, minor planet], registry: [asteroid], solar_system: [asteroid]}
+    comet: {terms: [comet], registry: [comet], solar_system: [comet]}
+    star: {terms: [star], registry: [star], solar_system: [star]}
+    # origin: domain vocabulary. The flat registry carries inherited memberships explicitly.
+    compact_star_type: {terms: [compact star, compact stellar remnant], registry: [compact_star_type], solar_system: []}
+    neutron_star_type: {terms: [neutron star], registry: [neutron_star_type], solar_system: []}
+    planetary_ring_system: {terms: [planetary ring system, ring system], registry: [planetary_ring_system], solar_system: [planetary_ring_system]}
+    spacecraft: {terms: [spacecraft, space probe, probe], registry: [spacecraft], solar_system: [spacecraft]}
+    telescope: {terms: [telescope, space telescope, observatory], registry: [telescope], solar_system: [telescope]}
+    # origin: domain vocabulary. `solar_system: []` where "in our Solar System" does not apply.
+    galaxy: {terms: [galaxy], registry: [galaxy], solar_system: []}
+    constellation: {terms: [constellation], registry: [constellation], solar_system: []}
+    astronaut: {terms: [astronaut, cosmonaut, taikonaut], registry: [astronaut], solar_system: []}
+    space_agency: {terms: [space agency], registry: [space_agency], solar_system: []}
+    rover: {terms: [rover], registry: [rover], solar_system: [rover]}
+    space_mission: {terms: [mission, space mission], registry: [space_mission], solar_system: [space_mission]}
+    gravitational_wave_event: {terms: [gravitational-wave event, gravitational wave event, gravitational wave, gravitational-wave], registry: [gravitational_wave_event], solar_system: []}  # + bare 'gravitational wave(s)' (domain vocabulary; dev-tune paraphrases)
+    # origin: domain vocabulary — classes. Left out (no safe general term): concept, population,
+    # measurement. `solar_system: []` where "in our Solar System" does not apply. "star system" is a
+    # planetary_system term (user 2026-10-20: record_most_planets_star_system sits on a planetary_system);
+    # plain "catalog/catalogue" left out (user 2026-10-20: it took "catalog designation" from designation).
+    hypothetical_body: {terms: [hypothetical planet, hypothetical body, hypothetical object], registry: [hypothetical_body], solar_system: [hypothetical_body]}
+    planetary_system: {terms: [planetary system, star system, exoplanet system, exoplanetary system], registry: [planetary_system], solar_system: []}
+    detection_method: {terms: [detection method], registry: [detection_method], solar_system: []}
+    catalog: {terms: [star catalog, star catalogue, astronomical catalog, astronomical catalogue, data release], registry: [catalog], solar_system: []}
+    black_hole: {terms: [black hole, supermassive black hole, stellar-mass black hole], registry: [black_hole], solar_system: []}
+    meteor_shower: {terms: [meteor shower], registry: [meteor_shower], solar_system: [meteor_shower]}
+    surface_feature: {terms: [surface feature, crater, impact crater, volcano, canyon], registry: [surface_feature], solar_system: [surface_feature]}
+    asterism: {terms: [asterism], registry: [asterism], solar_system: []}
+    space_program: {terms: [space program, space programme, spaceflight program, spaceflight programme], registry: [space_program], solar_system: []}
+    astronomical_instrument: {terms: [astronomical instrument, interferometric instrument], registry: [astronomical_instrument], solar_system: []}
+  # Exact phrases first, then a lemma/token-set fallback (inflection folding, any
+  # word order within len + lemma_window_extra tokens; stopwords are not content tokens).
+  lemma_matching: true
+  lemma_window_extra: 3
+  lemma_stopwords: [the, a, an, of, in, on, at, to, by, for, with, from, and, or, is, are, was,  # origin: linguistic list
+    were, be, been, has, have, had, does, did, do, its, it, their, this, that, any, as, into]
+  # Record question = a cue + a class term (category lexicon), any order, lemma-normalised.
+  generic_record_detection: true
+  record_cues:  # origin: linguistic list — ordinal/superlative words; key = cue in kg.record_attribute_meta
+    first: [first]
+    earliest: [earliest]
+    latest: [latest, most recent, newest]
+    most: [most, largest number of, greatest number of, highest number of]  # dev-tune paraphrases: 'the largest number of X' = most
+    least: [least, fewest]
+    largest: [largest, biggest, greatest]
+    smallest: [smallest, tiniest]
+    farthest: [farthest, furthest, most distant, most remote]
+    nearest: [nearest, closest]
+    longest: [longest]
+    shortest: [shortest]
+    highest: [highest]
+    lowest: [lowest]
+    heaviest: [heaviest, most massive]
+    lightest: [lightest, least massive]
+    hottest: [hottest]
+    coldest: [coldest]
+    fastest: [fastest]
+    slowest: [slowest]
+    brightest: [brightest]
+  # A-c: record routes are additive (meta keeps the ordinary attribute / named entities
+  # and appends the record facts; no class route with named entities; the {cue, class} fit uses the
+  # class term's own keys, registry + solar_system). Absent/false = the earlier behaviour.
+  additive_record_routes: true
+  # In count constructions prefer a configured count attribute over an earlier
+  # modifier/status attribute. Both keys are inert when the switch is absent/false.
+  count_construction_priority: true
+  count_construction_patterns:  # origin: linguistic list
+    - '\bhow\s+many\b'
+    - '\bnumber\s+of\b'
+  # Several attributes per question (primary + other usable matches in text order,
+  # capped at max_attributes); S3 uses their union, S2 all their keywords. Absent/false = primary only.
+  multi_attribute: true
+  max_attributes: 3
+  # A multi-word entity candidate that starts with one of these words loses it ("Between
+  # Zorva" -> "Zorva"); exact registry names/aliases and single-word names are kept. Shared
+  # extractor, so budget(q), S2 and S3 see the same list. Absent/false = old extractor.
+  strip_leading_function_words: true
+  leading_function_words: [between, among, did, does, is, are, was, were, which, what, who, how, when, where, the, a, an, in, on, of, for, from, by, after, since, before, rank, list, name, order, arrange, sort, compare, give, identify]  # + imperative verbs  # origin: linguistic list
+  # (each absent/false/empty = behaviour before this option):
+  # (1) adjective form of an entity name -> registry name ("<adjective> moons" -> that registry entity);
+  #     the adjective itself is not an entity. Filled by the author (origin: domain vocabulary); empty = off.
+  entity_adjectives: {Jovian: Jupiter, Saturnian: Saturn, Uranian: Uranus, Neptunian: Neptune, Martian: Mars, Venusian: Venus, Mercurian: Mercury, Plutonian: Pluto}  # origin: domain vocabulary (planet adjectives); 'lunar'/'solar' left out (too common in other senses)
+  # (2) a single capitalised word starting the question (after a leading quote/bracket) that is not
+  #     an exact registry name/alias is not an entity ("Rank the ...", "Among the ...").
+  drop_initial_unknown_word: true
+  # (3) a lower-case registry mention that matches only case-insensitively and equals a category term
+  #     (singular/plural) is not an entity ("moon count" vs the entity "Moon"); capitalised unchanged.
+  lowercase_category_term_not_entity: true
+  # (4) several record attributes fit cue + class -> the one whose class is the main category wins.
+  record_fit_main_category: true
+  # An attribute match (exact or lemma) whose words all lie inside an extracted entity
+  # name or registry alias is not an attribute ("the <NAME> instrument"); category terms unchanged.
+  # Absent/false = behaviour before this option.
+  attribute_not_inside_entity: true
+  # A record's `core` terms (kg.record_attribute_meta) pick one of several cue + class fits, and
+  # with no class word a cue + core term fits that record alone. Absent/false = behaviour before this option.
+  record_core_terms: true
+  long_phrase_warn_tokens: 6  # attribute phrases above this are logged (likely copied question wording)
+  # Phrases that set scope_solar_system and are not entities themselves.
+  solar_system_phrases: [solar system]
+  # Reference entities (§6.6) do not block category expansion ("Which planet is closest to the Sun?").
+  reference_entities: [Sun, water, direct imaging]
+  # Attribute (kg.attributes or kg.record_attributes key) -> question phrases (exact, case-insensitive,
+  # whole words). The FIRST phrase is the predicate keyword S2 uses in its per-entity query and
+  # has_predicate check. A category word inside a record-attribute phrase ("most distant galaxy")
+  # stays the category (the record's class); record phrases are a secondary aid.
+  attribute_synonyms:
+    moon_count: [moons, number of moons, moon count, natural satellites, satellites]
+    ring_count: [rings, number of rings, ring count]
+    mass: [mass, massive, heaviest, lightest, weighs, weight]
+    mean_radius: [radius, mean radius, diameter, mean diameter, size]
+    equatorial_radius: [equatorial radius, equatorial diameter]
+    semi_major_axis: [semi-major axis, semimajor axis, mean distance from the sun, average distance from the sun, distance from the sun, orbital distance]
+    semi_major_axis_au: [distance in au, distance in astronomical units, farther from the sun, further from the sun, farthest from the sun, more distant from the sun, distant from the sun, more remote from the sun, more distant, more remote, farther than, further than, closer to the sun, nearer to the sun, closest to the sun, nearest to the sun]   # origin: domain vocabulary; comparative/superlative distance wording is normalized to the AU property
+    orbital_period: [orbital period, period of revolution, revolution period, orbit period, length of a year, length of its year, year length]
+    rotation_period: [rotation period, rotational period, sidereal day, length of a day, length of its day, day length, spin period]
+    perihelion_distance: [perihelion, perihelion distance, closest approach to the sun]
+    aphelion_distance: [aphelion, aphelion distance]
+    discovery_date: [discovered, discovery date, date of discovery, year of discovery, first observed]
+    discoverer: [discovered by, who discovered, discoverer, credited with the discovery]
+    classification: [classification, classified, reclassified, reclassification, status, recognized, recognised]  # origin: domain vocabulary — words after `status`; "officially …" dropped (user)
+    parent_body: [parent body, host planet, host star, primary body]
+    # origin: domain vocabulary —-batch atomic attributes (`count`, `discovered_by` left out).
+    planet_count: [number of planets, planet count]
+    dwarf_planet_count_iau: [number of dwarf planets, dwarf planet count, recognized dwarf planets, recognised dwarf planets]
+    confirmed_exoplanet_count: [confirmed exoplanets, number of confirmed exoplanets, number of exoplanets, exoplanet count, known exoplanets]
+    catalogued_count: [catalogued, cataloged, number catalogued, number cataloged]
+    source_count: [number of sources, source count]
+    surface_gravity: [surface gravity, gravity, gravitational acceleration]
+    mean_density: [density, mean density, average density, bulk density, dense, denser, densest]  # adjective forms (domain vocabulary)
+    orbital_eccentricity: [eccentricity, orbital eccentricity, eccentric orbit]
+    area: [area, surface area]
+    distance: [distance, how far, distance from earth, light-years away]
+    redshift: [redshift, red shift]
+    magnetic_field_strength: [magnetic field strength, magnetic field, field strength]
+    surface_temperature: [surface temperature, temperature, how hot, how cold, hottest, coldest]
+    returned_sample_mass: [returned sample mass, sample mass, mass of the returned sample, mass of the sample returned, samples returned]
+    observing_wavelength: [observing wavelength, wavelength, wavelengths, wavelength range]
+    observed_by: [observed by, imaged by, captured by]  # origin: generic observation vocabulary
+    hubble_constant: [hubble constant, hubble parameter, expansion rate of the universe, H0]
+    camera_resolution: [camera resolution, resolution, megapixels, gigapixels, pixels]
+    dark_matter_fraction_of_matter: [fraction of matter, share of matter, percentage of matter, proportion of matter, of all matter]
+    dark_matter_fraction_of_energy_density: [energy density, mass-energy, energy budget, total energy content]
+    single_flight_duration: [flight duration, mission duration, duration of the flight, duration of the mission, spaceflight duration, days in space]
+    launch_date: [launch date, launched, launch, date of launch, liftoff, lift-off]
+    detection_date: [detection date, detected, date of detection, first detected]
+    release_date: [release date, released, date of release, first released]
+    planned_launch_date: [planned launch date, planned launch, scheduled launch, scheduled to launch, expected launch, targeted launch]
+    lunar_landing_date: [lunar landing date, lunar landing, moon landing, landed on the moon, landing on the moon, land on the moon]
+    atmospheric_entry_date: [atmospheric entry date, atmospheric entry, entered the atmosphere, entry into the atmosphere, re-entry, reentry, re-entered]
+    crewed_launch_target: [crewed launch target, crewed launch date, target date for the crewed launch, first crewed launch, crewed flight target]
+    orbital_region: [orbital region, orbital zone, region of the solar system, part of the solar system]
+    rotation_direction: [rotation direction, direction of rotation, retrograde rotation, rotates backwards, spins backwards, rotates clockwise]
+    magnetic_field_source: [magnetic field source, source of the magnetic field, dynamo, generates the magnetic field]
+    designation: [designation, designated, official designation, provisional designation, catalogue designation, catalog designation]
+    nickname: [nickname, nicknamed, informally known as, popularly known as]
+    iau_abbreviation: [iau abbreviation, abbreviation, official abbreviation, three-letter abbreviation, abbreviated]
+    operational_status: [operational status, operational, still operational, still active, still working, still in operation, still functioning, decommissioned, retired]
+    power_source: [power source, powered by, source of power, power supply, radioisotope thermoelectric generator, RTG, solar panels, solar-powered, nuclear-powered]
+    operator: [operator, operated by, who operates, operating agency, run by, managed by]
+    location_region: [region, landing region, landing site, landing area]  # 'landed in' removed (also time phrases: 'landed in 1995'); origin: dev-tune paraphrases
+    crew_member: [crew member, crew members, crew, crewed by, aboard, on board]
+    crew_role: [crew role, role, served as, position on the crew, commander, pilot]
+    detector: [detector, detectors, detected by, detecting instrument]
+    detection_method: [detection method, method of detection, discovery method, detection technique, detected using, discovered using]
+    confirmation_status: [confirmation status, confirmed, unconfirmed, been confirmed, candidate]
+    habitability_classification: [habitability, habitable, habitable zone, potentially habitable, habitability classification]
+    atmosphere_status: [atmosphere, atmospheres, atmosphere status, has an atmosphere]
+    counterpart: [counterpart, electromagnetic counterpart, optical counterpart, kilonova]
+    crewed_launch_status: [crewed launch status, crewed flight status, launched astronauts, launched humans, human spaceflight capability]
+    agency_status: [agency status, status of the agency, still exists, defunct, dissolved, merged into]
+    own_crewed_vehicle_in_service: [own crewed vehicle, own crew vehicle, crewed vehicle in service, crew vehicle in service, own spacecraft to launch astronauts]
+    naked_eye_visibility: [naked eye, naked-eye visibility, visible to the naked eye, seen with the naked eye, visible without a telescope]
+    program_goal: [goal, program goal, programme goal, goals, aim, objective, objectives, purpose]
+    crewed: [crewed, uncrewed, manned, unmanned, human crew, carried humans]
+    central_body: [central body, orbits around, orbit around]
+    location: [location, located, where is, situated, site]
+    surface_liquid_water: [liquid water, surface liquid water, liquid water on its surface, water on the surface, surface water]
+    crewed_landing: [crewed landing, human landing, landed humans, humans landed, landed astronauts, astronauts landed, crewed lunar landing]
+    ring_material: [ring material, rings made of, composition of the rings, ring composition, rings composed of]
+    tidal_locking: [tidally locked, tidal locking, tidal lock, synchronous rotation, same face, same side]
+    flyby_of: [flyby, fly-by, flew by, flew past, flybys, flyby of]
+    orbit_insertion_of: [orbit insertion, orbital insertion, entered orbit, entered orbit around, went into orbit, placed in orbit around]
+    optical_counterpart: [visible counterpart]
+    announced_by: [announced by, announcement by, announced by the network]
+    natural_satellite: [natural satellite, satellite, moon of]
+    designation_status: [designation status, officially designated]
+    characteristic_magnetic_field_range: [characteristic magnetic field, magnetic field range, typical magnetic field]
+    subclass_of: [subclass of, subtype of, type of]
+    distance_from_earth: [distance to Earth, Earth distance]
+    distance_estimate_refined_by: [distance estimate refined by, distance measured by, distance refined by, refined by]  # 'refined by' (bare 'refined' is too generic); origin: dev-tune paraphrases
+    instrument_of: [instrument of, instrument on, instrument for]
+    gravitational_force_on_moon: [gravitational force on the Moon, force on the Moon, pulls the Moon]
+    returned_sample_body: [returned sample body, samples returned from, sample-return target]
+    surface_sample_return_status: [surface sample return, returned surface samples, sample return status]
+    next_expected_return: [next expected return, expected return, return date]
+    documented_maximum: [documented maximum, maximum documented value, record maximum]
+    detected_by: [detection network, detecting network]
+    entered_atmosphere_of: [entered the atmosphere of, atmospheric entry into, entered atmosphere]
+    landing_status: [landing status, landed, landing outcome, land on, touch down, touched down, made a landing, make its landing]  # additions: domain vocabulary (landing verbs)
+    mission_outcome: [mission outcome, mission result, outcome of the mission]
+    surface_type: [surface type, type of surface, solid surface]
+    melting_point: [melting point, melts at, melting temperature]
+    density: [mass per unit volume, reference density]
+    # origin: domain vocabulary — record attributes (kg.record_attributes); secondary aid,
+    # the category path stays primary. A phrase holds a category word only when it is the record holder's class.
+    record_most_distant_galaxy: [most distant galaxy, farthest galaxy, most distant known galaxy, farthest known galaxy, most remote galaxy, highest-redshift galaxy]
+    record_most_distant_star: [most distant star, farthest star, most distant known star, farthest known star, most distant individual star, most distant single star]
+    record_most_distant_spacecraft: [most distant spacecraft, farthest spacecraft, most distant human-made object, farthest human-made object, most distant man-made object, farthest man-made object]
+    record_longest_single_spaceflight: [longest single spaceflight, longest spaceflight, longest space flight, longest single space flight, longest continuous spaceflight, longest stay in space, longest single stay in space]
+    record_longest_single_spaceflight_by_nation: [national spaceflight record, national record for the longest spaceflight, national record for longest spaceflight, longest spaceflight by nation, longest spaceflight by country]
+    record_longest_cumulative_spaceflight: [longest cumulative spaceflight, most time in space, most cumulative time in space, longest cumulative time in space, most total time in space, most days in space, most cumulative days in space]
+    record_first_repeat_spaceflight: [first repeat spaceflight, first to fly in space twice, first person to fly twice, repeat spaceflight, first fly twice, first flew twice]  # domain vocabulary: last three; long phrases replaced by these + meta core 'twice'
+    record_largest_constellation: [largest constellation, biggest constellation, largest constellation by area, constellation with the largest area]
+    record_most_eccentric_exoplanet: [most eccentric exoplanet, most eccentric known exoplanet, most eccentric extrasolar planet]
+    record_shortest_exoplanet_orbital_period: [shortest exoplanet orbital period, shortest-period exoplanet, shortest orbital period, shortest orbital period of any exoplanet, fastest-orbiting exoplanet, shortest known orbital period]
+    record_most_planets_star_system: [star system with the most planets, star with the most planets, most planets, most confirmed planets, most exoplanets, most planets of any star, most planets of any star system]  # domain vocabulary: most planets, most confirmed planets, most exoplanets (long phrases replaced)
+    record_largest_astronomical_camera: [largest astronomical camera, largest camera, largest digital camera, biggest camera, largest camera ever built]
+    record_first_directly_imaged_exoplanet: [first directly imaged exoplanet, first exoplanet directly imaged, first exoplanet to be directly imaged, first discovered by direct imaging, first direct image of an exoplanet, first imaged exoplanet]
+    record_first_exoplanet_atmospheric_water: [first exoplanet atmospheric water, first exoplanet with atmospheric water, first exoplanet with water vapor, first exoplanet with water vapour, first water vapour, first water vapor, first atmospheric water]  # domain vocabulary: last three; long phrases replaced by these + cue/class + meta core 'water'
+    record_first_ringed_kbo: [first ringed kbo, first kbo with rings, first ringed kuiper belt object, first kuiper belt object with rings]  # The long phrase was removed; cue 'first' + class 'kuiper belt object' covers other wordings
+    record_first_gravitational_wave_detection: [first gravitational wave detection, first detection of gravitational waves, first direct detection of gravitational waves, first gravitational waves, first gravitational-wave event, first observed gravitational-wave event]  # domain vocabulary: 'first gravitational waves' (long phrase replaced; cue + class covers other wordings)
+    first_spacecraft_visit: [first spacecraft visit, first visit, first visited by, first to visit, first to reach, first flyby, first spacecraft to visit]  # domain vocabulary: 'first spacecraft to visit' (long phrase replaced; lemma 'first visit' + meta core 'visit')
+temporal:                     # temporal overlay (proposal §6.8)
+  reference_date: 2026-10-21  # target date of every question without an explicit date
+  # Re-rank score = entity_weight·entity + predicate_weight·predicate + temporal term (T1/T2 only).
+  # Same presence weights and entity requirement for T0/T1/T2 (§6.8.4: they differ only in temporal
+  # handling). Weights/half-lives are tunable on dev-tune only; defaults keep the temporal
+  # term below one presence signal, so it reorders chunks within the same presence level.
+  entity_weight: 1.0
+  predicate_weight: 1.0
+  t1_recency_weight: 0.5      # T1: weight · 0.5^(age / half-life), age = reference_date − effective_date
+  t1_half_life_days: 3650
+  t2_proximity_weight: 0.5    # T2: weight · 0.5^(gap / half-life), gap = target − in-chunk date ≤ target
+  t2_half_life_days: 365
+  # a partial in-chunk date (year / month) is placed at the START of its period, the same
+  # anchor as kg.valid_from_anchor, so RAG and KG treat "2023" alike (user decision 2026-10-18).
+  t2_mention_anchor: start
+  # "since <period>" starts on the first day of the period (inclusive, direction
+  # after; unchanged). "after <period>" stays the day after. Absent/false = since == after.
+  since_inclusive: true
+  # top_k selection only: T2 filter (S1 and S2) moves units dated on the wrong side
+  # of the target to a reserve; dated = fitting date inside the text; proximity switch orders dated
+  # units by closeness to the target instead of retrieval order.
+  t2_filter: true
+  t2_proximity_order: false
+  s1_t2_dated_max: 30         # S1-T2 up to 30 dated units, the rest (>= 10) undated
+  s2_time_slots_per_entity: 2 # an entity's first 2 picks are dated (T2)
+  # S2 only (S1/S3 keep v1): v1 = the rules above; v2 = dates read from the body as
+  # periods, sentence tiers 1-9, page date (modified/verified, else publication), straddle reserve.
+  # V1_1 (opt-in, S1 and S2) = v1 structure with claim-bound interval dates (same/adjacent
+  # sentence with entity + predicate; as_of: mention_end <= T), no wrong-side reserve fill.
+  t2_rules: v1
+  t2_v1_1_counterevidence: false  # v1_1: first/earliest/record Qs, no target-side claim -> 1 earliest later unit
+  # (opt-in ablation, S1 and S2): v1 dates and picks unchanged; units whose in-text dates
+  # are all on the wrong side stay in the reserve but never fill (evidence may be < k_total).
+  # Needs t2_rules: v1, t2_filter: true and no v1_* switch.
+  t2_withhold_wrong_side: false
+  # (opt-in ablation): v1 structure with claim-bound date binding only;
+  # may be combined with t2_withhold_wrong_side for the two-component ablation.
+  t2_claim_binding: false
+  t2_straddle: reserve        # v2: reserve | keep (straddle units after tier 6 / with tier 8)
+  t2_filter_within: true      # v2: false = no reserve for `within` targets (straddle, wrong after tier 9)
+  t2_normal_slots: t2         # v2: t2 | t0 (T0 order, whole question pool) | half (ceil half t2, rest t0)
+  t2_dated_only: false        # v2: every pick needs a time signal (A in-text fit, B page fit, C straddle)
+  t2_year_min: 1601           # v2: bare years read only inside [min, max]
+  t2_year_max: 2050
+  # "following <period>" = after, "between A and B" = within [A.start, B.end]. Shared parser:
+  # also changes S1 and S3 for such questions when on.
+  parse_following_between: true
+  # (components on v1, S2-T2 explicit only; need t2_rules: v1; all false = v1).
+  # Each adds one component; they compose (see src/retrieval/topk.py docstring).
+  v1_parser_v2: false           # dates from extract_mentions_v2 on the body, compared as v1 (single day)
+  v1_straddle_reserve: false    # period classes; only straddle/wrong mentions -> reserve, straddle first
+  v1_page_modified_first: false # page date = modified/verified, else publication
+  v1_page_override: false       # as_of: page date <= T -> never reserve
+  v1_tiers: false               # v2 tier order 1-9 in entity picks and normal slots
+  v1_normal_half: false         # normal slots: ceil half by v1 T2 order, rest by T0 on the question pool
+  v1_filter_within_off: false   # within: no reserve; wrong units after the others
+systems:                      # runners (proposal §6.7)
+  # S2 candidate pool = s2_pool_factor x budget(q) words, retrieved per entity, then re-ranked
+  # (T0/T1/T2) down to budget(q) (proposal §6.8.4 "broader candidate pool"). Tune on dev-tune only.
+  s2_pool_factor: 3
+  # round-robin: passes over the entities / registry candidates (each one's best chunk in turn,
+  # skip-and-continue) before the rest of the merged ranking. Tune on dev-tune only.
+  s2_round_robin_rounds: 1
+paths:
+  questions: data/questions.csv
+  benchmark_staging: data/raw/benchmark_staging.csv
+  benchmark_split_report: docs/benchmark_split_report.json
+  benchmark_freeze_manifest: data/questions.freeze.json
+  split_input: data/raw/split_input.csv              # input (labels only, no gold)
+  split_assignments: data/split_assignments.csv      # frozen split (qid, fact_cluster, split)
+  split_report: docs/split_report.md
+  split_freeze_manifest: data/split_freeze_manifest.json
+  split_dropped: data/split_dropped.csv              # optional: qid,reason of frozen qids dropped later
+  source_urls: data/raw/source_urls.csv
+  source_reliability_domains: data/raw/source_reliability_domains.csv
+  corpus_raw: data/corpus_raw/
+  corpus_manifest_web: data/corpus_manifest_web.csv
+  corpus_snapshot_report: docs/corpus_snapshot.md
+  date_check_sample: data/raw/date_check_sample.csv
+  corpus_docs: data/corpus/docs.jsonl
+  corpus_chunks: data/corpus/chunks.jsonl
+  corpus_provenance: data/corpus/provenance.csv
+  corpus_manifest_docs: data/corpus_manifest_docs.csv
+  corpus_build_report: docs/corpus_build.md
+  coverage_chunks: data/raw/coverage_chunks.csv
+  docx_extract: data/raw/docx_extract.csv
+  t07_drafts: data/raw/t07_drafts.csv
+  kg: data/kg/
+  corpus: data/corpus/
+  outputs: outputs/
+  scored_runs: outputs/scored/scored_runs.csv              # auto labels (no evidence text)
+  scored_runs_final: outputs/scored/scored_runs_final.csv  # after MANUAL review import
+  scored_runs_devtune: outputs/scored/scored_runs_devtune.csv  # final dev-tune review import
+  review_sheet: outputs/review/review_sheet.csv            # contains evidence excerpts: git-ignored
+  review_agreement: outputs/review/review_agreement.json
+  results: results/
+  cache: cache/
+  embedding_cache: cache/embeddings/   # git-ignored (cache/),

@@ -1,0 +1,7 @@
+model,group,n,n_correct,accuracy,wilson_ci_low,wilson_ci_high
+A,non-temporal,68,68,1.0000,0.9465,1.0000
+A,explicit,88,72,0.8182,0.7249,0.8849
+A,current,20,19,0.9500,0.7639,0.9911
+B,non-temporal,68,64,0.9412,0.8583,0.9769
+B,explicit,88,66,0.7500,0.6504,0.8287
+B,current,20,18,0.9000,0.6990,0.9721

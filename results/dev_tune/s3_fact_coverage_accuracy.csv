@@ -1,0 +1,9 @@
+model,system,tcond,arm,fact_covered,n,n_correct,majority_correct_rate
+A,S3,T0,S3-T0,yes,44,44,1.0000
+A,S3,T1,S3-T1,no,11,3,0.2727
+A,S3,T1,S3-T1,yes,33,33,1.0000
+A,S3,T2,S3-T2,yes,44,44,1.0000
+B,S3,T0,S3-T0,yes,44,42,0.9545
+B,S3,T1,S3-T1,no,11,3,0.2727
+B,S3,T1,S3-T1,yes,33,32,0.9697
+B,S3,T2,S3-T2,yes,44,43,0.9773

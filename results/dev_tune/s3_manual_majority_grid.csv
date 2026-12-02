@@ -1,0 +1,7 @@
+model,cell,n,n_correct,accuracy,n_grounded_correct,rate_grounded_correct,n_pure_faithfulness,rate_pure_faithfulness,n_pure_factuality,rate_pure_factuality,n_dual,rate_dual,n_abstain,rate_abstain,n_unjustified_abstain,rate_unjustified_abstain
+A,S3-T0,44,44,1.0000,44,1.0000,0,0.0000,0,0.0000,0,0.0000,0,0.0000,0,0.0000
+A,S3-T1,44,36,0.8182,33,0.7500,3,0.0682,0,0.0000,5,0.1136,3,0.0682,0,0.0000
+A,S3-T2,44,44,1.0000,44,1.0000,0,0.0000,0,0.0000,0,0.0000,0,0.0000,0,0.0000
+B,S3-T0,44,42,0.9545,42,0.9545,0,0.0000,0,0.0000,2,0.0455,0,0.0000,0,0.0000
+B,S3-T1,44,35,0.7955,32,0.7273,3,0.0682,0,0.0000,4,0.0909,5,0.1136,0,0.0000
+B,S3-T2,44,43,0.9773,43,0.9773,0,0.0000,0,0.0000,1,0.0227,0,0.0000,0,0.0000

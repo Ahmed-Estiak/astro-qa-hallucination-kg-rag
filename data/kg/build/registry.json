@@ -1,0 +1,1756 @@
+{
+  "entities": {
+    "(130) Elektra": {
+      "aliases": [
+        "Elektra"
+      ],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "(87) Sylvia": {
+      "aliases": [
+        "Sylvia"
+      ],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "1992 QB1": {
+      "aliases": [],
+      "categories": [
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "1993 FW": {
+      "aliases": [],
+      "categories": [
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "1993 RO": {
+      "aliases": [],
+      "categories": [
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "1993 SB": {
+      "aliases": [],
+      "categories": [
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "1993 SC": {
+      "aliases": [],
+      "categories": [
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "2M1207b": {
+      "aliases": [
+        "2M1207 b",
+        "2MASS J1207 b"
+      ],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "51 Pegasi b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "99942 Apophis": {
+      "aliases": [
+        "Apophis"
+      ],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "Andromeda": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Antlia": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Apollo 1": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 10": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 11": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 12": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 13": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 14": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 15": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 16": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 17": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 18": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 2": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 3": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 4": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 5": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 6": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 7": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 8": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo 9": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Apollo program": {
+      "aliases": [
+        "Apollo Program",
+        "Project Apollo"
+      ],
+      "categories": [
+        "space_program"
+      ]
+    },
+    "Apus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Aquarius": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Aquila": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Ara": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Aries": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Artemis I": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Artemis II": {
+      "aliases": [],
+      "categories": [
+        "space_mission"
+      ]
+    },
+    "Artemis program": {
+      "aliases": [],
+      "categories": [
+        "space_program"
+      ]
+    },
+    "Astraea": {
+      "aliases": [],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "Auriga": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Big Dipper": {
+      "aliases": [],
+      "categories": [
+        "asterism"
+      ]
+    },
+    "Boötes": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "CMSA (China)": {
+      "aliases": [
+        "CMSA",
+        "China Manned Space Agency"
+      ],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "CSA": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "Caelum": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Callisto": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Camelopardalis": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Cancer": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Canes Venatici": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Canis Major": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Canis Minor": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Capricornus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Carina": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Cassini": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Cassiopeia": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Centaurus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Cepheus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Ceres": {
+      "aliases": [],
+      "categories": [
+        "asteroid",
+        "dwarf_planet"
+      ]
+    },
+    "Cetus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Chamaeleon": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Chariklo": {
+      "aliases": [],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "Charon": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Chiron": {
+      "aliases": [],
+      "categories": [
+        "asteroid"
+      ]
+    },
+    "Circinus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Columba": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Coma Berenices": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Comet NEOWISE": {
+      "aliases": [
+        "C/2020 F3",
+        "C/2020 F3 (NEOWISE)"
+      ],
+      "categories": [
+        "comet"
+      ]
+    },
+    "Corona Australis": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Corona Borealis": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Corvus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Crater": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Crux": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Curiosity": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "Cygnus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Delphinus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Despina": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Dorado": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Draco": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "ESA": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "Earendel": {
+      "aliases": [
+        "WHL0137-LS"
+      ],
+      "categories": [
+        "star"
+      ]
+    },
+    "Earth": {
+      "aliases": [],
+      "categories": [
+        "planet",
+        "terrestrial_planet"
+      ]
+    },
+    "Equuleus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Eridanus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Eris": {
+      "aliases": [
+        "2003 UB313"
+      ],
+      "categories": [
+        "dwarf_planet",
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "Europa": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Event Horizon Telescope": {
+      "aliases": [
+        "EHT"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Fornax": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Frank Rubio": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "GN-z11": {
+      "aliases": [],
+      "categories": [
+        "galaxy"
+      ]
+    },
+    "GRAVITY": {
+      "aliases": [
+        "GRAVITY instrument"
+      ],
+      "categories": [
+        "astronomical_instrument"
+      ]
+    },
+    "GW150914": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW170729": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW170809": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW170817": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW170818": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW170823": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW190408_181802": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW190412": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW190413_052954": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GW190413_134308": {
+      "aliases": [],
+      "categories": [
+        "gravitational_wave_event"
+      ]
+    },
+    "GWTC-1": {
+      "aliases": [],
+      "categories": [
+        "catalog"
+      ]
+    },
+    "Gaia": {
+      "aliases": [],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Gaia DR1": {
+      "aliases": [],
+      "categories": [
+        "catalog"
+      ]
+    },
+    "Gaia DR3": {
+      "aliases": [],
+      "categories": [
+        "catalog"
+      ]
+    },
+    "Galatea": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Galileo": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Galileo probe": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Ganymede": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Gemini": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Geminids": {
+      "aliases": [],
+      "categories": [
+        "meteor_shower"
+      ]
+    },
+    "Gliese 581g": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Gonggong": {
+      "aliases": [
+        "(225088) Gonggong",
+        "2007 OR10"
+      ],
+      "categories": [
+        "trans_neptunian_object"
+      ]
+    },
+    "Grus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "HAT-P-67 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "HD 189733 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "HD 20782 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Halimede": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Haumea": {
+      "aliases": [],
+      "categories": [
+        "dwarf_planet",
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "Hercules": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Hippocamp": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Horologium": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Hubble Space Telescope": {
+      "aliases": [
+        "HST",
+        "Hubble"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Hydra": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Hydrus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "IAU constellations": {
+      "aliases": [],
+      "categories": [
+        "population"
+      ]
+    },
+    "ISRO": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "Icarus": {
+      "aliases": [
+        "MACS J1149 LS1",
+        "MACS J1149 Lensed Star 1"
+      ],
+      "categories": [
+        "star"
+      ]
+    },
+    "InSight": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Indus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Io": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "JADES-GS-z13-0": {
+      "aliases": [],
+      "categories": [
+        "galaxy"
+      ]
+    },
+    "JADES-GS-z14-0": {
+      "aliases": [],
+      "categories": [
+        "galaxy"
+      ]
+    },
+    "JAXA": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "James Webb Space Telescope": {
+      "aliases": [
+        "JWST",
+        "Webb"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "John Young": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Joseph A. Walker": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Juno": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Jupiter": {
+      "aliases": [],
+      "categories": [
+        "gas_giant",
+        "planet"
+      ]
+    },
+    "KOI-1843": {
+      "aliases": [
+        "KOI 1843"
+      ],
+      "categories": [
+        "star"
+      ]
+    },
+    "KOI-1843.03": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Kepler space telescope": {
+      "aliases": [
+        "Kepler"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Kepler-10b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Kepler-452b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Kepler-7 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Kepler-90": {
+      "aliases": [],
+      "categories": [
+        "planetary_system",
+        "star"
+      ]
+    },
+    "LHS 1140 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "LIGO": {
+      "aliases": [
+        "Laser Interferometer Gravitational-Wave Observatory"
+      ],
+      "categories": [
+        "gravitational_wave_observatory"
+      ]
+    },
+    "LIGO–Virgo network": {
+      "aliases": [
+        "LIGO and Virgo",
+        "LIGO-Virgo"
+      ],
+      "categories": [
+        "observatory_network"
+      ]
+    },
+    "LISA": {
+      "aliases": [
+        "Laser Interferometer Space Antenna"
+      ],
+      "categories": [
+        "space_mission",
+        "spacecraft"
+      ]
+    },
+    "Lacerta": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Laomedeia": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Larissa": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Leo": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Leo Minor": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Lepus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Libra": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Lupus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Lynx": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Lyra": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "M87*": {
+      "aliases": [
+        "M87 black hole"
+      ],
+      "categories": [
+        "black_hole"
+      ]
+    },
+    "Makemake": {
+      "aliases": [],
+      "categories": [
+        "dwarf_planet",
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "Mark Vande Hei": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Mars": {
+      "aliases": [],
+      "categories": [
+        "planet",
+        "terrestrial_planet"
+      ]
+    },
+    "Mensa": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Mercury": {
+      "aliases": [],
+      "categories": [
+        "planet",
+        "terrestrial_planet"
+      ]
+    },
+    "Michael Collins": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Microscopium": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "MoM-z14": {
+      "aliases": [],
+      "categories": [
+        "galaxy"
+      ]
+    },
+    "Monoceros": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Moon": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Musca": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "NASA": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "Naiad": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Neptune": {
+      "aliases": [],
+      "categories": [
+        "ice_giant",
+        "planet"
+      ]
+    },
+    "Nereid": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Neso": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Norma": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "OSIRIS-REx": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Octans": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Oleg Kononenko": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Olympus Mons": {
+      "aliases": [],
+      "categories": [
+        "surface_feature"
+      ]
+    },
+    "Ophiuchus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Opportunity": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "Orion": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "PSR B1257+12 planets": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Pavo": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Pegasus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Perseus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Perseverance": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "Phoenix": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Pictor": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Pioneer 10": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Pisces": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Piscis Austrinus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Planck 2018": {
+      "aliases": [],
+      "categories": [
+        "measurement"
+      ]
+    },
+    "Planet Nine": {
+      "aliases": [],
+      "categories": [
+        "hypothetical_body"
+      ]
+    },
+    "Planet X": {
+      "aliases": [],
+      "categories": [
+        "hypothetical_body"
+      ]
+    },
+    "Pluto": {
+      "aliases": [],
+      "categories": [
+        "dwarf_planet",
+        "kuiper_belt_object",
+        "trans_neptunian_object"
+      ]
+    },
+    "Proteus": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Psamathe": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Puppis": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Pyxis": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Reticulum": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Roscosmos": {
+      "aliases": [],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "S/2003 J 2": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "S/2015 (136472) 1": {
+      "aliases": [
+        "MK 2",
+        "MK2"
+      ],
+      "categories": [
+        "moon"
+      ]
+    },
+    "SH0ES 2022": {
+      "aliases": [],
+      "categories": [
+        "measurement"
+      ]
+    },
+    "Sagitta": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Sagittarius": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Sagittarius A*": {
+      "aliases": [
+        "Sgr A*"
+      ],
+      "categories": [
+        "black_hole"
+      ]
+    },
+    "Sao": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Saturn": {
+      "aliases": [],
+      "categories": [
+        "gas_giant",
+        "planet"
+      ]
+    },
+    "Scorpius": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Scott Kelly": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Sculptor": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Scutum": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Sedna": {
+      "aliases": [],
+      "categories": [
+        "trans_neptunian_object"
+      ]
+    },
+    "Serpens": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Sextans": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Sojourner": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "Solar System": {
+      "aliases": [
+        "our Solar System"
+      ],
+      "categories": [
+        "planetary_system"
+      ]
+    },
+    "Soviet space programme": {
+      "aliases": [
+        "Soviet Union",
+        "Soviet space program"
+      ],
+      "categories": [
+        "space_agency"
+      ]
+    },
+    "Spirit": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "Spitzer Space Telescope": {
+      "aliases": [],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Sun": {
+      "aliases": [],
+      "categories": [
+        "star"
+      ]
+    },
+    "TESS": {
+      "aliases": [],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "TRAPPIST-1 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "TRAPPIST-1 e": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Taurus": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Telescopium": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Thalassa": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Titan": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Triangulum": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Triangulum Australe": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Triton": {
+      "aliases": [],
+      "categories": [
+        "moon"
+      ]
+    },
+    "Tucana": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Universe": {
+      "aliases": [
+        "the universe"
+      ],
+      "categories": [
+        "concept"
+      ]
+    },
+    "Uranus": {
+      "aliases": [],
+      "categories": [
+        "ice_giant",
+        "planet"
+      ]
+    },
+    "Uranus ring system": {
+      "aliases": [
+        "Uranian rings",
+        "Uranus's rings",
+        "rings of Uranus"
+      ],
+      "categories": [
+        "planetary_ring_system"
+      ]
+    },
+    "Ursa Major": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Ursa Minor": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Valeri Polyakov": {
+      "aliases": [],
+      "categories": [
+        "astronaut"
+      ]
+    },
+    "Vela": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Venus": {
+      "aliases": [],
+      "categories": [
+        "planet",
+        "terrestrial_planet"
+      ]
+    },
+    "Vera C. Rubin Observatory": {
+      "aliases": [
+        "Rubin Observatory"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Very Large Telescope": {
+      "aliases": [
+        "ESO VLT",
+        "VLT"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Very Large Telescope Interferometer": {
+      "aliases": [
+        "ESO VLTI",
+        "VLTI"
+      ],
+      "categories": [
+        "telescope"
+      ]
+    },
+    "Virgo": {
+      "aliases": [
+        "Virgo interferometer"
+      ],
+      "categories": [
+        "constellation",
+        "gravitational_wave_observatory"
+      ]
+    },
+    "Volans": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "Voyager 1": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Voyager 2": {
+      "aliases": [],
+      "categories": [
+        "spacecraft"
+      ]
+    },
+    "Vulcan": {
+      "aliases": [],
+      "categories": [
+        "hypothetical_body"
+      ]
+    },
+    "Vulpecula": {
+      "aliases": [],
+      "categories": [
+        "constellation"
+      ]
+    },
+    "WASP-17 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "WASP-79 b": {
+      "aliases": [],
+      "categories": [
+        "exoplanet"
+      ]
+    },
+    "Zhurong": {
+      "aliases": [],
+      "categories": [
+        "rover",
+        "space_rover"
+      ]
+    },
+    "astrometry": {
+      "aliases": [],
+      "categories": [
+        "detection_method"
+      ]
+    },
+    "cosmic microwave background": {
+      "aliases": [],
+      "categories": [
+        "concept"
+      ]
+    },
+    "direct imaging": {
+      "aliases": [],
+      "categories": [
+        "detection_method"
+      ]
+    },
+    "directly imaged exoplanets": {
+      "aliases": [],
+      "categories": [
+        "population"
+      ]
+    },
+    "exomoon": {
+      "aliases": [],
+      "categories": [
+        "concept"
+      ]
+    },
+    "exoplanets": {
+      "aliases": [
+        "confirmed exoplanets"
+      ],
+      "categories": [
+        "population"
+      ]
+    },
+    "human lifetime": {
+      "aliases": [],
+      "categories": [
+        "concept"
+      ]
+    },
+    "lead": {
+      "aliases": [],
+      "categories": [
+        "concept"
+      ]
+    },
+    "magnetar": {
+      "aliases": [],
+      "categories": [
+        "compact_star_type",
+        "concept",
+        "neutron_star_type"
+      ]
+    },
+    "near-Earth asteroids": {
+      "aliases": [],
+      "categories": [
+        "population"
+      ]
+    },
+    "neutron star": {
+      "aliases": [],
+      "categories": [
+        "compact_star_type"
+      ]
+    },
+    "pulsar": {
+      "aliases": [],
+      "categories": [
+        "compact_star_type",
+        "neutron_star_type"
+      ]
+    },
+    "radial velocity": {
+      "aliases": [],
+      "categories": [
+        "detection_method"
+      ]
+    },
+    "transit": {
+      "aliases": [],
+      "categories": [
+        "detection_method"
+      ]
+    },
+    "water": {
+      "aliases": [],
+      "categories": [
+        "concept"
+      ]
+    },
+    "white dwarf": {
+      "aliases": [],
+      "categories": [
+        "compact_star_type"
+      ]
+    }
+  },
+  "schema_version": 1
+}

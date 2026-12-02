@@ -1,0 +1,768 @@
+{"attribute": "classification", "entity": "(130) Elektra", "fact_id": "B0335", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "asteroid"}
+{"attribute": "moon_count", "entity": "(130) Elektra", "fact_id": "B0044", "source_url_id": "", "unit": "moons", "valid_from": "2021-11-11", "valid_from_precision": "day", "value": "3"}
+{"attribute": "moon_count", "entity": "(87) Sylvia", "fact_id": "B0045", "source_url_id": "", "unit": "moons", "valid_from": "2005-08", "valid_from_precision": "month", "value": "2"}
+{"attribute": "discovery_date", "entity": "1992 QB1", "fact_id": "B0047", "source_url_id": "", "unit": "", "valid_from": "1992-08-30", "valid_from_precision": "day", "value": "1992-08-30"}
+{"attribute": "orbital_region", "entity": "1992 QB1", "fact_id": "B0049", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "discovery_date", "entity": "1993 FW", "fact_id": "B0048", "source_url_id": "", "unit": "", "valid_from": "1993-03-28", "valid_from_precision": "day", "value": "1993-03-28"}
+{"attribute": "orbital_region", "entity": "1993 FW", "fact_id": "B0050", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "discovery_date", "entity": "1993 RO", "fact_id": "B0268", "source_url_id": "", "unit": "", "valid_from": "1993-09-14", "valid_from_precision": "day", "value": "1993-09-14"}
+{"attribute": "orbital_region", "entity": "1993 RO", "fact_id": "B0269", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt (plutino)"}
+{"attribute": "discovery_date", "entity": "1993 SB", "fact_id": "B0270", "source_url_id": "", "unit": "", "valid_from": "1993-09-16", "valid_from_precision": "day", "value": "1993-09-16"}
+{"attribute": "orbital_region", "entity": "1993 SB", "fact_id": "B0271", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt (plutino)"}
+{"attribute": "discovery_date", "entity": "1993 SC", "fact_id": "B0272", "source_url_id": "", "unit": "", "valid_from": "1993-09-17", "valid_from_precision": "day", "value": "1993-09-17"}
+{"attribute": "orbital_region", "entity": "1993 SC", "fact_id": "B0273", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt (plutino)"}
+{"attribute": "discovery_date", "entity": "2M1207b", "fact_id": "D0024", "source_url_id": "", "unit": "", "valid_from": "2004-04", "valid_from_precision": "month", "value": "2004-04"}
+{"attribute": "record_first_directly_imaged_exoplanet", "entity": "2M1207b", "fact_id": "B0055", "source_url_id": "", "unit": "", "valid_from": "2005-04", "valid_from_precision": "month", "value": "2M1207b"}
+{"attribute": "discovery_date", "entity": "51 Pegasi b", "fact_id": "D0022", "source_url_id": "", "unit": "", "valid_from": "1995-10-06", "valid_from_precision": "day", "value": "1995-10-06"}
+{"attribute": "classification", "entity": "99942 Apophis", "fact_id": "B0051", "source_url_id": "", "unit": "", "valid_from": "2004-12", "valid_from_precision": "month", "value": "potentially hazardous asteroid"}
+{"attribute": "area", "entity": "Andromeda", "fact_id": "K0002", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "722"}
+{"attribute": "iau_abbreviation", "entity": "Andromeda", "fact_id": "K0001", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "And"}
+{"attribute": "area", "entity": "Antlia", "fact_id": "K0004", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "239"}
+{"attribute": "iau_abbreviation", "entity": "Antlia", "fact_id": "K0003", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ant"}
+{"attribute": "crew_member", "entity": "Apollo 1", "fact_id": "B0155", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Virgil Grissom; Edward White; Roger Chaffee"}
+{"attribute": "launch_date", "entity": "Apollo 1", "fact_id": "B0154", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (never launched; cabin fire 1967-01-27)"}
+{"attribute": "crew_member", "entity": "Apollo 10", "fact_id": "B0165", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Thomas Stafford; John Young; Eugene Cernan"}
+{"attribute": "launch_date", "entity": "Apollo 10", "fact_id": "B0164", "source_url_id": "", "unit": "", "valid_from": "1969-05-18", "valid_from_precision": "day", "value": "1969-05-18"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 10", "fact_id": "B0166", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (no landing)"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 10", "fact_id": "B0167", "source_url_id": "", "unit": "", "valid_from": "1969-05-21", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 11", "fact_id": "B0169", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neil Armstrong; Buzz Aldrin; Michael Collins"}
+{"attribute": "launch_date", "entity": "Apollo 11", "fact_id": "B0168", "source_url_id": "", "unit": "", "valid_from": "1969-07-16", "valid_from_precision": "day", "value": "1969-07-16"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 11", "fact_id": "B0170", "source_url_id": "", "unit": "", "valid_from": "1969-07-20", "valid_from_precision": "day", "value": "1969-07-20"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 11", "fact_id": "B0171", "source_url_id": "", "unit": "", "valid_from": "1969-07-19", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 12", "fact_id": "B0173", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Charles Conrad; Alan Bean; Richard Gordon"}
+{"attribute": "launch_date", "entity": "Apollo 12", "fact_id": "B0172", "source_url_id": "", "unit": "", "valid_from": "1969-11-14", "valid_from_precision": "day", "value": "1969-11-14"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 12", "fact_id": "B0174", "source_url_id": "", "unit": "", "valid_from": "1969-11-19", "valid_from_precision": "day", "value": "1969-11-19"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 12", "fact_id": "B0175", "source_url_id": "", "unit": "", "valid_from": "1969-11-18", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 13", "fact_id": "B0177", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "James Lovell; John Swigert; Fred Haise"}
+{"attribute": "flyby_of", "entity": "Apollo 13", "fact_id": "B0179", "source_url_id": "", "unit": "", "valid_from": "1970-04-15", "valid_from_precision": "day", "value": "Moon (free-return, no lunar orbit)"}
+{"attribute": "launch_date", "entity": "Apollo 13", "fact_id": "B0176", "source_url_id": "", "unit": "", "valid_from": "1970-04-11", "valid_from_precision": "day", "value": "1970-04-11"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 13", "fact_id": "B0178", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (no landing)"}
+{"attribute": "crew_member", "entity": "Apollo 14", "fact_id": "B0181", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Alan Shepard; Edgar Mitchell; Stuart Roosa"}
+{"attribute": "launch_date", "entity": "Apollo 14", "fact_id": "B0180", "source_url_id": "", "unit": "", "valid_from": "1971-01-31", "valid_from_precision": "day", "value": "1971-01-31"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 14", "fact_id": "B0182", "source_url_id": "", "unit": "", "valid_from": "1971-02-05", "valid_from_precision": "day", "value": "1971-02-05"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 14", "fact_id": "B0183", "source_url_id": "", "unit": "", "valid_from": "1971-02-04", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 15", "fact_id": "B0185", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "David Scott; James Irwin; Alfred Worden"}
+{"attribute": "launch_date", "entity": "Apollo 15", "fact_id": "B0184", "source_url_id": "", "unit": "", "valid_from": "1971-07-26", "valid_from_precision": "day", "value": "1971-07-26"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 15", "fact_id": "B0186", "source_url_id": "", "unit": "", "valid_from": "1971-07-30", "valid_from_precision": "day", "value": "1971-07-30"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 15", "fact_id": "B0187", "source_url_id": "", "unit": "", "valid_from": "1971-07-29", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 16", "fact_id": "B0189", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "John Young; Charles Duke; Ken Mattingly"}
+{"attribute": "launch_date", "entity": "Apollo 16", "fact_id": "B0188", "source_url_id": "", "unit": "", "valid_from": "1972-04-16", "valid_from_precision": "day", "value": "1972-04-16"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 16", "fact_id": "B0190", "source_url_id": "", "unit": "", "valid_from": "1972-04-21", "valid_from_precision": "day", "value": "1972-04-21"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 16", "fact_id": "B0191", "source_url_id": "", "unit": "", "valid_from": "1972-04-19", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 17", "fact_id": "B0193", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Eugene Cernan; Harrison Schmitt; Ronald Evans"}
+{"attribute": "launch_date", "entity": "Apollo 17", "fact_id": "B0192", "source_url_id": "", "unit": "", "valid_from": "1972-12-07", "valid_from_precision": "day", "value": "1972-12-07"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 17", "fact_id": "B0194", "source_url_id": "", "unit": "", "valid_from": "1972-12-11", "valid_from_precision": "day", "value": "1972-12-11"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 17", "fact_id": "B0195", "source_url_id": "", "unit": "", "valid_from": "1972-12-10", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "launch_date", "entity": "Apollo 18", "fact_id": "B0287", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (mission canceled)"}
+{"attribute": "launch_date", "entity": "Apollo 2", "fact_id": "B0280", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (designation never used by NASA)"}
+{"attribute": "launch_date", "entity": "Apollo 3", "fact_id": "B0281", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (designation never used by NASA)"}
+{"attribute": "launch_date", "entity": "Apollo 4", "fact_id": "B0157", "source_url_id": "", "unit": "", "valid_from": "1967-11-09", "valid_from_precision": "day", "value": "1967-11-09"}
+{"attribute": "crewed", "entity": "Apollo 5", "fact_id": "B0283", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no"}
+{"attribute": "launch_date", "entity": "Apollo 5", "fact_id": "B0282", "source_url_id": "", "unit": "", "valid_from": "1968-01-22", "valid_from_precision": "day", "value": "1968-01-22"}
+{"attribute": "crewed", "entity": "Apollo 6", "fact_id": "B0285", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no"}
+{"attribute": "launch_date", "entity": "Apollo 6", "fact_id": "B0284", "source_url_id": "", "unit": "", "valid_from": "1968-04-04", "valid_from_precision": "day", "value": "1968-04-04"}
+{"attribute": "crew_member", "entity": "Apollo 7", "fact_id": "B0159", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Walter Schirra; Donn Eisele; Walter Cunningham"}
+{"attribute": "launch_date", "entity": "Apollo 7", "fact_id": "B0158", "source_url_id": "", "unit": "", "valid_from": "1968-10-11", "valid_from_precision": "day", "value": "1968-10-11"}
+{"attribute": "crew_member", "entity": "Apollo 8", "fact_id": "B0161", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Frank Borman; James Lovell; William Anders"}
+{"attribute": "launch_date", "entity": "Apollo 8", "fact_id": "B0160", "source_url_id": "", "unit": "", "valid_from": "1968-12-21", "valid_from_precision": "day", "value": "1968-12-21"}
+{"attribute": "lunar_landing_date", "entity": "Apollo 8", "fact_id": "B0162", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (no landing)"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 8", "fact_id": "B0163", "source_url_id": "", "unit": "", "valid_from": "1968-12-24", "valid_from_precision": "day", "value": "Moon"}
+{"attribute": "crew_member", "entity": "Apollo 9", "fact_id": "B0289", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "James McDivitt; David Scott; Russell Schweickart"}
+{"attribute": "crewed", "entity": "Apollo 9", "fact_id": "B0288", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "yes"}
+{"attribute": "launch_date", "entity": "Apollo 9", "fact_id": "B0286", "source_url_id": "", "unit": "", "valid_from": "1969-03-03", "valid_from_precision": "day", "value": "1969-03-03"}
+{"attribute": "orbit_insertion_of", "entity": "Apollo 9", "fact_id": "B0290", "source_url_id": "", "unit": "", "valid_from": "1969-03-03", "valid_from_precision": "day", "value": "Earth"}
+{"attribute": "returned_sample_body", "entity": "Apollo program", "fact_id": "B0241", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Moon"}
+{"attribute": "area", "entity": "Apus", "fact_id": "K0006", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "206"}
+{"attribute": "iau_abbreviation", "entity": "Apus", "fact_id": "K0005", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Aps"}
+{"attribute": "area", "entity": "Aquarius", "fact_id": "K0008", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "980"}
+{"attribute": "iau_abbreviation", "entity": "Aquarius", "fact_id": "K0007", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Aqr"}
+{"attribute": "area", "entity": "Aquila", "fact_id": "K0010", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "652"}
+{"attribute": "iau_abbreviation", "entity": "Aquila", "fact_id": "K0009", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Aql"}
+{"attribute": "area", "entity": "Ara", "fact_id": "K0012", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "237"}
+{"attribute": "iau_abbreviation", "entity": "Ara", "fact_id": "K0011", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ara"}
+{"attribute": "area", "entity": "Aries", "fact_id": "K0014", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "441"}
+{"attribute": "iau_abbreviation", "entity": "Aries", "fact_id": "K0013", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ari"}
+{"attribute": "crewed", "entity": "Artemis I", "fact_id": "B0200", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no"}
+{"attribute": "launch_date", "entity": "Artemis I", "fact_id": "B0199", "source_url_id": "", "unit": "", "valid_from": "2022-11-16", "valid_from_precision": "day", "value": "2022-11-16"}
+{"attribute": "crewed", "entity": "Artemis II", "fact_id": "B0202", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "yes"}
+{"attribute": "launch_date", "entity": "Artemis II", "fact_id": "B0201", "source_url_id": "", "unit": "", "valid_from": "2026-04-01", "valid_from_precision": "day", "value": "2026-04-01"}
+{"attribute": "operator", "entity": "Artemis program", "fact_id": "B0240", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "program_goal", "entity": "Artemis program", "fact_id": "B0198", "source_url_id": "", "unit": "", "valid_from": "2019-05-16", "valid_from_precision": "day", "value": "return humans to the lunar surface"}
+{"attribute": "discovery_date", "entity": "Astraea", "fact_id": "B0022", "source_url_id": "", "unit": "", "valid_from": "1845-12-08", "valid_from_precision": "day", "value": "1845-12-08"}
+{"attribute": "area", "entity": "Auriga", "fact_id": "K0016", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "657"}
+{"attribute": "iau_abbreviation", "entity": "Auriga", "fact_id": "K0015", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Aur"}
+{"attribute": "classification", "entity": "Big Dipper", "fact_id": "B0152", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "asterism (part of Ursa Major)"}
+{"attribute": "area", "entity": "Boötes", "fact_id": "K0018", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "907"}
+{"attribute": "iau_abbreviation", "entity": "Boötes", "fact_id": "K0017", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Boo"}
+{"attribute": "crewed_launch_status", "entity": "CMSA (China)", "fact_id": "A0007", "source_url_id": "", "unit": "", "valid_from": "2003-10-15", "valid_from_precision": "day", "value": "achieved"}
+{"attribute": "crewed_launch_status", "entity": "CSA", "fact_id": "A0012", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (astronauts fly on partner vehicles)"}
+{"attribute": "area", "entity": "Caelum", "fact_id": "K0020", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "125"}
+{"attribute": "iau_abbreviation", "entity": "Caelum", "fact_id": "K0019", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cae"}
+{"attribute": "discovery_date", "entity": "Callisto", "fact_id": "D0016Ca", "source_url_id": "", "unit": "", "valid_from": "1610-01", "valid_from_precision": "month", "value": "1610-01"}
+{"attribute": "mean_radius", "entity": "Callisto", "fact_id": "B0107", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "2410.3"}
+{"attribute": "parent_body", "entity": "Callisto", "fact_id": "B0113", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Jupiter"}
+{"attribute": "area", "entity": "Camelopardalis", "fact_id": "K0022", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "757"}
+{"attribute": "iau_abbreviation", "entity": "Camelopardalis", "fact_id": "K0021", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cam"}
+{"attribute": "area", "entity": "Cancer", "fact_id": "K0024", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "506"}
+{"attribute": "iau_abbreviation", "entity": "Cancer", "fact_id": "K0023", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cnc"}
+{"attribute": "area", "entity": "Canes Venatici", "fact_id": "K0026", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "465"}
+{"attribute": "iau_abbreviation", "entity": "Canes Venatici", "fact_id": "K0025", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "CVn"}
+{"attribute": "area", "entity": "Canis Major", "fact_id": "K0028", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "380"}
+{"attribute": "iau_abbreviation", "entity": "Canis Major", "fact_id": "K0027", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "CMa"}
+{"attribute": "area", "entity": "Canis Minor", "fact_id": "K0030", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "183"}
+{"attribute": "iau_abbreviation", "entity": "Canis Minor", "fact_id": "K0029", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "CMi"}
+{"attribute": "area", "entity": "Capricornus", "fact_id": "K0032", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "414"}
+{"attribute": "iau_abbreviation", "entity": "Capricornus", "fact_id": "K0031", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cap"}
+{"attribute": "area", "entity": "Carina", "fact_id": "K0034", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "494"}
+{"attribute": "iau_abbreviation", "entity": "Carina", "fact_id": "K0033", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Car"}
+{"attribute": "operational_status", "entity": "Cassini", "fact_id": "S0016", "source_url_id": "", "unit": "", "valid_from": "1997-10-15", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Cassini", "fact_id": "S0017", "source_url_id": "", "unit": "", "valid_from": "2017-09-15", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "area", "entity": "Cassiopeia", "fact_id": "K0036", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "598"}
+{"attribute": "iau_abbreviation", "entity": "Cassiopeia", "fact_id": "K0035", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cas"}
+{"attribute": "area", "entity": "Centaurus", "fact_id": "K0038", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1060"}
+{"attribute": "iau_abbreviation", "entity": "Centaurus", "fact_id": "K0037", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cen"}
+{"attribute": "area", "entity": "Cepheus", "fact_id": "K0040", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "588"}
+{"attribute": "iau_abbreviation", "entity": "Cepheus", "fact_id": "K0039", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cep"}
+{"attribute": "classification", "entity": "Ceres", "fact_id": "S0003", "source_url_id": "", "unit": "", "valid_from": "1801-01-01", "valid_from_precision": "day", "value": "planet"}
+{"attribute": "classification", "entity": "Ceres", "fact_id": "S0004", "source_url_id": "", "unit": "", "valid_from": "1850-01", "valid_from_precision": "month", "value": "asteroid"}
+{"attribute": "classification", "entity": "Ceres", "fact_id": "S0005", "source_url_id": "", "unit": "", "valid_from": "2006-08-24", "valid_from_precision": "day", "value": "dwarf planet"}
+{"attribute": "discoverer", "entity": "Ceres", "fact_id": "D0008", "source_url_id": "", "unit": "", "valid_from": "1801-01-01", "valid_from_precision": "day", "value": "Giuseppe Piazzi"}
+{"attribute": "discovery_date", "entity": "Ceres", "fact_id": "D0007", "source_url_id": "", "unit": "", "valid_from": "1801-01-01", "valid_from_precision": "day", "value": "1801-01-01"}
+{"attribute": "first_spacecraft_visit", "entity": "Ceres", "fact_id": "B0206", "source_url_id": "", "unit": "", "valid_from": "2015-03-06", "valid_from_precision": "day", "value": "Dawn (orbit)"}
+{"attribute": "mean_radius", "entity": "Ceres", "fact_id": "B0005", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "469.7"}
+{"attribute": "moon_count", "entity": "Ceres", "fact_id": "F0049", "source_url_id": "", "unit": "moons", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "orbital_region", "entity": "Ceres", "fact_id": "B0016", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "asteroid belt"}
+{"attribute": "area", "entity": "Cetus", "fact_id": "K0042", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1231"}
+{"attribute": "iau_abbreviation", "entity": "Cetus", "fact_id": "K0041", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cet"}
+{"attribute": "area", "entity": "Chamaeleon", "fact_id": "K0044", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "132"}
+{"attribute": "iau_abbreviation", "entity": "Chamaeleon", "fact_id": "K0043", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cha"}
+{"attribute": "classification", "entity": "Chariklo", "fact_id": "B0042", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "centaur (minor planet)"}
+{"attribute": "ring_count", "entity": "Chariklo", "fact_id": "B0040", "source_url_id": "", "unit": "rings", "valid_from": "2014-03-26", "valid_from_precision": "day", "value": "2"}
+{"attribute": "discovery_date", "entity": "Charon", "fact_id": "D0014", "source_url_id": "", "unit": "", "valid_from": "1978-06-22", "valid_from_precision": "day", "value": "1978-06-22"}
+{"attribute": "classification", "entity": "Chiron", "fact_id": "B0043", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "centaur (minor planet, comet 95P)"}
+{"attribute": "ring_count", "entity": "Chiron", "fact_id": "B0041", "source_url_id": "", "unit": "rings", "valid_from": "2025-10", "valid_from_precision": "month", "value": "4"}
+{"attribute": "area", "entity": "Circinus", "fact_id": "K0046", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "93"}
+{"attribute": "iau_abbreviation", "entity": "Circinus", "fact_id": "K0045", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cir"}
+{"attribute": "area", "entity": "Columba", "fact_id": "K0048", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "270"}
+{"attribute": "iau_abbreviation", "entity": "Columba", "fact_id": "K0047", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Col"}
+{"attribute": "area", "entity": "Coma Berenices", "fact_id": "K0050", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "386"}
+{"attribute": "iau_abbreviation", "entity": "Coma Berenices", "fact_id": "K0049", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Com"}
+{"attribute": "next_expected_return", "entity": "Comet NEOWISE", "fact_id": "B0252", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "~8800 CE"}
+{"attribute": "orbital_period", "entity": "Comet NEOWISE", "fact_id": "B0052", "source_url_id": "", "unit": "years", "valid_from": "", "valid_from_precision": "", "value": "6800"}
+{"attribute": "area", "entity": "Corona Australis", "fact_id": "K0052", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "128"}
+{"attribute": "iau_abbreviation", "entity": "Corona Australis", "fact_id": "K0051", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "CrA"}
+{"attribute": "area", "entity": "Corona Borealis", "fact_id": "K0054", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "179"}
+{"attribute": "iau_abbreviation", "entity": "Corona Borealis", "fact_id": "K0053", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "CrB"}
+{"attribute": "area", "entity": "Corvus", "fact_id": "K0056", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "184"}
+{"attribute": "iau_abbreviation", "entity": "Corvus", "fact_id": "K0055", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Crv"}
+{"attribute": "area", "entity": "Crater", "fact_id": "K0058", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "282"}
+{"attribute": "iau_abbreviation", "entity": "Crater", "fact_id": "K0057", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Crt"}
+{"attribute": "area", "entity": "Crux", "fact_id": "K0060", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "68"}
+{"attribute": "iau_abbreviation", "entity": "Crux", "fact_id": "K0059", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cru"}
+{"attribute": "classification", "entity": "Curiosity", "fact_id": "B0343", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Curiosity", "fact_id": "S0020", "source_url_id": "", "unit": "", "valid_from": "2012-08-06", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operator", "entity": "Curiosity", "fact_id": "B0215", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "power_source", "entity": "Curiosity", "fact_id": "B0214", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "radioisotope (MMRTG)"}
+{"attribute": "area", "entity": "Cygnus", "fact_id": "K0062", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "804"}
+{"attribute": "iau_abbreviation", "entity": "Cygnus", "fact_id": "K0061", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Cyg"}
+{"attribute": "area", "entity": "Delphinus", "fact_id": "K0064", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "189"}
+{"attribute": "iau_abbreviation", "entity": "Delphinus", "fact_id": "K0063", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Del"}
+{"attribute": "discovery_date", "entity": "Despina", "fact_id": "B0310", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Despina", "fact_id": "B0321", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Dorado", "fact_id": "K0066", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "179"}
+{"attribute": "iau_abbreviation", "entity": "Dorado", "fact_id": "K0065", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Dor"}
+{"attribute": "area", "entity": "Draco", "fact_id": "K0068", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1083"}
+{"attribute": "iau_abbreviation", "entity": "Draco", "fact_id": "K0067", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Dra"}
+{"attribute": "crewed_launch_status", "entity": "ESA", "fact_id": "A0010", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (astronauts fly on partner vehicles)"}
+{"attribute": "record_most_distant_star", "entity": "Earendel", "fact_id": "R0006", "source_url_id": "", "unit": "", "valid_from": "2022-03-30", "valid_from_precision": "day", "value": "z ≈ 6.2"}
+{"attribute": "aphelion_distance", "entity": "Earth", "fact_id": "P0067", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "152.1"}
+{"attribute": "classification", "entity": "Earth", "fact_id": "B0294", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "terrestrial planet"}
+{"attribute": "equatorial_radius", "entity": "Earth", "fact_id": "P0011", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "6378"}
+{"attribute": "first_spacecraft_visit", "entity": "Earth", "fact_id": "V0008", "source_url_id": "", "unit": "", "valid_from": "1957-10-04", "valid_from_precision": "day", "value": "Sputnik 1 (orbit)"}
+{"attribute": "gravitational_force_on_moon", "entity": "Earth", "fact_id": "B0239", "source_url_id": "", "unit": "N", "valid_from": "", "valid_from_precision": "", "value": "198000000000000000000"}
+{"attribute": "magnetic_field_source", "entity": "Earth", "fact_id": "B0120", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "global field from an active internal dynamo"}
+{"attribute": "magnetic_field_strength", "entity": "Earth", "fact_id": "B0124", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "0.306"}
+{"attribute": "mass", "entity": "Earth", "fact_id": "P0003", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "5.9722"}
+{"attribute": "mean_density", "entity": "Earth", "fact_id": "P0019", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "5513"}
+{"attribute": "moon_count", "entity": "Earth", "fact_id": "F0044", "source_url_id": "", "unit": "moons", "valid_from": "", "valid_from_precision": "", "value": "1"}
+{"attribute": "orbital_eccentricity", "entity": "Earth", "fact_id": "P0075", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.017"}
+{"attribute": "orbital_period", "entity": "Earth", "fact_id": "P0043", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "365.2"}
+{"attribute": "parent_body", "entity": "Earth", "fact_id": "B0302", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Earth", "fact_id": "P0059", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "147.1"}
+{"attribute": "ring_count", "entity": "Earth", "fact_id": "B0031", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "rotation_direction", "entity": "Earth", "fact_id": "P0091", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Earth", "fact_id": "P0035", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "23.9"}
+{"attribute": "semi_major_axis", "entity": "Earth", "fact_id": "P0051", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "149.6"}
+{"attribute": "semi_major_axis_au", "entity": "Earth", "fact_id": "B0138", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "1.000"}
+{"attribute": "surface_gravity", "entity": "Earth", "fact_id": "P0027", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "9.8"}
+{"attribute": "surface_temperature", "entity": "Earth", "fact_id": "P0083", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "15"}
+{"attribute": "area", "entity": "Equuleus", "fact_id": "K0070", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "72"}
+{"attribute": "iau_abbreviation", "entity": "Equuleus", "fact_id": "K0069", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Equ"}
+{"attribute": "area", "entity": "Eridanus", "fact_id": "K0072", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1138"}
+{"attribute": "iau_abbreviation", "entity": "Eridanus", "fact_id": "K0071", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Eri"}
+{"attribute": "classification", "entity": "Eris", "fact_id": "S0006", "source_url_id": "", "unit": "", "valid_from": "2006-08-24", "valid_from_precision": "day", "value": "dwarf planet"}
+{"attribute": "designation", "entity": "Eris", "fact_id": "B0024", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "2003 UB313 (provisional)"}
+{"attribute": "discoverer", "entity": "Eris", "fact_id": "D0010", "source_url_id": "", "unit": "", "valid_from": "2005-01-05", "valid_from_precision": "day", "value": "Mike Brown, Chad Trujillo, David Rabinowitz"}
+{"attribute": "discovery_date", "entity": "Eris", "fact_id": "D0009", "source_url_id": "", "unit": "", "valid_from": "2005-01-05", "valid_from_precision": "day", "value": "2005-01-05"}
+{"attribute": "mean_density", "entity": "Eris", "fact_id": "B0007", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "2300"}
+{"attribute": "mean_radius", "entity": "Eris", "fact_id": "B0002", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1163"}
+{"attribute": "moon_count", "entity": "Eris", "fact_id": "F0033", "source_url_id": "", "unit": "moons", "valid_from": "2005-09", "valid_from_precision": "month", "value": "1"}
+{"attribute": "orbital_eccentricity", "entity": "Eris", "fact_id": "B0011", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.4407"}
+{"attribute": "orbital_region", "entity": "Eris", "fact_id": "B0020", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "semi_major_axis_au", "entity": "Eris", "fact_id": "B0014", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "68.05"}
+{"attribute": "discovery_date", "entity": "Europa", "fact_id": "D0016Eu", "source_url_id": "", "unit": "", "valid_from": "1610-01", "valid_from_precision": "month", "value": "1610-01"}
+{"attribute": "mean_radius", "entity": "Europa", "fact_id": "B0109", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1560.8"}
+{"attribute": "parent_body", "entity": "Europa", "fact_id": "B0115", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Jupiter"}
+{"attribute": "area", "entity": "Fornax", "fact_id": "K0074", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "398"}
+{"attribute": "iau_abbreviation", "entity": "Fornax", "fact_id": "K0073", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "For"}
+{"attribute": "record_longest_single_spaceflight_by_nation", "entity": "Frank Rubio", "fact_id": "R0010", "source_url_id": "", "unit": "", "valid_from": "2023-09-27", "valid_from_precision": "day", "value": "United States: 371 days"}
+{"attribute": "discovered_by", "entity": "GN-z11", "fact_id": "B0092", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Hubble Space Telescope"}
+{"attribute": "record_most_distant_galaxy", "entity": "GN-z11", "fact_id": "R0001", "source_url_id": "", "unit": "", "valid_from": "2016-03-03", "valid_from_precision": "day", "value": "z ≈ 11.1 (spectroscopic)"}
+{"attribute": "instrument_of", "entity": "GRAVITY", "fact_id": "B0235", "source_url_id": "", "unit": "", "valid_from": "2021-12-14", "valid_from_precision": "day", "value": "Very Large Telescope Interferometer"}
+{"attribute": "detection_date", "entity": "GW150914", "fact_id": "D0025", "source_url_id": "", "unit": "", "valid_from": "2015-09-14", "valid_from_precision": "day", "value": "2015-09-14"}
+{"attribute": "detector", "entity": "GW150914", "fact_id": "B0097", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "LIGO (Hanford and Livingston)"}
+{"attribute": "record_first_gravitational_wave_detection", "entity": "GW150914", "fact_id": "B0096", "source_url_id": "", "unit": "", "valid_from": "2016-02-11", "valid_from_precision": "day", "value": "GW150914 by LIGO (ground-based detectors); detected 2015-09-14, announced 2016-02-11"}
+{"attribute": "classification", "entity": "GW170729", "fact_id": "B0264", "source_url_id": "", "unit": "", "valid_from": "2017-07-29", "valid_from_precision": "day", "value": "binary black hole merger"}
+{"attribute": "classification", "entity": "GW170809", "fact_id": "B0265", "source_url_id": "", "unit": "", "valid_from": "2017-08-09", "valid_from_precision": "day", "value": "binary black hole merger"}
+{"attribute": "optical_counterpart", "entity": "GW170817", "fact_id": "B0085", "source_url_id": "", "unit": "", "valid_from": "2017-08-17", "valid_from_precision": "day", "value": "AT 2017gfo (kilonova)"}
+{"attribute": "classification", "entity": "GW170818", "fact_id": "B0266", "source_url_id": "", "unit": "", "valid_from": "2017-08-18", "valid_from_precision": "day", "value": "binary black hole merger"}
+{"attribute": "classification", "entity": "GW170823", "fact_id": "B0267", "source_url_id": "", "unit": "", "valid_from": "2017-08-23", "valid_from_precision": "day", "value": "binary black hole merger"}
+{"attribute": "detected_by", "entity": "GW190408_181802", "fact_id": "B0254", "source_url_id": "", "unit": "", "valid_from": "2019-04-08", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "detector", "entity": "GW190408_181802", "fact_id": "B0099", "source_url_id": "", "unit": "", "valid_from": "2019-04-08", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "detected_by", "entity": "GW190412", "fact_id": "B0255", "source_url_id": "", "unit": "", "valid_from": "2019-04-12", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "detected_by", "entity": "GW190413_052954", "fact_id": "B0256", "source_url_id": "", "unit": "", "valid_from": "2019-04-13", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "detected_by", "entity": "GW190413_134308", "fact_id": "B0257", "source_url_id": "", "unit": "", "valid_from": "2019-04-13", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "announced_by", "entity": "GWTC-1", "fact_id": "B0098", "source_url_id": "", "unit": "", "valid_from": "2018-12-01", "valid_from_precision": "day", "value": "LIGO–Virgo network"}
+{"attribute": "operator", "entity": "Gaia", "fact_id": "B0089", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "ESA"}
+{"attribute": "source_count", "entity": "Gaia DR1", "fact_id": "B0090", "source_url_id": "", "unit": "sources", "valid_from": "2016-09-14", "valid_from_precision": "day", "value": "1142679769"}
+{"attribute": "release_date", "entity": "Gaia DR3", "fact_id": "B0088", "source_url_id": "", "unit": "", "valid_from": "2022-06-13", "valid_from_precision": "day", "value": "2022-06-13"}
+{"attribute": "source_count", "entity": "Gaia DR3", "fact_id": "B0087", "source_url_id": "", "unit": "sources", "valid_from": "2022-06-13", "valid_from_precision": "day", "value": "1811709771"}
+{"attribute": "discovery_date", "entity": "Galatea", "fact_id": "B0311", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Galatea", "fact_id": "B0322", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "operational_status", "entity": "Galileo", "fact_id": "B0244", "source_url_id": "", "unit": "", "valid_from": "1989-10-18", "valid_from_precision": "day", "value": "active"}
+{"attribute": "atmospheric_entry_date", "entity": "Galileo probe", "fact_id": "B0153", "source_url_id": "", "unit": "", "valid_from": "1995-12-07", "valid_from_precision": "day", "value": "1995-12-07"}
+{"attribute": "entered_atmosphere_of", "entity": "Galileo probe", "fact_id": "B0258", "source_url_id": "", "unit": "", "valid_from": "1995-12-07", "valid_from_precision": "day", "value": "Jupiter"}
+{"attribute": "landing_status", "entity": "Galileo probe", "fact_id": "B0259", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no_landing"}
+{"attribute": "mission_outcome", "entity": "Galileo probe", "fact_id": "B0260", "source_url_id": "", "unit": "", "valid_from": "1995-12-08", "valid_from_precision": "day", "value": "destroyed_in_atmosphere"}
+{"attribute": "operational_status", "entity": "Galileo probe", "fact_id": "S0018", "source_url_id": "", "unit": "", "valid_from": "2003-09-21", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "discovery_date", "entity": "Ganymede", "fact_id": "D0016Ga", "source_url_id": "", "unit": "", "valid_from": "1610-01", "valid_from_precision": "month", "value": "1610-01"}
+{"attribute": "mean_radius", "entity": "Ganymede", "fact_id": "B0105", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "2634.1"}
+{"attribute": "parent_body", "entity": "Ganymede", "fact_id": "B0112", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Jupiter"}
+{"attribute": "area", "entity": "Gemini", "fact_id": "K0076", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "514"}
+{"attribute": "iau_abbreviation", "entity": "Gemini", "fact_id": "K0075", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Gem"}
+{"attribute": "parent_body", "entity": "Geminids", "fact_id": "B0046", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "(3200) Phaethon"}
+{"attribute": "confirmation_status", "entity": "Gliese 581g", "fact_id": "B0064", "source_url_id": "", "unit": "", "valid_from": "2010-09-29", "valid_from_precision": "day", "value": "claimed, not confirmed"}
+{"attribute": "designation", "entity": "Gonggong", "fact_id": "B0023", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "(225088) Gonggong I"}
+{"attribute": "moon_count", "entity": "Gonggong", "fact_id": "F0050", "source_url_id": "", "unit": "moons", "valid_from": "2016-10", "valid_from_precision": "month", "value": "1"}
+{"attribute": "area", "entity": "Grus", "fact_id": "K0078", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "366"}
+{"attribute": "iau_abbreviation", "entity": "Grus", "fact_id": "K0077", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Gru"}
+{"attribute": "classification", "entity": "HAT-P-67 b", "fact_id": "B0336", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet (confirmed)"}
+{"attribute": "mean_radius", "entity": "HAT-P-67 b", "fact_id": "B0065", "source_url_id": "", "unit": "Jupiter radii", "valid_from": "", "valid_from_precision": "", "value": "2.14"}
+{"attribute": "record_first_exoplanet_atmospheric_water", "entity": "HD 189733 b", "fact_id": "B0059", "source_url_id": "", "unit": "", "valid_from": "2007-07-11", "valid_from_precision": "day", "value": "HD 189733 b (water vapor)"}
+{"attribute": "record_most_eccentric_exoplanet", "entity": "HD 20782 b", "fact_id": "R0015", "source_url_id": "", "unit": "", "valid_from": "2016-02-28", "valid_from_precision": "day", "value": "e ≈ 0.96"}
+{"attribute": "discovery_date", "entity": "Halimede", "fact_id": "B0314", "source_url_id": "", "unit": "", "valid_from": "2002", "valid_from_precision": "year", "value": "2002"}
+{"attribute": "parent_body", "entity": "Halimede", "fact_id": "B0325", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "classification", "entity": "Haumea", "fact_id": "S0008", "source_url_id": "", "unit": "", "valid_from": "2008-09-17", "valid_from_precision": "day", "value": "dwarf planet"}
+{"attribute": "discoverer", "entity": "Haumea", "fact_id": "D0011", "source_url_id": "", "unit": "", "valid_from": "2004-12-28", "valid_from_precision": "day", "value": "disputed: Brown team (Caltech) / Ortiz team (Sierra Nevada)"}
+{"attribute": "discovery_date", "entity": "Haumea", "fact_id": "B0021", "source_url_id": "", "unit": "", "valid_from": "2004-12-28", "valid_from_precision": "day", "value": "2004-12-28"}
+{"attribute": "mean_density", "entity": "Haumea", "fact_id": "B0008", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "2050"}
+{"attribute": "mean_radius", "entity": "Haumea", "fact_id": "B0003", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "772"}
+{"attribute": "moon_count", "entity": "Haumea", "fact_id": "F0051", "source_url_id": "", "unit": "moons", "valid_from": "2005-07", "valid_from_precision": "month", "value": "1"}
+{"attribute": "moon_count", "entity": "Haumea", "fact_id": "F0034", "source_url_id": "", "unit": "moons", "valid_from": "2005-11", "valid_from_precision": "month", "value": "2"}
+{"attribute": "nickname", "entity": "Haumea", "fact_id": "B0025", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Santa (Brown team nickname)"}
+{"attribute": "orbital_region", "entity": "Haumea", "fact_id": "B0018", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "record_first_ringed_kbo", "entity": "Haumea", "fact_id": "B0026", "source_url_id": "", "unit": "", "valid_from": "2017-10-12", "valid_from_precision": "day", "value": "Haumea (ring announced)"}
+{"attribute": "area", "entity": "Hercules", "fact_id": "K0080", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1225"}
+{"attribute": "iau_abbreviation", "entity": "Hercules", "fact_id": "K0079", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Her"}
+{"attribute": "discovery_date", "entity": "Hippocamp", "fact_id": "D0019", "source_url_id": "", "unit": "", "valid_from": "2013-07-01", "valid_from_precision": "day", "value": "2013-07-01"}
+{"attribute": "parent_body", "entity": "Hippocamp", "fact_id": "B0331", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Horologium", "fact_id": "K0082", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "249"}
+{"attribute": "iau_abbreviation", "entity": "Horologium", "fact_id": "K0081", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Hor"}
+{"attribute": "operational_status", "entity": "Hubble Space Telescope", "fact_id": "S0026", "source_url_id": "", "unit": "", "valid_from": "1990-04-24", "valid_from_precision": "day", "value": "active"}
+{"attribute": "area", "entity": "Hydra", "fact_id": "K0084", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1303"}
+{"attribute": "iau_abbreviation", "entity": "Hydra", "fact_id": "K0083", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Hya"}
+{"attribute": "record_largest_constellation", "entity": "Hydra", "fact_id": "R0014", "source_url_id": "", "unit": "", "valid_from": "1930", "valid_from_precision": "year", "value": "1303 square degrees"}
+{"attribute": "area", "entity": "Hydrus", "fact_id": "K0086", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "243"}
+{"attribute": "iau_abbreviation", "entity": "Hydrus", "fact_id": "K0085", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Hyi"}
+{"attribute": "count", "entity": "IAU constellations", "fact_id": "K0177", "source_url_id": "", "unit": "constellations", "valid_from": "1922", "valid_from_precision": "year", "value": "88"}
+{"attribute": "crewed_launch_status", "entity": "ISRO", "fact_id": "A0008", "source_url_id": "", "unit": "", "valid_from": "2018", "valid_from_precision": "year", "value": "planned"}
+{"attribute": "crewed_launch_target", "entity": "ISRO", "fact_id": "A0009", "source_url_id": "", "unit": "", "valid_from": "2027", "valid_from_precision": "year", "value": "NET Q2 2027"}
+{"attribute": "record_most_distant_star", "entity": "Icarus", "fact_id": "R0005", "source_url_id": "", "unit": "", "valid_from": "2018-04-02", "valid_from_precision": "day", "value": "z ≈ 1.49"}
+{"attribute": "operational_status", "entity": "InSight", "fact_id": "B0247", "source_url_id": "", "unit": "", "valid_from": "2018-11-26", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "InSight", "fact_id": "S0024", "source_url_id": "", "unit": "", "valid_from": "2022-12-21", "valid_from_precision": "day", "value": "44910"}
+{"attribute": "area", "entity": "Indus", "fact_id": "K0088", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "294"}
+{"attribute": "iau_abbreviation", "entity": "Indus", "fact_id": "K0087", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ind"}
+{"attribute": "discovery_date", "entity": "Io", "fact_id": "D0016Io", "source_url_id": "", "unit": "", "valid_from": "1610-01", "valid_from_precision": "month", "value": "1610-01"}
+{"attribute": "mean_radius", "entity": "Io", "fact_id": "B0108", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1821.6"}
+{"attribute": "parent_body", "entity": "Io", "fact_id": "B0114", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Jupiter"}
+{"attribute": "discovered_by", "entity": "JADES-GS-z13-0", "fact_id": "B0093", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "James Webb Space Telescope"}
+{"attribute": "record_most_distant_galaxy", "entity": "JADES-GS-z13-0", "fact_id": "R0002", "source_url_id": "", "unit": "", "valid_from": "2022-10", "valid_from_precision": "month", "value": "z ≈ 13.20 (spectroscopic)"}
+{"attribute": "discovered_by", "entity": "JADES-GS-z14-0", "fact_id": "B0094", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "James Webb Space Telescope"}
+{"attribute": "record_most_distant_galaxy", "entity": "JADES-GS-z14-0", "fact_id": "R0003", "source_url_id": "", "unit": "", "valid_from": "2024-05-30", "valid_from_precision": "day", "value": "z ≈ 14.32 (spectroscopic)"}
+{"attribute": "redshift", "entity": "JADES-GS-z14-0", "fact_id": "B0091", "source_url_id": "", "unit": "", "valid_from": "2024-05-30", "valid_from_precision": "day", "value": "14.32"}
+{"attribute": "crewed_launch_status", "entity": "JAXA", "fact_id": "A0011", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none (astronauts fly on partner vehicles)"}
+{"attribute": "operational_status", "entity": "James Webb Space Telescope", "fact_id": "S0027", "source_url_id": "", "unit": "", "valid_from": "2022-07-12", "valid_from_precision": "day", "value": "active"}
+{"attribute": "crew_role", "entity": "John Young", "fact_id": "B0197", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Apollo 10 command module pilot (alone in lunar orbit 1969-05-22)"}
+{"attribute": "record_first_repeat_spaceflight", "entity": "Joseph A. Walker", "fact_id": "R0013", "source_url_id": "", "unit": "", "valid_from": "1963-08-22", "valid_from_precision": "day", "value": "X-15 Flight 90 / 91"}
+{"attribute": "operational_status", "entity": "Juno", "fact_id": "S0031", "source_url_id": "", "unit": "", "valid_from": "2016-07-05", "valid_from_precision": "day", "value": "active"}
+{"attribute": "aphelion_distance", "entity": "Jupiter", "fact_id": "P0069", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "816.4"}
+{"attribute": "classification", "entity": "Jupiter", "fact_id": "B0296", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "gas giant"}
+{"attribute": "equatorial_radius", "entity": "Jupiter", "fact_id": "P0013", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "71492"}
+{"attribute": "first_spacecraft_visit", "entity": "Jupiter", "fact_id": "V0003", "source_url_id": "", "unit": "", "valid_from": "1973-12-03", "valid_from_precision": "day", "value": "Pioneer 10 (flyby)"}
+{"attribute": "magnetic_field_strength", "entity": "Jupiter", "fact_id": "B0125", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "4.30"}
+{"attribute": "mass", "entity": "Jupiter", "fact_id": "P0005", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "1898.13"}
+{"attribute": "mean_density", "entity": "Jupiter", "fact_id": "P0021", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "1326"}
+{"attribute": "mean_radius", "entity": "Jupiter", "fact_id": "B0069", "source_url_id": "", "unit": "Jupiter radii", "valid_from": "", "valid_from_precision": "", "value": "1.00"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0001", "source_url_id": "", "unit": "moons", "valid_from": "1892-09-09", "valid_from_precision": "day", "value": "5"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0002", "source_url_id": "", "unit": "moons", "valid_from": "1905-01", "valid_from_precision": "month", "value": "6"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0003", "source_url_id": "", "unit": "moons", "valid_from": "1951-09-29", "valid_from_precision": "day", "value": "12"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0004", "source_url_id": "", "unit": "moons", "valid_from": "1974-09-14", "valid_from_precision": "day", "value": "13"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0005", "source_url_id": "", "unit": "moons", "valid_from": "2017-06", "valid_from_precision": "month", "value": "69"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0006", "source_url_id": "", "unit": "moons", "valid_from": "2018-07-17", "valid_from_precision": "day", "value": "79"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0007", "source_url_id": "", "unit": "moons", "valid_from": "2021-11-15", "valid_from_precision": "day", "value": "80"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0008", "source_url_id": "", "unit": "moons", "valid_from": "2023-02", "valid_from_precision": "month", "value": "95"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0009", "source_url_id": "", "unit": "moons", "valid_from": "2025-04", "valid_from_precision": "month", "value": "97"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0039", "source_url_id": "", "unit": "moons", "valid_from": "2026-03-26", "valid_from_precision": "day", "value": "101"}
+{"attribute": "moon_count", "entity": "Jupiter", "fact_id": "F0040", "source_url_id": "", "unit": "moons", "valid_from": "2026-04-09", "valid_from_precision": "day", "value": "115"}
+{"attribute": "naked_eye_visibility", "entity": "Jupiter", "fact_id": "B0132", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Jupiter", "fact_id": "P0077", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.049"}
+{"attribute": "orbital_period", "entity": "Jupiter", "fact_id": "P0045", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "4331"}
+{"attribute": "parent_body", "entity": "Jupiter", "fact_id": "B0304", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Jupiter", "fact_id": "P0061", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "740.6"}
+{"attribute": "ring_count", "entity": "Jupiter", "fact_id": "B0033", "source_url_id": "", "unit": "rings", "valid_from": "1979-03", "valid_from_precision": "month", "value": "4"}
+{"attribute": "ring_material", "entity": "Jupiter", "fact_id": "B0332", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "dust (fine particles knocked off the small inner moons)"}
+{"attribute": "rotation_direction", "entity": "Jupiter", "fact_id": "P0093", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Jupiter", "fact_id": "P0037", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "9.9"}
+{"attribute": "semi_major_axis", "entity": "Jupiter", "fact_id": "P0053", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "778.5"}
+{"attribute": "semi_major_axis_au", "entity": "Jupiter", "fact_id": "B0140", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "5.2"}
+{"attribute": "surface_gravity", "entity": "Jupiter", "fact_id": "P0029", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "24.79"}
+{"attribute": "surface_temperature", "entity": "Jupiter", "fact_id": "P0085", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "-108"}
+{"attribute": "surface_type", "entity": "Jupiter", "fact_id": "B0261", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no solid surface"}
+{"attribute": "classification", "entity": "KOI-1843", "fact_id": "B0279", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "main-sequence star (low-mass)"}
+{"attribute": "mass", "entity": "KOI-1843", "fact_id": "B0277", "source_url_id": "", "unit": "solar masses", "valid_from": "", "valid_from_precision": "", "value": "0.46"}
+{"attribute": "surface_temperature", "entity": "KOI-1843", "fact_id": "B0278", "source_url_id": "", "unit": "K", "valid_from": "", "valid_from_precision": "", "value": "3584"}
+{"attribute": "classification", "entity": "KOI-1843.03", "fact_id": "B0274", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet"}
+{"attribute": "orbital_period", "entity": "KOI-1843.03", "fact_id": "B0275", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "4.245"}
+{"attribute": "parent_body", "entity": "KOI-1843.03", "fact_id": "B0276", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "KOI-1843"}
+{"attribute": "record_shortest_exoplanet_orbital_period", "entity": "KOI-1843.03", "fact_id": "B0054", "source_url_id": "", "unit": "", "valid_from": "2013-07-15", "valid_from_precision": "day", "value": "KOI-1843.03: 4.245 hours (main-sequence host)"}
+{"attribute": "operational_status", "entity": "Kepler space telescope", "fact_id": "B0250", "source_url_id": "", "unit": "", "valid_from": "2009-03-06", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Kepler space telescope", "fact_id": "S0029", "source_url_id": "", "unit": "", "valid_from": "2018-10-30", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "mass", "entity": "Kepler-10b", "fact_id": "B0056", "source_url_id": "", "unit": "Earth masses", "valid_from": "", "valid_from_precision": "", "value": "3.26"}
+{"attribute": "confirmation_status", "entity": "Kepler-452b", "fact_id": "B0063", "source_url_id": "", "unit": "", "valid_from": "2015-07-23", "valid_from_precision": "day", "value": "confirmed exoplanet"}
+{"attribute": "classification", "entity": "Kepler-7 b", "fact_id": "B0339", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet (confirmed)"}
+{"attribute": "mean_radius", "entity": "Kepler-7 b", "fact_id": "B0068", "source_url_id": "", "unit": "Jupiter radii", "valid_from": "", "valid_from_precision": "", "value": "1.622"}
+{"attribute": "planet_count", "entity": "Kepler-90", "fact_id": "B0291", "source_url_id": "", "unit": "planets", "valid_from": "2017-12-14", "valid_from_precision": "day", "value": "8"}
+{"attribute": "record_most_planets_star_system", "entity": "Kepler-90", "fact_id": "B0057", "source_url_id": "", "unit": "", "valid_from": "2017-12-14", "valid_from_precision": "day", "value": "Kepler-90: 8 planets"}
+{"attribute": "mass", "entity": "LHS 1140 b", "fact_id": "B0060", "source_url_id": "", "unit": "Earth masses", "valid_from": "2024", "valid_from_precision": "year", "value": "5.60"}
+{"attribute": "operator", "entity": "LISA", "fact_id": "B0236", "source_url_id": "", "unit": "", "valid_from": "2025-06-17", "valid_from_precision": "day", "value": "ESA"}
+{"attribute": "planned_launch_date", "entity": "LISA", "fact_id": "B0100", "source_url_id": "", "unit": "", "valid_from": "2024-01-25", "valid_from_precision": "day", "value": "2035"}
+{"attribute": "program_goal", "entity": "LISA", "fact_id": "B0237", "source_url_id": "", "unit": "", "valid_from": "2025-06-17", "valid_from_precision": "day", "value": "detect and study low-frequency gravitational waves from space"}
+{"attribute": "area", "entity": "Lacerta", "fact_id": "K0090", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "201"}
+{"attribute": "iau_abbreviation", "entity": "Lacerta", "fact_id": "K0089", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lac"}
+{"attribute": "discovery_date", "entity": "Laomedeia", "fact_id": "B0316", "source_url_id": "", "unit": "", "valid_from": "2002", "valid_from_precision": "year", "value": "2002"}
+{"attribute": "parent_body", "entity": "Laomedeia", "fact_id": "B0327", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "discovery_date", "entity": "Larissa", "fact_id": "B0312", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Larissa", "fact_id": "B0323", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Leo", "fact_id": "K0092", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "947"}
+{"attribute": "iau_abbreviation", "entity": "Leo", "fact_id": "K0091", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Leo"}
+{"attribute": "area", "entity": "Leo Minor", "fact_id": "K0094", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "232"}
+{"attribute": "iau_abbreviation", "entity": "Leo Minor", "fact_id": "K0093", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "LMi"}
+{"attribute": "area", "entity": "Lepus", "fact_id": "K0096", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "290"}
+{"attribute": "iau_abbreviation", "entity": "Lepus", "fact_id": "K0095", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lep"}
+{"attribute": "area", "entity": "Libra", "fact_id": "K0098", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "538"}
+{"attribute": "iau_abbreviation", "entity": "Libra", "fact_id": "K0097", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lib"}
+{"attribute": "area", "entity": "Lupus", "fact_id": "K0100", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "334"}
+{"attribute": "iau_abbreviation", "entity": "Lupus", "fact_id": "K0099", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lup"}
+{"attribute": "area", "entity": "Lynx", "fact_id": "K0102", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "545"}
+{"attribute": "iau_abbreviation", "entity": "Lynx", "fact_id": "K0101", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lyn"}
+{"attribute": "area", "entity": "Lyra", "fact_id": "K0104", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "286"}
+{"attribute": "iau_abbreviation", "entity": "Lyra", "fact_id": "K0103", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Lyr"}
+{"attribute": "observed_by", "entity": "M87*", "fact_id": "B0221", "source_url_id": "", "unit": "", "valid_from": "2019-04-10", "valid_from_precision": "day", "value": "Event Horizon Telescope"}
+{"attribute": "observing_wavelength", "entity": "M87*", "fact_id": "B0084", "source_url_id": "", "unit": "mm", "valid_from": "2019-04-10", "valid_from_precision": "day", "value": "1.3"}
+{"attribute": "classification", "entity": "Makemake", "fact_id": "S0007", "source_url_id": "", "unit": "", "valid_from": "2008-07-19", "valid_from_precision": "day", "value": "dwarf planet"}
+{"attribute": "discovery_date", "entity": "Makemake", "fact_id": "D0012", "source_url_id": "", "unit": "", "valid_from": "2005-03-31", "valid_from_precision": "day", "value": "2005-03-31"}
+{"attribute": "mean_density", "entity": "Makemake", "fact_id": "B0009", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "1760"}
+{"attribute": "mean_radius", "entity": "Makemake", "fact_id": "B0004", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "715"}
+{"attribute": "moon_count", "entity": "Makemake", "fact_id": "F0048", "source_url_id": "", "unit": "moons", "valid_from": "2016-04-26", "valid_from_precision": "day", "value": "1"}
+{"attribute": "natural_satellite", "entity": "Makemake", "fact_id": "B0222", "source_url_id": "", "unit": "", "valid_from": "2016-04-26", "valid_from_precision": "day", "value": "S/2015 (136472) 1"}
+{"attribute": "orbital_region", "entity": "Makemake", "fact_id": "B0019", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "ring_count", "entity": "Makemake", "fact_id": "B0028", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "record_longest_single_spaceflight_by_nation", "entity": "Mark Vande Hei", "fact_id": "R0009", "source_url_id": "", "unit": "", "valid_from": "2022-03-30", "valid_from_precision": "day", "value": "United States: 355 days"}
+{"attribute": "aphelion_distance", "entity": "Mars", "fact_id": "P0068", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "249.3"}
+{"attribute": "classification", "entity": "Mars", "fact_id": "B0295", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "terrestrial planet"}
+{"attribute": "crewed_landing", "entity": "Mars", "fact_id": "B0146", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none"}
+{"attribute": "equatorial_radius", "entity": "Mars", "fact_id": "P0012", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "3396"}
+{"attribute": "first_spacecraft_visit", "entity": "Mars", "fact_id": "V0002", "source_url_id": "", "unit": "", "valid_from": "1965-07-15", "valid_from_precision": "day", "value": "Mariner 4 (flyby)"}
+{"attribute": "magnetic_field_source", "entity": "Mars", "fact_id": "B0122", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no global field (crustal remanent magnetism only)"}
+{"attribute": "mass", "entity": "Mars", "fact_id": "P0004", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "0.642"}
+{"attribute": "mean_density", "entity": "Mars", "fact_id": "P0020", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "3934"}
+{"attribute": "moon_count", "entity": "Mars", "fact_id": "F0031", "source_url_id": "", "unit": "moons", "valid_from": "1877-08", "valid_from_precision": "month", "value": "2"}
+{"attribute": "naked_eye_visibility", "entity": "Mars", "fact_id": "B0131", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Mars", "fact_id": "P0076", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.094"}
+{"attribute": "orbital_period", "entity": "Mars", "fact_id": "P0044", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "687.0"}
+{"attribute": "parent_body", "entity": "Mars", "fact_id": "B0303", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Mars", "fact_id": "P0060", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "206.7"}
+{"attribute": "ring_count", "entity": "Mars", "fact_id": "B0032", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "rotation_direction", "entity": "Mars", "fact_id": "P0092", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Mars", "fact_id": "P0036", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "24.6"}
+{"attribute": "semi_major_axis", "entity": "Mars", "fact_id": "P0052", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "228.0"}
+{"attribute": "semi_major_axis_au", "entity": "Mars", "fact_id": "B0139", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "1.52"}
+{"attribute": "surface_gravity", "entity": "Mars", "fact_id": "P0028", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "3.7"}
+{"attribute": "surface_temperature", "entity": "Mars", "fact_id": "P0084", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "-59"}
+{"attribute": "area", "entity": "Mensa", "fact_id": "K0106", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "153"}
+{"attribute": "iau_abbreviation", "entity": "Mensa", "fact_id": "K0105", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Men"}
+{"attribute": "aphelion_distance", "entity": "Mercury", "fact_id": "P0065", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "69.8"}
+{"attribute": "classification", "entity": "Mercury", "fact_id": "B0292", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "terrestrial planet"}
+{"attribute": "equatorial_radius", "entity": "Mercury", "fact_id": "P0009", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "2441"}
+{"attribute": "first_spacecraft_visit", "entity": "Mercury", "fact_id": "V0004", "source_url_id": "", "unit": "", "valid_from": "1974-03-29", "valid_from_precision": "day", "value": "Mariner 10 (flyby)"}
+{"attribute": "magnetic_field_source", "entity": "Mercury", "fact_id": "B0119", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "global field from an active internal dynamo"}
+{"attribute": "magnetic_field_strength", "entity": "Mercury", "fact_id": "B0123", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "0.002"}
+{"attribute": "mass", "entity": "Mercury", "fact_id": "P0001", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "0.330"}
+{"attribute": "mean_density", "entity": "Mercury", "fact_id": "P0017", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "5429"}
+{"attribute": "moon_count", "entity": "Mercury", "fact_id": "F0042", "source_url_id": "", "unit": "moons", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "naked_eye_visibility", "entity": "Mercury", "fact_id": "B0129", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Mercury", "fact_id": "P0073", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.206"}
+{"attribute": "orbital_period", "entity": "Mercury", "fact_id": "P0041", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "88.0"}
+{"attribute": "parent_body", "entity": "Mercury", "fact_id": "B0300", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Mercury", "fact_id": "P0057", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "46.0"}
+{"attribute": "ring_count", "entity": "Mercury", "fact_id": "B0029", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "rotation_direction", "entity": "Mercury", "fact_id": "P0089", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Mercury", "fact_id": "P0033", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "1407.6"}
+{"attribute": "semi_major_axis", "entity": "Mercury", "fact_id": "P0049", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "57.9"}
+{"attribute": "semi_major_axis_au", "entity": "Mercury", "fact_id": "B0136", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "0.39"}
+{"attribute": "surface_gravity", "entity": "Mercury", "fact_id": "P0025", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "3.7"}
+{"attribute": "surface_liquid_water", "entity": "Mercury", "fact_id": "B0148", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none"}
+{"attribute": "surface_temperature", "entity": "Mercury", "fact_id": "P0081", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "167"}
+{"attribute": "crew_role", "entity": "Michael Collins", "fact_id": "B0196", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Apollo 11 command module pilot (stayed in lunar orbit; did not walk on the Moon)"}
+{"attribute": "area", "entity": "Microscopium", "fact_id": "K0108", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "210"}
+{"attribute": "iau_abbreviation", "entity": "Microscopium", "fact_id": "K0107", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Mic"}
+{"attribute": "discovered_by", "entity": "MoM-z14", "fact_id": "B0095", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "James Webb Space Telescope"}
+{"attribute": "record_most_distant_galaxy", "entity": "MoM-z14", "fact_id": "R0004", "source_url_id": "", "unit": "", "valid_from": "2025-05", "valid_from_precision": "month", "value": "z ≈ 14.44 (spectroscopic)"}
+{"attribute": "area", "entity": "Monoceros", "fact_id": "K0110", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "482"}
+{"attribute": "iau_abbreviation", "entity": "Monoceros", "fact_id": "K0109", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Mon"}
+{"attribute": "equatorial_radius", "entity": "Moon", "fact_id": "P0098", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1737.5"}
+{"attribute": "mass", "entity": "Moon", "fact_id": "P0097", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "0.073"}
+{"attribute": "mean_density", "entity": "Moon", "fact_id": "P0102", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "3340"}
+{"attribute": "mean_radius", "entity": "Moon", "fact_id": "B0111", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1737.4"}
+{"attribute": "orbital_period", "entity": "Moon", "fact_id": "P0100", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "27.3"}
+{"attribute": "parent_body", "entity": "Moon", "fact_id": "B0118", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Earth"}
+{"attribute": "rotation_period", "entity": "Moon", "fact_id": "P0099", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "655.7"}
+{"attribute": "semi_major_axis", "entity": "Moon", "fact_id": "P0101", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "0.384"}
+{"attribute": "surface_gravity", "entity": "Moon", "fact_id": "P0103", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "1.6"}
+{"attribute": "tidal_locking", "entity": "Moon", "fact_id": "B0149", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "synchronous rotation (same face toward Earth; all sides receive sunlight)"}
+{"attribute": "area", "entity": "Musca", "fact_id": "K0112", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "138"}
+{"attribute": "iau_abbreviation", "entity": "Musca", "fact_id": "K0111", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Mus"}
+{"attribute": "crewed_launch_status", "entity": "NASA", "fact_id": "A0004", "source_url_id": "", "unit": "", "valid_from": "1961-05-05", "valid_from_precision": "day", "value": "achieved"}
+{"attribute": "own_crewed_vehicle_in_service", "entity": "NASA", "fact_id": "A0005", "source_url_id": "", "unit": "", "valid_from": "2011-07-21", "valid_from_precision": "day", "value": "no"}
+{"attribute": "own_crewed_vehicle_in_service", "entity": "NASA", "fact_id": "A0006", "source_url_id": "", "unit": "", "valid_from": "2020-05-30", "valid_from_precision": "day", "value": "yes (Commercial Crew, SpaceX Crew Dragon)"}
+{"attribute": "discovery_date", "entity": "Naiad", "fact_id": "B0308", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Naiad", "fact_id": "B0319", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "aphelion_distance", "entity": "Neptune", "fact_id": "P0072", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "4558.9"}
+{"attribute": "classification", "entity": "Neptune", "fact_id": "B0299", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "ice giant"}
+{"attribute": "discoverer", "entity": "Neptune", "fact_id": "D0004", "source_url_id": "", "unit": "", "valid_from": "1846-09-23", "valid_from_precision": "day", "value": "Johann Gottfried Galle"}
+{"attribute": "discovery_date", "entity": "Neptune", "fact_id": "D0003", "source_url_id": "", "unit": "", "valid_from": "1846-09-23", "valid_from_precision": "day", "value": "1846-09-23"}
+{"attribute": "equatorial_radius", "entity": "Neptune", "fact_id": "P0016", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "24764"}
+{"attribute": "first_spacecraft_visit", "entity": "Neptune", "fact_id": "V0007", "source_url_id": "", "unit": "", "valid_from": "1989-08-25", "valid_from_precision": "day", "value": "Voyager 2 (flyby)"}
+{"attribute": "magnetic_field_strength", "entity": "Neptune", "fact_id": "B0128", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "0.142"}
+{"attribute": "mass", "entity": "Neptune", "fact_id": "P0008", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "102.409"}
+{"attribute": "mean_density", "entity": "Neptune", "fact_id": "P0024", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "1638"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0024", "source_url_id": "", "unit": "moons", "valid_from": "1949-05", "valid_from_precision": "month", "value": "2"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0025", "source_url_id": "", "unit": "moons", "valid_from": "1989-07-07", "valid_from_precision": "day", "value": "3"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0026", "source_url_id": "", "unit": "moons", "valid_from": "1989-08-03", "valid_from_precision": "day", "value": "6"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0027", "source_url_id": "", "unit": "moons", "valid_from": "1989-08-25", "valid_from_precision": "day", "value": "8"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0028", "source_url_id": "", "unit": "moons", "valid_from": "2003-01-13", "valid_from_precision": "day", "value": "11"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0029", "source_url_id": "", "unit": "moons", "valid_from": "2003-09", "valid_from_precision": "month", "value": "13"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0035", "source_url_id": "", "unit": "moons", "valid_from": "2013-07-15", "valid_from_precision": "day", "value": "14"}
+{"attribute": "moon_count", "entity": "Neptune", "fact_id": "F0030", "source_url_id": "", "unit": "moons", "valid_from": "2024-02-23", "valid_from_precision": "day", "value": "16"}
+{"attribute": "naked_eye_visibility", "entity": "Neptune", "fact_id": "B0135", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "not visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Neptune", "fact_id": "P0080", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.010"}
+{"attribute": "orbital_period", "entity": "Neptune", "fact_id": "P0048", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "59800"}
+{"attribute": "parent_body", "entity": "Neptune", "fact_id": "B0307", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Neptune", "fact_id": "P0064", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "4471.1"}
+{"attribute": "ring_count", "entity": "Neptune", "fact_id": "B0038", "source_url_id": "", "unit": "rings", "valid_from": "1989-08", "valid_from_precision": "month", "value": "5"}
+{"attribute": "ring_material", "entity": "Neptune", "fact_id": "B0334", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "ice particles coated with dark material, and dust"}
+{"attribute": "rotation_direction", "entity": "Neptune", "fact_id": "P0096", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Neptune", "fact_id": "P0040", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "16.1"}
+{"attribute": "semi_major_axis", "entity": "Neptune", "fact_id": "P0056", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "4515.0"}
+{"attribute": "semi_major_axis_au", "entity": "Neptune", "fact_id": "B0143", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "30.06"}
+{"attribute": "surface_gravity", "entity": "Neptune", "fact_id": "P0032", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "11.15"}
+{"attribute": "surface_temperature", "entity": "Neptune", "fact_id": "P0088", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "-201"}
+{"attribute": "discovery_date", "entity": "Nereid", "fact_id": "D0018", "source_url_id": "", "unit": "", "valid_from": "1949-05-01", "valid_from_precision": "day", "value": "1949-05-01"}
+{"attribute": "parent_body", "entity": "Nereid", "fact_id": "B0330", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "discovery_date", "entity": "Neso", "fact_id": "B0317", "source_url_id": "", "unit": "", "valid_from": "2002", "valid_from_precision": "year", "value": "2002"}
+{"attribute": "parent_body", "entity": "Neso", "fact_id": "B0328", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Norma", "fact_id": "K0114", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "165"}
+{"attribute": "iau_abbreviation", "entity": "Norma", "fact_id": "K0113", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Nor"}
+{"attribute": "returned_sample_mass", "entity": "OSIRIS-REx", "fact_id": "B0203", "source_url_id": "", "unit": "g", "valid_from": "2024-02-15", "valid_from_precision": "day", "value": "121.6"}
+{"attribute": "area", "entity": "Octans", "fact_id": "K0116", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "291"}
+{"attribute": "iau_abbreviation", "entity": "Octans", "fact_id": "K0115", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Oct"}
+{"attribute": "record_longest_cumulative_spaceflight", "entity": "Oleg Kononenko", "fact_id": "R0012", "source_url_id": "", "unit": "days", "valid_from": "2024-09-23", "valid_from_precision": "day", "value": "1111"}
+{"attribute": "location", "entity": "Olympus Mons", "fact_id": "B0144", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Tharsis region, Mars"}
+{"attribute": "parent_body", "entity": "Olympus Mons", "fact_id": "B0145", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars"}
+{"attribute": "area", "entity": "Ophiuchus", "fact_id": "K0118", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "948"}
+{"attribute": "iau_abbreviation", "entity": "Ophiuchus", "fact_id": "K0117", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Oph"}
+{"attribute": "classification", "entity": "Opportunity", "fact_id": "B0342", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Opportunity", "fact_id": "B0245", "source_url_id": "", "unit": "", "valid_from": "2004-01-25", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Opportunity", "fact_id": "S0022", "source_url_id": "", "unit": "", "valid_from": "2019-02-13", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "operator", "entity": "Opportunity", "fact_id": "B0213", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "power_source", "entity": "Opportunity", "fact_id": "B0212", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "solar"}
+{"attribute": "area", "entity": "Orion", "fact_id": "K0120", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "594"}
+{"attribute": "iau_abbreviation", "entity": "Orion", "fact_id": "K0119", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ori"}
+{"attribute": "discovery_date", "entity": "PSR B1257+12 planets", "fact_id": "D0023", "source_url_id": "", "unit": "", "valid_from": "1992-01-09", "valid_from_precision": "day", "value": "1992-01-09"}
+{"attribute": "area", "entity": "Pavo", "fact_id": "K0122", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "378"}
+{"attribute": "iau_abbreviation", "entity": "Pavo", "fact_id": "K0121", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Pav"}
+{"attribute": "area", "entity": "Pegasus", "fact_id": "K0124", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1121"}
+{"attribute": "iau_abbreviation", "entity": "Pegasus", "fact_id": "K0123", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Peg"}
+{"attribute": "area", "entity": "Perseus", "fact_id": "K0126", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "615"}
+{"attribute": "iau_abbreviation", "entity": "Perseus", "fact_id": "K0125", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Per"}
+{"attribute": "classification", "entity": "Perseverance", "fact_id": "B0344", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Perseverance", "fact_id": "S0021", "source_url_id": "", "unit": "", "valid_from": "2021-02-18", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operator", "entity": "Perseverance", "fact_id": "B0217", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "power_source", "entity": "Perseverance", "fact_id": "B0216", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "radioisotope (MMRTG)"}
+{"attribute": "area", "entity": "Phoenix", "fact_id": "K0128", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "469"}
+{"attribute": "iau_abbreviation", "entity": "Phoenix", "fact_id": "K0127", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Phe"}
+{"attribute": "area", "entity": "Pictor", "fact_id": "K0130", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "247"}
+{"attribute": "iau_abbreviation", "entity": "Pictor", "fact_id": "K0129", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Pic"}
+{"attribute": "record_most_distant_spacecraft", "entity": "Pioneer 10", "fact_id": "R0018", "source_url_id": "", "unit": "", "valid_from": "1973", "valid_from_precision": "year", "value": "Pioneer 10"}
+{"attribute": "area", "entity": "Pisces", "fact_id": "K0132", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "889"}
+{"attribute": "iau_abbreviation", "entity": "Pisces", "fact_id": "K0131", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Psc"}
+{"attribute": "area", "entity": "Piscis Austrinus", "fact_id": "K0134", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "245"}
+{"attribute": "iau_abbreviation", "entity": "Piscis Austrinus", "fact_id": "K0133", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "PsA"}
+{"attribute": "hubble_constant", "entity": "Planck 2018", "fact_id": "B0081", "source_url_id": "", "unit": "km/s/Mpc", "valid_from": "2018-07", "valid_from_precision": "month", "value": "67.4"}
+{"attribute": "confirmation_status", "entity": "Planet Nine", "fact_id": "S0013", "source_url_id": "", "unit": "", "valid_from": "2016-01-20", "valid_from_precision": "day", "value": "hypothetical (not detected)"}
+{"attribute": "confirmation_status", "entity": "Planet X", "fact_id": "B0150", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "hypothetical, not confirmed"}
+{"attribute": "classification", "entity": "Pluto", "fact_id": "S0001", "source_url_id": "", "unit": "", "valid_from": "1930-03-13", "valid_from_precision": "day", "value": "planet"}
+{"attribute": "classification", "entity": "Pluto", "fact_id": "S0002", "source_url_id": "", "unit": "", "valid_from": "2006-08-24", "valid_from_precision": "day", "value": "dwarf planet"}
+{"attribute": "discoverer", "entity": "Pluto", "fact_id": "D0006", "source_url_id": "", "unit": "", "valid_from": "1930-02-18", "valid_from_precision": "day", "value": "Clyde Tombaugh"}
+{"attribute": "discovery_date", "entity": "Pluto", "fact_id": "D0005", "source_url_id": "", "unit": "", "valid_from": "1930-02-18", "valid_from_precision": "day", "value": "1930-02-18"}
+{"attribute": "first_spacecraft_visit", "entity": "Pluto", "fact_id": "B0207", "source_url_id": "", "unit": "", "valid_from": "2015-07-14", "valid_from_precision": "day", "value": "New Horizons (flyby)"}
+{"attribute": "mean_density", "entity": "Pluto", "fact_id": "B0006", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "1853"}
+{"attribute": "mean_radius", "entity": "Pluto", "fact_id": "B0001", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1188.3"}
+{"attribute": "moon_count", "entity": "Pluto", "fact_id": "F0045", "source_url_id": "", "unit": "moons", "valid_from": "1978-07-07", "valid_from_precision": "day", "value": "1"}
+{"attribute": "moon_count", "entity": "Pluto", "fact_id": "F0046", "source_url_id": "", "unit": "moons", "valid_from": "2005-10-31", "valid_from_precision": "day", "value": "3"}
+{"attribute": "moon_count", "entity": "Pluto", "fact_id": "F0047", "source_url_id": "", "unit": "moons", "valid_from": "2011-07-20", "valid_from_precision": "day", "value": "4"}
+{"attribute": "moon_count", "entity": "Pluto", "fact_id": "F0032", "source_url_id": "", "unit": "moons", "valid_from": "2012-07-11", "valid_from_precision": "day", "value": "5"}
+{"attribute": "orbital_eccentricity", "entity": "Pluto", "fact_id": "B0010", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.2488"}
+{"attribute": "orbital_region", "entity": "Pluto", "fact_id": "B0017", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Kuiper belt"}
+{"attribute": "ring_count", "entity": "Pluto", "fact_id": "B0027", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "semi_major_axis_au", "entity": "Pluto", "fact_id": "B0013", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "39.48"}
+{"attribute": "discovery_date", "entity": "Proteus", "fact_id": "B0313", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Proteus", "fact_id": "B0324", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "discovery_date", "entity": "Psamathe", "fact_id": "B0318", "source_url_id": "", "unit": "", "valid_from": "2003", "valid_from_precision": "year", "value": "2003"}
+{"attribute": "parent_body", "entity": "Psamathe", "fact_id": "B0329", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Puppis", "fact_id": "K0136", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "673"}
+{"attribute": "iau_abbreviation", "entity": "Puppis", "fact_id": "K0135", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Pup"}
+{"attribute": "area", "entity": "Pyxis", "fact_id": "K0138", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "221"}
+{"attribute": "iau_abbreviation", "entity": "Pyxis", "fact_id": "K0137", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Pyx"}
+{"attribute": "area", "entity": "Reticulum", "fact_id": "K0140", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "114"}
+{"attribute": "iau_abbreviation", "entity": "Reticulum", "fact_id": "K0139", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ret"}
+{"attribute": "crewed_launch_status", "entity": "Roscosmos", "fact_id": "A0003", "source_url_id": "", "unit": "", "valid_from": "1992-03-17", "valid_from_precision": "day", "value": "achieved"}
+{"attribute": "discoverer", "entity": "S/2003 J 2", "fact_id": "D0021", "source_url_id": "", "unit": "", "valid_from": "2003-02", "valid_from_precision": "month", "value": "Scott S. Sheppard's team (Sheppard, Jewitt, Kleyna, Fernández, Hsieh)"}
+{"attribute": "designation_status", "entity": "S/2015 (136472) 1", "fact_id": "B0224", "source_url_id": "", "unit": "", "valid_from": "2016-04-26", "valid_from_precision": "day", "value": "provisional"}
+{"attribute": "discovery_date", "entity": "S/2015 (136472) 1", "fact_id": "D0020", "source_url_id": "", "unit": "", "valid_from": "2015-04", "valid_from_precision": "month", "value": "2015-04"}
+{"attribute": "nickname", "entity": "S/2015 (136472) 1", "fact_id": "B0225", "source_url_id": "", "unit": "", "valid_from": "2016-04-26", "valid_from_precision": "day", "value": "MK 2"}
+{"attribute": "parent_body", "entity": "S/2015 (136472) 1", "fact_id": "B0223", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Makemake"}
+{"attribute": "hubble_constant", "entity": "SH0ES 2022", "fact_id": "B0082", "source_url_id": "", "unit": "km/s/Mpc", "valid_from": "2021-12-08", "valid_from_precision": "day", "value": "73.04"}
+{"attribute": "area", "entity": "Sagitta", "fact_id": "K0142", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "80"}
+{"attribute": "iau_abbreviation", "entity": "Sagitta", "fact_id": "K0141", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Sge"}
+{"attribute": "area", "entity": "Sagittarius", "fact_id": "K0144", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "867"}
+{"attribute": "iau_abbreviation", "entity": "Sagittarius", "fact_id": "K0143", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Sgr"}
+{"attribute": "distance", "entity": "Sagittarius A*", "fact_id": "B0083", "source_url_id": "", "unit": "light-years", "valid_from": "2021-07", "valid_from_precision": "month", "value": "27000"}
+{"attribute": "distance_estimate_refined_by", "entity": "Sagittarius A*", "fact_id": "B0234", "source_url_id": "", "unit": "", "valid_from": "2021-12-14", "valid_from_precision": "day", "value": "GRAVITY"}
+{"attribute": "distance_from_earth", "entity": "Sagittarius A*", "fact_id": "B0233", "source_url_id": "", "unit": "light-years", "valid_from": "2021-12-14", "valid_from_precision": "day", "value": "27000"}
+{"attribute": "discovery_date", "entity": "Sao", "fact_id": "B0315", "source_url_id": "", "unit": "", "valid_from": "2002", "valid_from_precision": "year", "value": "2002"}
+{"attribute": "parent_body", "entity": "Sao", "fact_id": "B0326", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "aphelion_distance", "entity": "Saturn", "fact_id": "P0070", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "1506.5"}
+{"attribute": "classification", "entity": "Saturn", "fact_id": "B0297", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "gas giant"}
+{"attribute": "equatorial_radius", "entity": "Saturn", "fact_id": "P0014", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "60268"}
+{"attribute": "first_spacecraft_visit", "entity": "Saturn", "fact_id": "V0005", "source_url_id": "", "unit": "", "valid_from": "1979-09-01", "valid_from_precision": "day", "value": "Pioneer 11 (flyby)"}
+{"attribute": "magnetic_field_strength", "entity": "Saturn", "fact_id": "B0126", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "0.215"}
+{"attribute": "mass", "entity": "Saturn", "fact_id": "P0006", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "568.32"}
+{"attribute": "mean_density", "entity": "Saturn", "fact_id": "P0022", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "687"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0010", "source_url_id": "", "unit": "moons", "valid_from": "1899-03", "valid_from_precision": "month", "value": "9"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0011", "source_url_id": "", "unit": "moons", "valid_from": "1980", "valid_from_precision": "year", "value": "15"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0012", "source_url_id": "", "unit": "moons", "valid_from": "1981", "valid_from_precision": "year", "value": "17"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0013", "source_url_id": "", "unit": "moons", "valid_from": "1990-07", "valid_from_precision": "month", "value": "18"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0014", "source_url_id": "", "unit": "moons", "valid_from": "2010", "valid_from_precision": "year", "value": "62"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0015", "source_url_id": "", "unit": "moons", "valid_from": "2019-10-07", "valid_from_precision": "day", "value": "82"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0016", "source_url_id": "", "unit": "moons", "valid_from": "2021-11", "valid_from_precision": "month", "value": "83"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0036", "source_url_id": "", "unit": "moons", "valid_from": "2023-05-16", "valid_from_precision": "day", "value": "145"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0017", "source_url_id": "", "unit": "moons", "valid_from": "2023-05-23", "valid_from_precision": "day", "value": "146"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0018", "source_url_id": "", "unit": "moons", "valid_from": "2025-03-11", "valid_from_precision": "day", "value": "274"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0037", "source_url_id": "", "unit": "moons", "valid_from": "2026-03-26", "valid_from_precision": "day", "value": "285"}
+{"attribute": "moon_count", "entity": "Saturn", "fact_id": "F0038", "source_url_id": "", "unit": "moons", "valid_from": "2026-04-09", "valid_from_precision": "day", "value": "292"}
+{"attribute": "naked_eye_visibility", "entity": "Saturn", "fact_id": "B0133", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Saturn", "fact_id": "P0078", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.052"}
+{"attribute": "orbital_period", "entity": "Saturn", "fact_id": "P0046", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "10747"}
+{"attribute": "parent_body", "entity": "Saturn", "fact_id": "B0305", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Saturn", "fact_id": "P0062", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "1357.6"}
+{"attribute": "ring_count", "entity": "Saturn", "fact_id": "B0034", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "7"}
+{"attribute": "ring_material", "entity": "Saturn", "fact_id": "B0039", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "mostly water ice with traces of rock and dust"}
+{"attribute": "rotation_direction", "entity": "Saturn", "fact_id": "P0094", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "prograde"}
+{"attribute": "rotation_period", "entity": "Saturn", "fact_id": "P0038", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "10.7"}
+{"attribute": "semi_major_axis", "entity": "Saturn", "fact_id": "P0054", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "1432.0"}
+{"attribute": "semi_major_axis_au", "entity": "Saturn", "fact_id": "B0141", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "9.54"}
+{"attribute": "surface_gravity", "entity": "Saturn", "fact_id": "P0030", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "10.44"}
+{"attribute": "surface_temperature", "entity": "Saturn", "fact_id": "P0086", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "-139"}
+{"attribute": "area", "entity": "Scorpius", "fact_id": "K0146", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "497"}
+{"attribute": "iau_abbreviation", "entity": "Scorpius", "fact_id": "K0145", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Sco"}
+{"attribute": "record_longest_single_spaceflight_by_nation", "entity": "Scott Kelly", "fact_id": "R0011", "source_url_id": "", "unit": "", "valid_from": "2016-03-02", "valid_from_precision": "day", "value": "United States: 340 days"}
+{"attribute": "area", "entity": "Sculptor", "fact_id": "K0148", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "475"}
+{"attribute": "iau_abbreviation", "entity": "Sculptor", "fact_id": "K0147", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Scl"}
+{"attribute": "area", "entity": "Scutum", "fact_id": "K0150", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "109"}
+{"attribute": "iau_abbreviation", "entity": "Scutum", "fact_id": "K0149", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Sct"}
+{"attribute": "classification", "entity": "Sedna", "fact_id": "S0012", "source_url_id": "", "unit": "", "valid_from": "2004-03-15", "valid_from_precision": "day", "value": "trans-Neptunian object (dwarf planet candidate)"}
+{"attribute": "discovery_date", "entity": "Sedna", "fact_id": "D0013", "source_url_id": "", "unit": "", "valid_from": "2003-11-14", "valid_from_precision": "day", "value": "2003-11-14"}
+{"attribute": "orbital_eccentricity", "entity": "Sedna", "fact_id": "B0012", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.8599"}
+{"attribute": "semi_major_axis_au", "entity": "Sedna", "fact_id": "B0015", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "506"}
+{"attribute": "area", "entity": "Serpens", "fact_id": "K0152", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "637"}
+{"attribute": "iau_abbreviation", "entity": "Serpens", "fact_id": "K0151", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Ser"}
+{"attribute": "area", "entity": "Sextans", "fact_id": "K0154", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "314"}
+{"attribute": "iau_abbreviation", "entity": "Sextans", "fact_id": "K0153", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Sex"}
+{"attribute": "classification", "entity": "Sojourner", "fact_id": "B0340", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Sojourner", "fact_id": "B0220", "source_url_id": "", "unit": "", "valid_from": "1997-09-27", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "operator", "entity": "Sojourner", "fact_id": "B0209", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "power_source", "entity": "Sojourner", "fact_id": "B0208", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "solar"}
+{"attribute": "central_body", "entity": "Solar System", "fact_id": "B0103", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "dwarf_planet_count_iau", "entity": "Solar System", "fact_id": "S0009", "source_url_id": "", "unit": "dwarf planets", "valid_from": "2008-09-17", "valid_from_precision": "day", "value": "5"}
+{"attribute": "planet_count", "entity": "Solar System", "fact_id": "S0010", "source_url_id": "", "unit": "planets", "valid_from": "1930-03-13", "valid_from_precision": "day", "value": "9"}
+{"attribute": "planet_count", "entity": "Solar System", "fact_id": "S0011", "source_url_id": "", "unit": "planets", "valid_from": "2006-08-24", "valid_from_precision": "day", "value": "8"}
+{"attribute": "agency_status", "entity": "Soviet space programme", "fact_id": "A0002", "source_url_id": "", "unit": "", "valid_from": "1991-12-26", "valid_from_precision": "day", "value": "defunct"}
+{"attribute": "crewed_launch_status", "entity": "Soviet space programme", "fact_id": "A0001", "source_url_id": "", "unit": "", "valid_from": "1961-04-12", "valid_from_precision": "day", "value": "achieved"}
+{"attribute": "classification", "entity": "Spirit", "fact_id": "B0341", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Spirit", "fact_id": "B0246", "source_url_id": "", "unit": "", "valid_from": "2004-01-04", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Spirit", "fact_id": "S0023", "source_url_id": "", "unit": "", "valid_from": "2011-05-25", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "operator", "entity": "Spirit", "fact_id": "B0211", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "NASA"}
+{"attribute": "power_source", "entity": "Spirit", "fact_id": "B0210", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "solar"}
+{"attribute": "operational_status", "entity": "Spitzer Space Telescope", "fact_id": "B0249", "source_url_id": "", "unit": "", "valid_from": "2003-08-25", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Spitzer Space Telescope", "fact_id": "S0028", "source_url_id": "", "unit": "", "valid_from": "2020-01-30", "valid_from_precision": "day", "value": "ended"}
+{"attribute": "classification", "entity": "Sun", "fact_id": "B0101", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "G-type main-sequence star (G2V)"}
+{"attribute": "gravitational_force_on_moon", "entity": "Sun", "fact_id": "B0238", "source_url_id": "", "unit": "N", "valid_from": "", "valid_from_precision": "", "value": "430000000000000000000"}
+{"attribute": "mass", "entity": "Sun", "fact_id": "B0102", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "1988400"}
+{"attribute": "operational_status", "entity": "TESS", "fact_id": "S0030", "source_url_id": "", "unit": "", "valid_from": "2018-04-18", "valid_from_precision": "day", "value": "active"}
+{"attribute": "atmosphere_status", "entity": "TRAPPIST-1 b", "fact_id": "B0061", "source_url_id": "", "unit": "", "valid_from": "2023-03-27", "valid_from_precision": "day", "value": "likely no substantial atmosphere (JWST)"}
+{"attribute": "habitability_classification", "entity": "TRAPPIST-1 e", "fact_id": "B0062", "source_url_id": "", "unit": "", "valid_from": "2017-02-22", "valid_from_precision": "day", "value": "potentially habitable (habitable zone)"}
+{"attribute": "area", "entity": "Taurus", "fact_id": "K0156", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "797"}
+{"attribute": "iau_abbreviation", "entity": "Taurus", "fact_id": "K0155", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Tau"}
+{"attribute": "area", "entity": "Telescopium", "fact_id": "K0158", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "252"}
+{"attribute": "iau_abbreviation", "entity": "Telescopium", "fact_id": "K0157", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Tel"}
+{"attribute": "discovery_date", "entity": "Thalassa", "fact_id": "B0309", "source_url_id": "", "unit": "", "valid_from": "1989", "valid_from_precision": "year", "value": "1989"}
+{"attribute": "parent_body", "entity": "Thalassa", "fact_id": "B0320", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "discovery_date", "entity": "Titan", "fact_id": "D0015", "source_url_id": "", "unit": "", "valid_from": "1655-03-25", "valid_from_precision": "day", "value": "1655-03-25"}
+{"attribute": "mean_radius", "entity": "Titan", "fact_id": "B0106", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "2574.7"}
+{"attribute": "parent_body", "entity": "Titan", "fact_id": "B0116", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Saturn"}
+{"attribute": "area", "entity": "Triangulum", "fact_id": "K0160", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "132"}
+{"attribute": "iau_abbreviation", "entity": "Triangulum", "fact_id": "K0159", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Tri"}
+{"attribute": "area", "entity": "Triangulum Australe", "fact_id": "K0162", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "110"}
+{"attribute": "iau_abbreviation", "entity": "Triangulum Australe", "fact_id": "K0161", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "TrA"}
+{"attribute": "discovery_date", "entity": "Triton", "fact_id": "D0017", "source_url_id": "", "unit": "", "valid_from": "1846-10-10", "valid_from_precision": "day", "value": "1846-10-10"}
+{"attribute": "mean_radius", "entity": "Triton", "fact_id": "B0110", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "1353.4"}
+{"attribute": "parent_body", "entity": "Triton", "fact_id": "B0117", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Neptune"}
+{"attribute": "area", "entity": "Tucana", "fact_id": "K0164", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "295"}
+{"attribute": "iau_abbreviation", "entity": "Tucana", "fact_id": "K0163", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Tuc"}
+{"attribute": "dark_matter_fraction_of_energy_density", "entity": "Universe", "fact_id": "B0079", "source_url_id": "", "unit": "percent", "valid_from": "2013-03-20", "valid_from_precision": "day", "value": "26.8"}
+{"attribute": "dark_matter_fraction_of_matter", "entity": "Universe", "fact_id": "B0078", "source_url_id": "", "unit": "percent", "valid_from": "", "valid_from_precision": "", "value": "85"}
+{"attribute": "aphelion_distance", "entity": "Uranus", "fact_id": "P0071", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "3001.4"}
+{"attribute": "classification", "entity": "Uranus", "fact_id": "B0298", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "ice giant"}
+{"attribute": "discoverer", "entity": "Uranus", "fact_id": "D0002", "source_url_id": "", "unit": "", "valid_from": "1781-03-13", "valid_from_precision": "day", "value": "William Herschel"}
+{"attribute": "discovery_date", "entity": "Uranus", "fact_id": "D0001", "source_url_id": "", "unit": "", "valid_from": "1781-03-13", "valid_from_precision": "day", "value": "1781-03-13"}
+{"attribute": "equatorial_radius", "entity": "Uranus", "fact_id": "P0015", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "25559"}
+{"attribute": "first_spacecraft_visit", "entity": "Uranus", "fact_id": "V0006", "source_url_id": "", "unit": "", "valid_from": "1986-01-24", "valid_from_precision": "day", "value": "Voyager 2 (flyby)"}
+{"attribute": "magnetic_field_strength", "entity": "Uranus", "fact_id": "B0127", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "0.228"}
+{"attribute": "mass", "entity": "Uranus", "fact_id": "P0007", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "86.8"}
+{"attribute": "mean_density", "entity": "Uranus", "fact_id": "P0023", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "1270"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0019", "source_url_id": "", "unit": "moons", "valid_from": "1948-02-16", "valid_from_precision": "day", "value": "5"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0020", "source_url_id": "", "unit": "moons", "valid_from": "1985-12-31", "valid_from_precision": "day", "value": "6"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0021", "source_url_id": "", "unit": "moons", "valid_from": "1986-01", "valid_from_precision": "month", "value": "15"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0022", "source_url_id": "", "unit": "moons", "valid_from": "2003-10", "valid_from_precision": "month", "value": "27"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0023", "source_url_id": "", "unit": "moons", "valid_from": "2024-02-23", "valid_from_precision": "day", "value": "28"}
+{"attribute": "moon_count", "entity": "Uranus", "fact_id": "F0041", "source_url_id": "", "unit": "moons", "valid_from": "2025-08", "valid_from_precision": "month", "value": "29"}
+{"attribute": "naked_eye_visibility", "entity": "Uranus", "fact_id": "B0134", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "usually needs optical aid"}
+{"attribute": "orbital_eccentricity", "entity": "Uranus", "fact_id": "P0079", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.047"}
+{"attribute": "orbital_period", "entity": "Uranus", "fact_id": "P0047", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "30589"}
+{"attribute": "parent_body", "entity": "Uranus", "fact_id": "B0306", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Uranus", "fact_id": "P0063", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "2732.7"}
+{"attribute": "ring_count", "entity": "Uranus", "fact_id": "B0035", "source_url_id": "", "unit": "rings", "valid_from": "1977-03-10", "valid_from_precision": "day", "value": "9"}
+{"attribute": "ring_count", "entity": "Uranus", "fact_id": "B0036", "source_url_id": "", "unit": "rings", "valid_from": "1986-01", "valid_from_precision": "month", "value": "11"}
+{"attribute": "ring_count", "entity": "Uranus", "fact_id": "B0037", "source_url_id": "", "unit": "rings", "valid_from": "2005-12-22", "valid_from_precision": "day", "value": "13"}
+{"attribute": "ring_material", "entity": "Uranus", "fact_id": "B0333", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "dark particles (ice darkened by radiation-processed organic material) and dust"}
+{"attribute": "rotation_direction", "entity": "Uranus", "fact_id": "P0095", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "retrograde"}
+{"attribute": "rotation_period", "entity": "Uranus", "fact_id": "P0039", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "17.2"}
+{"attribute": "semi_major_axis", "entity": "Uranus", "fact_id": "P0055", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "2867.0"}
+{"attribute": "semi_major_axis_au", "entity": "Uranus", "fact_id": "B0142", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "19.2"}
+{"attribute": "surface_gravity", "entity": "Uranus", "fact_id": "P0031", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "8.87"}
+{"attribute": "surface_temperature", "entity": "Uranus", "fact_id": "P0087", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "-197"}
+{"attribute": "discovery_date", "entity": "Uranus ring system", "fact_id": "B0243", "source_url_id": "", "unit": "", "valid_from": "1977-03-10", "valid_from_precision": "day", "value": "1977-03-10"}
+{"attribute": "area", "entity": "Ursa Major", "fact_id": "K0166", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1280"}
+{"attribute": "iau_abbreviation", "entity": "Ursa Major", "fact_id": "K0165", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "UMa"}
+{"attribute": "area", "entity": "Ursa Minor", "fact_id": "K0168", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "256"}
+{"attribute": "iau_abbreviation", "entity": "Ursa Minor", "fact_id": "K0167", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "UMi"}
+{"attribute": "record_longest_single_spaceflight", "entity": "Valeri Polyakov", "fact_id": "R0008", "source_url_id": "", "unit": "days", "valid_from": "1995-03-22", "valid_from_precision": "day", "value": "437"}
+{"attribute": "area", "entity": "Vela", "fact_id": "K0170", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "500"}
+{"attribute": "iau_abbreviation", "entity": "Vela", "fact_id": "K0169", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Vel"}
+{"attribute": "aphelion_distance", "entity": "Venus", "fact_id": "P0066", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "108.9"}
+{"attribute": "classification", "entity": "Venus", "fact_id": "B0293", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "terrestrial planet"}
+{"attribute": "crewed_landing", "entity": "Venus", "fact_id": "B0147", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "none"}
+{"attribute": "equatorial_radius", "entity": "Venus", "fact_id": "P0010", "source_url_id": "", "unit": "km", "valid_from": "", "valid_from_precision": "", "value": "6052"}
+{"attribute": "first_spacecraft_visit", "entity": "Venus", "fact_id": "V0001", "source_url_id": "", "unit": "", "valid_from": "1962-12-14", "valid_from_precision": "day", "value": "Mariner 2 (flyby)"}
+{"attribute": "magnetic_field_source", "entity": "Venus", "fact_id": "B0121", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "no intrinsic global magnetic field"}
+{"attribute": "mass", "entity": "Venus", "fact_id": "P0002", "source_url_id": "", "unit": "10^24 kg", "valid_from": "", "valid_from_precision": "", "value": "4.87"}
+{"attribute": "mean_density", "entity": "Venus", "fact_id": "P0018", "source_url_id": "", "unit": "kg/m^3", "valid_from": "", "valid_from_precision": "", "value": "5243"}
+{"attribute": "moon_count", "entity": "Venus", "fact_id": "F0043", "source_url_id": "", "unit": "moons", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "naked_eye_visibility", "entity": "Venus", "fact_id": "B0130", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "visible to the naked eye"}
+{"attribute": "orbital_eccentricity", "entity": "Venus", "fact_id": "P0074", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "0.007"}
+{"attribute": "orbital_period", "entity": "Venus", "fact_id": "P0042", "source_url_id": "", "unit": "days", "valid_from": "", "valid_from_precision": "", "value": "224.7"}
+{"attribute": "parent_body", "entity": "Venus", "fact_id": "B0301", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Sun"}
+{"attribute": "perihelion_distance", "entity": "Venus", "fact_id": "P0058", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "107.5"}
+{"attribute": "ring_count", "entity": "Venus", "fact_id": "B0030", "source_url_id": "", "unit": "rings", "valid_from": "", "valid_from_precision": "", "value": "0"}
+{"attribute": "rotation_direction", "entity": "Venus", "fact_id": "P0090", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "retrograde"}
+{"attribute": "rotation_period", "entity": "Venus", "fact_id": "P0034", "source_url_id": "", "unit": "hours", "valid_from": "", "valid_from_precision": "", "value": "5832.6"}
+{"attribute": "semi_major_axis", "entity": "Venus", "fact_id": "P0050", "source_url_id": "", "unit": "10^6 km", "valid_from": "", "valid_from_precision": "", "value": "108.2"}
+{"attribute": "semi_major_axis_au", "entity": "Venus", "fact_id": "B0137", "source_url_id": "", "unit": "AU", "valid_from": "", "valid_from_precision": "", "value": "0.72"}
+{"attribute": "surface_gravity", "entity": "Venus", "fact_id": "P0026", "source_url_id": "", "unit": "m/s^2", "valid_from": "", "valid_from_precision": "", "value": "8.9"}
+{"attribute": "surface_sample_return_status", "entity": "Venus", "fact_id": "B0242", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "not yet achieved (concept study)"}
+{"attribute": "surface_temperature", "entity": "Venus", "fact_id": "P0082", "source_url_id": "", "unit": "degrees C", "valid_from": "", "valid_from_precision": "", "value": "464"}
+{"attribute": "camera_resolution", "entity": "Vera C. Rubin Observatory", "fact_id": "B0205", "source_url_id": "", "unit": "megapixels", "valid_from": "", "valid_from_precision": "", "value": "3200"}
+{"attribute": "record_largest_astronomical_camera", "entity": "Vera C. Rubin Observatory", "fact_id": "B0204", "source_url_id": "", "unit": "", "valid_from": "2024-04", "valid_from_precision": "month", "value": "LSST Camera"}
+{"attribute": "area", "entity": "Virgo", "fact_id": "K0172", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "1294"}
+{"attribute": "iau_abbreviation", "entity": "Virgo", "fact_id": "K0171", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Vir"}
+{"attribute": "area", "entity": "Volans", "fact_id": "K0174", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "141"}
+{"attribute": "iau_abbreviation", "entity": "Volans", "fact_id": "K0173", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Vol"}
+{"attribute": "exited_region", "entity": "Voyager 1", "fact_id": "B0251", "source_url_id": "", "unit": "", "valid_from": "2012-08-25", "valid_from_precision": "day", "value": "heliosphere"}
+{"attribute": "location_region", "entity": "Voyager 1", "fact_id": "S0014", "source_url_id": "", "unit": "", "valid_from": "2012-08-25", "valid_from_precision": "day", "value": "interstellar space"}
+{"attribute": "record_most_distant_spacecraft", "entity": "Voyager 1", "fact_id": "R0007", "source_url_id": "", "unit": "", "valid_from": "1998-02-17", "valid_from_precision": "day", "value": "Voyager 1"}
+{"attribute": "location_region", "entity": "Voyager 2", "fact_id": "S0015", "source_url_id": "", "unit": "", "valid_from": "2018-11-05", "valid_from_precision": "day", "value": "interstellar space"}
+{"attribute": "confirmation_status", "entity": "Vulcan", "fact_id": "B0151", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "hypothetical, never confirmed"}
+{"attribute": "area", "entity": "Vulpecula", "fact_id": "K0176", "source_url_id": "", "unit": "square degrees", "valid_from": "1930", "valid_from_precision": "year", "value": "268"}
+{"attribute": "iau_abbreviation", "entity": "Vulpecula", "fact_id": "K0175", "source_url_id": "", "unit": "", "valid_from": "1922", "valid_from_precision": "year", "value": "Vul"}
+{"attribute": "classification", "entity": "WASP-17 b", "fact_id": "B0337", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet (confirmed)"}
+{"attribute": "mean_radius", "entity": "WASP-17 b", "fact_id": "B0066", "source_url_id": "", "unit": "Jupiter radii", "valid_from": "", "valid_from_precision": "", "value": "1.87"}
+{"attribute": "classification", "entity": "WASP-79 b", "fact_id": "B0338", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet (confirmed)"}
+{"attribute": "mean_radius", "entity": "WASP-79 b", "fact_id": "B0067", "source_url_id": "", "unit": "Jupiter radii", "valid_from": "", "valid_from_precision": "", "value": "1.53"}
+{"attribute": "classification", "entity": "Zhurong", "fact_id": "B0345", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "Mars rover"}
+{"attribute": "operational_status", "entity": "Zhurong", "fact_id": "B0248", "source_url_id": "", "unit": "", "valid_from": "2021-05-15", "valid_from_precision": "day", "value": "active"}
+{"attribute": "operational_status", "entity": "Zhurong", "fact_id": "S0025", "source_url_id": "", "unit": "", "valid_from": "2022-05-20", "valid_from_precision": "day", "value": "dormant"}
+{"attribute": "operator", "entity": "Zhurong", "fact_id": "B0219", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "CNSA"}
+{"attribute": "power_source", "entity": "Zhurong", "fact_id": "B0218", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "solar"}
+{"attribute": "classification", "entity": "astrometry", "fact_id": "B0072", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet detection method"}
+{"attribute": "discovery_date", "entity": "cosmic microwave background", "fact_id": "B0080", "source_url_id": "", "unit": "", "valid_from": "1965", "valid_from_precision": "year", "value": "1965"}
+{"attribute": "classification", "entity": "direct imaging", "fact_id": "B0073", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet detection method"}
+{"attribute": "confirmed_exoplanet_count", "entity": "directly imaged exoplanets", "fact_id": "B0077", "source_url_id": "", "unit": "planets", "valid_from": "2025-09", "valid_from_precision": "month", "value": "< 100"}
+{"attribute": "classification", "entity": "exomoon", "fact_id": "B0104", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "moon orbiting a planet outside the Solar System"}
+{"attribute": "confirmed_exoplanet_count", "entity": "exoplanets", "fact_id": "B0074", "source_url_id": "", "unit": "planets", "valid_from": "2022-03-21", "valid_from_precision": "day", "value": "> 5000"}
+{"attribute": "confirmed_exoplanet_count", "entity": "exoplanets", "fact_id": "B0075", "source_url_id": "", "unit": "planets", "valid_from": "2024-01", "valid_from_precision": "month", "value": "5572"}
+{"attribute": "confirmed_exoplanet_count", "entity": "exoplanets", "fact_id": "B0076", "source_url_id": "", "unit": "planets", "valid_from": "2025-09", "valid_from_precision": "month", "value": "> 6000"}
+{"attribute": "documented_maximum", "entity": "human lifetime", "fact_id": "B0253", "source_url_id": "", "unit": "years", "valid_from": "", "valid_from_precision": "", "value": "122"}
+{"attribute": "melting_point", "entity": "lead", "fact_id": "B0262", "source_url_id": "", "unit": "K", "valid_from": "", "valid_from_precision": "", "value": "600.61"}
+{"attribute": "characteristic_magnetic_field_range", "entity": "magnetar", "fact_id": "B0086", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "1e14 to 1e15"}
+{"attribute": "subclass_of", "entity": "magnetar", "fact_id": "B0232", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "neutron star"}
+{"attribute": "catalogued_count", "entity": "near-Earth asteroids", "fact_id": "B0053", "source_url_id": "", "unit": "asteroids", "valid_from": "2022-10-12", "valid_from_precision": "day", "value": "30039"}
+{"attribute": "characteristic_magnetic_field_range", "entity": "neutron star", "fact_id": "B0227", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "1e8 to 1e15"}
+{"attribute": "subclass_of", "entity": "neutron star", "fact_id": "B0230", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "compact star"}
+{"attribute": "characteristic_magnetic_field_range", "entity": "pulsar", "fact_id": "B0228", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "1e8 to 1e13"}
+{"attribute": "subclass_of", "entity": "pulsar", "fact_id": "B0231", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "neutron star"}
+{"attribute": "classification", "entity": "radial velocity", "fact_id": "B0070", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet detection method"}
+{"attribute": "classification", "entity": "transit", "fact_id": "B0071", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "exoplanet detection method"}
+{"attribute": "density", "entity": "water", "fact_id": "B0263", "source_url_id": "", "unit": "g/cm^3", "valid_from": "", "valid_from_precision": "", "value": "1"}
+{"attribute": "characteristic_magnetic_field_range", "entity": "white dwarf", "fact_id": "B0226", "source_url_id": "", "unit": "gauss", "valid_from": "", "valid_from_precision": "", "value": "1e3 to 1e9"}
+{"attribute": "subclass_of", "entity": "white dwarf", "fact_id": "B0229", "source_url_id": "", "unit": "", "valid_from": "", "valid_from_precision": "", "value": "compact star"}

@@ -1,0 +1,9 @@
+url,action,source,reason,decided_by
+https://www.skyatnightmagazine.com/news/jades-gs-z14-0,add,new all link.docx,link list in new all link.docx,user 2026-10-26
+https://www.nasa.gov/wp-content/uploads/2023/04/1986-1990.pdf,add,new all link.docx,link list in new all link.docx,user 2026-10-26
+https://www.latimes.com/archives/la-xpm-1989-07-08-mn-2636-story.html,add,new all link.docx,link list in new all link.docx,user 2026-10-26
+https://www.nasa.gov/wp-content/uploads/2023/04/1973.pdf,add,new all link.docx,link list in new all link.docx,user 2026-10-26
+https://science.nasa.gov/resource/saturns-rings-2,add,new all link.docx,link list in new all link.docx,user 2026-10-26
+https://ssd.jpl.nasa.gov/planets/phys_par.html,exclude,user,not in new all link.docx; removed by user,user 2026-10-26
+https://www.britannica.com/science/dwarf-planet,exclude,user,not in new all link.docx; removed by user,user 2026-10-26
+https://www.britannica.com/place/Haumea,exclude,user,not in new all link.docx; removed by user,user 2026-10-26

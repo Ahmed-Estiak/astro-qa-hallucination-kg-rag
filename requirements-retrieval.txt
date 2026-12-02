@@ -1,0 +1,6 @@
+# Dense + sparse retrieval (BAAI/bge-m3, revision pinned in config.yaml). Needed to build the
+# embedding index for S1/S2; a GPU is recommended. Versions used: FlagEmbedding 1.4.2, torch 2.9.0.
+-r requirements.txt
+FlagEmbedding>=1.2,<2
+huggingface_hub
+torch

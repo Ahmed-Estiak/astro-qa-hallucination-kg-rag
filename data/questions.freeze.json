@@ -1,0 +1,65 @@
+{
+  "approved_by": "user",
+  "benchmark_file": "data/questions.csv",
+  "fact_clusters": 103,
+  "frozen_at_utc": "2026-10-23T09:08:43+00:00",
+  "locked_source": {
+    "file": "data/kg/drafts/Questions_Gold_Facts_Locked_2026-10-23.xlsx",
+    "sha256": "534a7f2945004c81fffce42fd97507d5115142125a4f7e80bbd75562d39a9111",
+    "sheet": "Locked questions"
+  },
+  "mapped_fact_references": 1653,
+  "metadata_source": {
+    "file": "../Combined_Questions(AutoRecovered)14_10.xlsx",
+    "sha256": "c73e5ce837157567929dc00c993455ba6b04473ca83ee97f42cfd6a863dfdd0e",
+    "sheet": "All Questions (1-243)"
+  },
+  "rows": 220,
+  "schema_version": 1,
+  "sha256": "c469e16103453fd3308ad282d0563789da4fd3d7d8c367a923e6290b4fdd5719",
+  "source_supplements_sha256": "54d6d42315a3debd8fab82c924913d540c210256742a3631eae216a00c2aff33",
+  "split_assignments_sha256": "729fc8636d3b72644d15b4405b0d0a97786f2aa63ed830ed8c9d0658092a27fa",
+  "split_rows": {
+    "dev-check": 22,
+    "dev-tune": 44,
+    "test": 154
+  },
+  "staging_sha256": "6db613d54b4e331b28175674027c87464089422cf80abaa07e1754be449dc6d6",
+  "amendments": [
+    {
+      "date": "2026-10-25",
+      "qid": "Q207",
+      "field": "gold",
+      "old": "99",
+      "new": "88",
+      "reason": "typo; IAU recognises 88 constellations (KG K0177)",
+      "sha256_before": "0fad78c15a0cb285a49d0780cacd7471164dec6ad868ca3dc90b3bb5b75d2307",
+      "sha256_after": "271297ff27eeb9d9786be5e15e8c495b732c02396c9182a7b56b15e9b5e6950f",
+      "locked_source_sha256_after": "c97d000143a3cd9536a434bb8567f86cbea44d2e82bf3a75439b45d30402ba8d",
+      "note": "Same edit in the locked workbook (Gold cell); the main question workbook is updated by the user."
+    },
+    {
+      "date": "2026-10-25",
+      "qid": "Q124",
+      "field": "question",
+      "old": "Refined Q.: Which astronomer is credited as the sole discoverer of Haumea?",
+      "new": "Which astronomer is credited as the sole discoverer of Haumea?",
+      "reason": "leftover 'Refined Q.:' prefix from the refinement notes; the main question workbook already has the clean text",
+      "sha256_before": "271297ff27eeb9d9786be5e15e8c495b732c02396c9182a7b56b15e9b5e6950f",
+      "sha256_after": "151eae44b053885cf35bc156f5fb91609d777ce5247471f8c9b3b1910580cca2",
+      "locked_source_sha256_after": "d56fb651daa004f0f4b072ffcdf8f9a4be137464bd3165c2bdc4549a4ad59b7b",
+      "note": "Same edit in the locked workbook and data/raw/benchmark_staging.csv; main question workbook already clean."
+    },
+    {
+      "date": "2026-11-02",
+      "field": "mapped_fact_ids",
+      "old": "1846 mapped Fact-ID references",
+      "new": "1653 mapped Fact-ID references",
+      "reason": "User-approved reconciliation against manually checked S3-T1 GPT review: an ID is removed for a QID only when it was listed as missing on Fact Covered=yes rows and never on a Fact Covered=no row.",
+      "sha256_before": "151eae44b053885cf35bc156f5fb91609d777ce5247471f8c9b3b1910580cca2",
+      "sha256_after": "c469e16103453fd3308ad282d0563789da4fd3d7d8c367a923e6290b4fdd5719",
+      "removed_references": 193,
+      "note": "Question text, gold, split, and all non-approved mappings remain unchanged."
+    }
+  ]
+}

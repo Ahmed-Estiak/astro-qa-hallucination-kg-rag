@@ -1,0 +1,284 @@
+domain,unique_urls,tier,category
+aa.usno.navy.mil,1,High,agency
+aanda.org,2,High,journal
+aapg.org,1,Low,
+abcnews.com,1,Low,
+academic.oup.com,2,High,journal
+admissions.caltech.edu,1,Low,university non-research page
+adsabs.harvard.edu,3,High,bibliographic database
+aei.mpg.de,1,High,research institute
+africamuseum.be,1,Low,
+agupubs.onlinelibrary.wiley.com,1,High,journal
+airandspace.si.edu,7,Low,
+airbus.com,1,High,manufacturer
+almaobservatory.org,1,High,observatory
+americanelements.com,1,Low,
+americaspace.com,1,Low,
+apnews.com,1,Low,
+archive.iaa.csic.es,1,High,research institute
+archive.stsci.edu,1,High,observatory
+arcnav.psi.edu,1,High,research institute
+ares.jsc.nasa.gov,1,High,agency
+arxiv.org,27,High,preprint
+asc-csa.gc.ca,4,High,agency
+astro4edu.org,1,Low,
+astrobiology.nasa.gov,2,High,agency
+astroedu.iau.org,6,High,IAU
+astronomy.com,3,Low,
+astronomy.ohio-state.edu,1,Low,
+astronomynotes.com,1,Low,
+astronoo.com,2,Low,
+au.news.yahoo.com,1,Low,
+authors.library.caltech.edu,3,High,institutional repository
+azmth.space,1,Low,
+baike.baidu.com,2,Low,
+bartonlevenson.com,1,Low,
+bbc.co.uk,1,Low,
+bbc.com,1,Low,
+bgr.com,1,Low,
+blogs.esa.int,1,High,agency
+britannica.com,7,Low,
+britastro.org,2,Low,
+caltech.edu,1,High,university research news
+cambridge.org,2,Low,
+cameo.mfa.org,1,Low,
+carnegiescience.edu,4,High,research institute
+cathedralschoolstpeterandjohn.com,1,Low,
+cbc.ca,1,Low,
+cbsnews.com,1,Low,
+centerplanetarysciences.org,1,Low,
+cerncourier.com,1,Low,
+cfa.harvard.edu,1,High,research institute
+clas.uiowa.edu,1,High,university research news
+cnes.fr,1,High,agency
+cnsa.gov.cn,2,High,agency
+consensus.app,1,Low,
+constellation-guide.com,2,Low,
+coolcosmos.ipac.caltech.edu,2,High,data centre
+cosmicdawn.dk,1,Low,
+cosmos.esa.int,1,High,agency
+courthousenews.com,1,Low,
+csa-asc.gc.ca,4,High,agency
+csmonitor.com,1,Low,
+dcc-backup.ligo.org,1,High,collaboration
+deseret.com,1,Low,
+digitaljournal.com,1,Low,
+discovermagazine.com,1,Low,
+discovery.asn.au,1,Low,
+dlab.epfl.ch,1,High,university research news
+dornsife.usc.edu,1,High,university research news
+downtoearth.org.in,1,Low,
+eaps.mit.edu,1,High,university research news
+earthhow.com,1,Low,
+earthsky.org,2,Low,
+ebsco.com,4,Low,
+ecampusontario.pressbooks.pub,1,Low,
+echo.jpl.nasa.gov,1,High,agency
+eclipse.gsfc.nasa.gov,1,High,agency
+einstein-online.info,1,Low,
+en.cmse.gov.cn,1,High,agency
+en.wikipedia.org,75,Low,
+english.cas.cn,3,High,research institute
+english.news.cn,1,Low,
+english.www.gov.cn,1,Low,
+esa.int,34,High,agency
+esahubble.org,5,High,agency
+esawebb.org,2,High,agency
+eso.org,6,High,observatory
+eventhorizontelescope.org,1,High,collaboration
+exoplanetarchive.ipac.caltech.edu,6,High,data centre
+exoplanetradio.com,1,Low,
+exoplanets-planets-and-fan-made-exoplanets-planets.fandom.com,1,Low,
+faculty.epss.ucla.edu,1,Low,
+faculty.humanities.uci.edu,1,Low,
+fas37.org,1,Low,
+fi.wikipedia.org,2,Low,
+fleetscience.org,1,Low,
+gaia.ac.uk,1,High,collaboration
+gaia.aip.de,2,High,collaboration
+gaiasky.space,1,Low,
+galileospendulum.org,1,Low,
+gcn.nasa.gov,1,High,agency
+gea.esac.esa.int,1,High,agency
+gemini.google.com,1,Low,
+glyphweb.com,4,Low,
+go-astronomy.com,2,Low,
+guinnessworldrecords.com,3,Low,
+guinnessworldrecords.com.br,1,Low,
+gutenberg.org,1,Low,
+h2g2.com,1,Low,
+haystack.mit.edu,1,High,research institute
+heasarc.gsfc.nasa.gov,1,High,agency
+helio.data.nasa.gov,1,High,agency
+history.com,1,Low,
+iac.es,1,High,research institute
+iau.org,5,High,IAU
+iauarchive.eso.org,5,High,IAU
+ifca.unican.es,1,High,research institute
+iflscience.com,3,Low,
+imagine.gsfc.nasa.gov,2,High,agency
+impulso.space,1,Low,
+indiatoday.in,1,Low,
+inspiration4.com,1,High,mission operator
+iopscience.iop.org,2,High,journal
+ipac.caltech.edu,1,High,data centre
+jagranjosh.com,1,Low,
+jatan.space,1,Low,
+jhuapl.edu,1,High,mission operator
+johndcook.com,1,Low,
+johnstonsarchive.net,1,Low,
+journals.sagepub.com,1,High,journal
+jpl.nasa.gov,23,High,agency
+kids.kiddle.co,1,Low,
+kolibri.teacherinabox.org.au,1,Low,
+labxchange.org,3,Low,
+latimes.com,1,Low,
+lco.global,3,High,observatory
+letstalkscience.ca,1,Low,
+ligo.caltech.edu,3,High,collaboration
+ligo.org,6,High,collaboration
+link.aps.org,1,High,journal
+lisa.nasa.gov,1,High,agency
+littleastronomy.com,1,Low,
+livescience.com,1,Low,
+loc.gov,1,Low,
+lpi.usra.edu,3,High,research institute
+mccc.edu,1,Low,
+mindmatters.ai,1,Low,
+mos.org,3,Low,
+mpg.de,1,High,research institute
+mpia.de,1,High,research institute
+mps.mpg.de,1,High,research institute
+mrr.dawnbreaker.com,1,Low,
+nasa.gov,74,High,agency
+nationalgeographic.com,2,Low,
+nature.com,11,MIXED,"journal (news items d41586 = Low, by URL)"
+ncbj.gov.pl,1,High,research institute
+ndtv.com,1,Low,
+neo.ssa.esa.int,2,High,agency
+news.harvard.edu,1,High,university research news
+news.mit.edu,2,High,university research news
+news.ucsc.edu,1,High,university research news
+newspaceeconomy.ca,1,Low,
+nhm.ac.uk,1,Low,
+nmspacemuseum.org,1,Low,
+nobelprize.org,1,High,official body
+noirlab.edu,2,High,observatory
+npr.org,1,Low,
+nrc-publications.canada.ca,1,High,institutional repository
+nss.org,1,Low,
+nssdc.gsfc.nasa.gov,8,High,agency
+ntrs.nasa.gov,6,High,agency
+nwo-i.nl,1,High,research institute
+observatoiredeparis.psl.eu,1,High,research institute
+oerproject.com,1,Low,
+open.edu,2,Low,
+open.maricopa.edu,1,Low,
+openexoplanetcatalogue.com,4,Low,
+openstax.org,2,Low,
+opentextbc.ca,1,Low,
+orbitalradar.com,1,Low,
+osdr.nasa.gov,1,High,agency
+osug.fr,1,High,research institute
+oxfordreference.com,2,Low,
+pbs.org,1,Low,
+pd.infn.it,1,High,research institute
+pds.nasa.gov,1,High,agency
+periodic-table.rsc.org,1,Low,
+phas.ubc.ca,1,Low,course/personal page
+phys.org,7,Low,
+physics.unlv.edu,1,Low,
+physicstoday.aip.org,2,Low,
+planetary.org,9,Low,
+planetarynames.wr.usgs.gov,1,High,official nomenclature
+planetsforkids.org,1,Low,
+popsci.com,1,Low,
+postalmuseum.si.edu,1,Low,
+pressbooks.cuny.edu,1,Low,
+princeton.edu,1,High,university research news
+pwg.gsfc.nasa.gov,1,High,agency
+readingroo.ms,1,Low,
+repository.fit.edu,1,High,institutional repository
+research.aalto.fi,1,High,institutional repository
+research.iac.es,1,High,research institute
+researchgate.net,1,Low,
+reuters.com,1,Low,
+rmg.co.uk,1,Low,
+rocketstem.org,1,Low,
+royalsociety.org,1,Low,
+rsv.org.au,1,Low,
+rubinobservatory.org,3,High,observatory
+scholarworks.wm.edu,1,High,institutional repository
+schoolsobservatory.org,1,Low,
+sci.esa.int,4,High,agency
+sci.news,2,Low,
+science.howstuffworks.com,1,Low,
+science.jpl.nasa.gov,1,High,agency
+science.nasa.gov,190,High,agency
+science.org,1,High,journal
+science.ubc.ca,1,High,university research news
+scienceabc.com,1,Low,
+sciencealert.com,1,Low,
+sciencedirect.com,3,High,journal
+scienceinsights.org,1,Low,
+sciencenews.org,5,Low,
+sciencenotes.org,1,Low,
+sciencing.com,3,Low,
+scientificamerican.com,3,Low,
+scixplorer.org,1,Low,
+simple.wikipedia.org,1,Low,
+skyandtelescope.org,7,Low,
+skyatnightmagazine.com,5,Low,
+smartconversion.com,1,Low,
+smithsonianmag.com,5,Low,
+snexplores.org,1,Low,
+solarsystem.nasa.gov,3,High,agency
+solarviews.com,1,Low,
+space-facts.com,2,Low,
+space.com,20,Low,
+space.fm,1,Low,
+space.worldatlas.com,1,Low,
+spacefoundation.org,1,Low,
+spacenews.com,1,Low,
+spaceplace.nasa.gov,7,High,agency
+spacereference.org,1,Low,
+spacetoday.org,1,Low,
+spitzer.caltech.edu,1,High,observatory
+ssd.jpl.nasa.gov,3,High,agency
+starchild.gsfc.nasa.gov,4,High,agency
+stellarcatalog.com,3,Low,
+subarutelescope.org,1,High,observatory
+supernova.eso.org,1,High,observatory
+svs.gsfc.nasa.gov,1,High,agency
+teachers.yale.edu,1,Low,
+teachersinstitute.yale.edu,1,Low,
+techtimes.com,1,Low,
+theguardian.com,2,Low,
+thehighfrontier.blog,1,Low,
+theprint.in,1,Low,
+theskylive.com,1,Low,
+thesolarsystem.fandom.com,3,Low,
+tng-project.org,1,High,research project
+tu-braunschweig.de,1,High,university research news
+ui.adsabs.harvard.edu,12,High,bibliographic database
+universeandplanets.com,1,Low,
+universemagazine.com,1,Low,
+universemap.net,3,Low,
+universetoday.com,33,Low,
+userpages.umbc.edu,1,Low,
+usuaris.tinet.cat,1,Low,
+vaia.com,1,Low,
+van.physics.illinois.edu,1,Low,
+vaonis.com,1,Low,
+vcalc.com,1,Low,
+virgo-gw.eu,2,High,collaboration
+vizier.cfa.harvard.edu,1,High,research institute
+voi.id,1,Low,
+washingtonpost.com,1,Low,
+wasp-planets.net,1,High,collaboration
+web.gps.caltech.edu,1,Low,course/personal page
+weizmann.ac.il,1,High,university research news
+wired.com,2,Low,
+www-robotics.jpl.nasa.gov,1,High,agency
+www1.grc.nasa.gov,2,High,agency
+www6.slac.stanford.edu,1,High,research institute

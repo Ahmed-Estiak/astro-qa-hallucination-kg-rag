@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+cache/
+data/corpus/
+data/corpus_raw/
+data/audit/*.jsonl
+outputs/A/
+outputs/B/
+outputs/mock/
+outputs/logs/

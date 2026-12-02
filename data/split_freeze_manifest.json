@@ -1,0 +1,338 @@
+{
+  "approved_by": "user",
+  "cluster_overlap": {
+    "clusters": [
+      "apollo_crew_firsts",
+      "apollo_missions",
+      "dark_matter_fraction",
+      "dwarf_planet_moons",
+      "exoplanet_shortest_period",
+      "gw_first_detection",
+      "haumea_facts",
+      "hypothetical_planets",
+      "jupiter_moon_count",
+      "mars_rovers",
+      "most_distant_star",
+      "neptune_moon_count",
+      "planet_discovery",
+      "planet_gravity",
+      "planet_mass",
+      "planet_moon_comparison",
+      "planet_rings",
+      "pluto_discovery",
+      "pluto_planet_status",
+      "saturn_moon_count",
+      "uranus_moon_count"
+    ],
+    "test_questions": 76
+  },
+  "code_commit": "55ef7ba2db993e480c0372de27ebcacefdbd3d97-dirty",
+  "constraint_values": {
+    "dev_check_share_of_dev": 0.3333333333333333,
+    "dev_share": 0.3,
+    "overall_temporal_share": 0.6090909090909091,
+    "rt_minimums": {
+      "Comparison": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 8
+      },
+      "False Premise": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 6
+      },
+      "Filtering": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 6
+      },
+      "List/Ranking": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 7
+      },
+      "Single-Entity Lookup": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 26
+      },
+      "Temporal": {
+        "ok": true,
+        "rule": "dev-tune >= 3",
+        "value": 26
+      }
+    },
+    "subdomain_coverage": {
+      "Constellations": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 2
+      },
+      "Cosmology": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 1
+      },
+      "Dwarf Planets & TNOs": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 10
+      },
+      "Exoplanets": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 6
+      },
+      "Galaxies & Black Holes": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 1
+      },
+      "Gravitational Waves": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 1
+      },
+      "Human Spaceflight": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 4
+      },
+      "Small Bodies": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 2
+      },
+      "Solar System": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 31
+      },
+      "Space Missions": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 4
+      },
+      "Stars": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 1
+      },
+      "Telescopes & Surveys": {
+        "ok": true,
+        "rule": "dev >= 1",
+        "value": 3
+      }
+    },
+    "test_temporal_share": 0.6168831168831169
+  },
+  "fractions": {
+    "dev_check_frac_of_dev": 0.33,
+    "dev_frac": 0.3,
+    "target_counts": {
+      "dev-check": 22,
+      "dev-tune": 44,
+      "test": 154
+    }
+  },
+  "frozen_at_utc": "2026-10-19T06:49:18+00:00",
+  "indicators": [
+    "RT=Single-Entity Lookup",
+    "RT=Comparison",
+    "RT=Filtering",
+    "RT=List/Ranking",
+    "RT=False Premise",
+    "RT=Temporal",
+    "scope=current",
+    "subdomain=Dwarf Planets & TNOs",
+    "subdomain=Exoplanets",
+    "subdomain=Galaxies & Black Holes",
+    "subdomain=Gravitational Waves",
+    "subdomain=Human Spaceflight",
+    "subdomain=Other",
+    "subdomain=Small Bodies",
+    "subdomain=Space Missions",
+    "subdomain=Telescopes & Surveys"
+  ],
+  "inner": {
+    "constraint_values": {
+      "rt_minimums": {
+        "Comparison": {
+          "dev_check": 3,
+          "dev_tune": 8,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        },
+        "False Premise": {
+          "dev_check": 3,
+          "dev_tune": 6,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        },
+        "Filtering": {
+          "dev_check": 3,
+          "dev_tune": 6,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        },
+        "List/Ranking": {
+          "dev_check": 3,
+          "dev_tune": 7,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        },
+        "Single-Entity Lookup": {
+          "dev_check": 14,
+          "dev_tune": 26,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        },
+        "Temporal": {
+          "dev_check": 13,
+          "dev_tune": 26,
+          "ok_check": true,
+          "ok_tune": true,
+          "rule": "dev-tune >= 3, dev-check >= 1"
+        }
+      },
+      "subdomains": {
+        "Constellations": {
+          "dev_check": 1,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Cosmology": {
+          "dev_check": 0,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "single dev question in dev-tune"
+        },
+        "Dwarf Planets & TNOs": {
+          "dev_check": 4,
+          "dev_tune": 6,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Exoplanets": {
+          "dev_check": 1,
+          "dev_tune": 5,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Galaxies & Black Holes": {
+          "dev_check": 0,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "single dev question in dev-tune"
+        },
+        "Gravitational Waves": {
+          "dev_check": 0,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "single dev question in dev-tune"
+        },
+        "Human Spaceflight": {
+          "dev_check": 1,
+          "dev_tune": 3,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Small Bodies": {
+          "dev_check": 1,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Solar System": {
+          "dev_check": 11,
+          "dev_tune": 20,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Space Missions": {
+          "dev_check": 2,
+          "dev_tune": 2,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        },
+        "Stars": {
+          "dev_check": 0,
+          "dev_tune": 1,
+          "ok": true,
+          "rule": "single dev question in dev-tune"
+        },
+        "Telescopes & Surveys": {
+          "dev_check": 1,
+          "dev_tune": 2,
+          "ok": true,
+          "rule": "dev-tune >= 1, dev-check >= 1"
+        }
+      }
+    },
+    "mahalanobis_score": 5.192568291198704,
+    "n_candidates": 10000,
+    "n_valid_candidates": 142,
+    "rejection_counts": {
+      "inner_rt_min_dev_check:Comparison": 61,
+      "inner_rt_min_dev_check:False Premise": 187,
+      "inner_rt_min_dev_check:Filtering": 189,
+      "inner_rt_min_dev_check:List/Ranking": 115,
+      "inner_rt_min_dev_tune:Comparison": 5,
+      "inner_rt_min_dev_tune:False Premise": 51,
+      "inner_rt_min_dev_tune:Filtering": 52,
+      "inner_rt_min_dev_tune:List/Ranking": 19,
+      "inner_subdomain_both_parts:Constellations": 5475,
+      "inner_subdomain_both_parts:Dwarf Planets & TNOs": 131,
+      "inner_subdomain_both_parts:Exoplanets": 817,
+      "inner_subdomain_both_parts:Human Spaceflight": 1947,
+      "inner_subdomain_both_parts:Small Bodies": 5494,
+      "inner_subdomain_both_parts:Space Missions": 1910,
+      "inner_subdomain_both_parts:Telescopes & Surveys": 3214,
+      "inner_subdomain_single_in_tune:Cosmology": 3345,
+      "inner_subdomain_single_in_tune:Galaxies & Black Holes": 3382,
+      "inner_subdomain_single_in_tune:Gravitational Waves": 3357,
+      "inner_subdomain_single_in_tune:Stars": 3373
+    },
+    "seed": 6937,
+    "seed_range": [
+      42,
+      10041
+    ]
+  },
+  "input_file": "data/raw/split_input.csv",
+  "input_sha256": "4f7027ca0bb6ed4e1cecb7fdcdbe54be61c887ee99440fe4aba911f2ad247e4a",
+  "mahalanobis_score": 4.085116435812225,
+  "n_candidates": 1000,
+  "n_valid_candidates": 180,
+  "output_file": "data/split_assignments.csv",
+  "output_sha256": "729fc8636d3b72644d15b4405b0d0a97786f2aa63ed830ed8c9d0658092a27fa",
+  "reference_subdomain": "Solar System",
+  "rejection_counts": {
+    "rt_min:Comparison": 4,
+    "rt_min:False Premise": 54,
+    "rt_min:Filtering": 22,
+    "rt_min:List/Ranking": 21,
+    "subdomain_min_dev:Constellations": 333,
+    "subdomain_min_dev:Cosmology": 239,
+    "subdomain_min_dev:Galaxies & Black Holes": 183,
+    "subdomain_min_dev:Gravitational Waves": 119,
+    "subdomain_min_dev:Human Spaceflight": 1,
+    "subdomain_min_dev:Small Bodies": 55,
+    "subdomain_min_dev:Space Missions": 42,
+    "subdomain_min_dev:Stars": 233,
+    "subdomain_min_dev:Telescopes & Surveys": 46,
+    "test_temporal_share": 184
+  },
+  "seed": 273,
+  "seed_range": [
+    42,
+    1041
+  ]
+}

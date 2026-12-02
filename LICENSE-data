@@ -1,0 +1,24 @@
+Data licence: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Ahmed Estiak
+
+This licence applies to the data files of this repository:
+  data/       (benchmark questions, gold answers, labels, splits, KG fact bank,
+               entity registry, KG build, source URL lists and corpus manifests,
+               S3 Fact Covered labels)
+  outputs/    (scored runs with manual labels and judge verdicts)
+  results/    (all result tables)
+  prompts/, judge/ (prompt and judge instruction texts)
+
+You are free to share and adapt the material for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+licence, and indicate if changes were made.
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Note on sources: KG facts and gold answers are short factual statements
+(values, names, dates) taken from the public sources listed in
+data/source_url_union.csv (NASA, JPL, IAU, Wikipedia and others). No text of
+those sources is redistributed here, and the RAG corpus is not included.
+The code (src/, scripts/, run.py) is licensed separately under the MIT licence
+(see LICENSE).

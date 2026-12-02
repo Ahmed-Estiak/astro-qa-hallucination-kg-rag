@@ -1,0 +1,7 @@
+model,system,tcond,arm,n_questions,n_resolved,n_unresolved,n_correct,n_abstain,n_non_abstaining,accuracy,coverage_rate,coverage_conditioned_accuracy
+A,S3,T0,S3-T0,176,176,0,147,24,152,0.8352,0.8636,0.9671
+A,S3,T1,S3-T1,176,176,0,107,62,114,0.6080,0.6477,0.9386
+A,S3,T2,S3-T2,176,176,0,142,32,144,0.8068,0.8182,0.9861
+B,S3,T0,S3-T0,176,176,0,140,28,148,0.7955,0.8409,0.9459
+B,S3,T1,S3-T1,176,176,0,108,58,118,0.6136,0.6705,0.9153
+B,S3,T2,S3-T2,176,176,0,143,30,146,0.8125,0.8295,0.9795

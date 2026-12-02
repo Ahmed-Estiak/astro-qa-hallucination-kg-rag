@@ -1,0 +1,221 @@
+qid,reasoning_types,temporal,temporal_scope,fact_cluster,subdomain
+Q1,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q2,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q3,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q4,"[""Single-Entity Lookup""]",No,,planet_mass,Solar System
+Q5,"[""Single-Entity Lookup""]",No,,planet_discovery,Solar System
+Q6,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Solar System
+Q7,"[""Single-Entity Lookup""]",No,,planet_distance,Solar System
+Q8,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q9,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q10,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q11,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q12,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q13,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q14,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q15,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q16,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q17,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q18,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q19,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q20,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q21,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q22,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q23,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q24,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,uranus_moon_count,Solar System
+Q25,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q26,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q27,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q28,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q29,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q30,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q31,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q32,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q33,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q34,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q35,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q36,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q37,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q38,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q39,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q40,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q41,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q42,"[""Comparison"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q43,"[""Comparison"", ""Temporal""]",Yes,explicit,neptune_moon_count,Solar System
+Q44,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q45,"[""Comparison"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q46,"[""Comparison"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q47,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,jupiter_moon_count,Solar System
+Q48,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Dwarf Planets & TNOs
+Q49,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_moons,Dwarf Planets & TNOs
+Q50,"[""Comparison"", ""Temporal""]",Yes,explicit,dwarf_planet_list,Dwarf Planets & TNOs
+Q51,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Dwarf Planets & TNOs
+Q52,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Dwarf Planets & TNOs
+Q53,"[""Single-Entity Lookup""]",No,,planet_discovery,Solar System
+Q54,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,planet_discovery,Solar System
+Q55,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_discovery,Dwarf Planets & TNOs
+Q56,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_discovery,Dwarf Planets & TNOs
+Q57,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_discovery,Dwarf Planets & TNOs
+Q58,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,ceres_classification,Dwarf Planets & TNOs
+Q59,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,hypothetical_planets,Solar System
+Q60,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q61,"[""Single-Entity Lookup""]",No,,ceres_classification,Dwarf Planets & TNOs
+Q62,"[""Comparison""]",No,,dwarf_planet_list,Dwarf Planets & TNOs
+Q64,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,hypothetical_planets,Solar System
+Q65,"[""Comparison"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q66,"[""Comparison""]",No,,planet_mass,Solar System
+Q67,"[""Comparison""]",No,,planet_gravity,Solar System
+Q68,"[""Comparison""]",No,,planet_distance,Solar System
+Q69,"[""Comparison""]",No,,planet_discovery,Solar System
+Q70,"[""Comparison"", ""Temporal""]",Yes,current,planet_moon_comparison,Solar System
+Q71,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q72,"[""Comparison"", ""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,planet_moon_comparison,Solar System
+Q73,"[""Comparison"", ""Filtering"", ""List/Ranking""]",No,,planet_gravity,Solar System
+Q74,"[""Filtering"", ""List/Ranking""]",No,,planet_moon_comparison,Solar System
+Q75,"[""Filtering"", ""List/Ranking""]",No,,planet_moon_comparison,Solar System
+Q76,"[""Comparison"", ""List/Ranking""]",No,,planet_mass,Solar System
+Q77,"[""Comparison"", ""List/Ranking"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q78,"[""Comparison"", ""List/Ranking""]",No,,planet_mass,Solar System
+Q79,"[""Comparison"", ""List/Ranking""]",No,,planet_distance,Solar System
+Q80,"[""Comparison""]",No,,planet_discovery,Small Bodies
+Q81,"[""Comparison"", ""Filtering"", ""List/Ranking""]",No,,planet_gravity,Solar System
+Q82,"[""Comparison"", ""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,planet_moon_comparison,Solar System
+Q83,"[""Comparison"", ""Filtering"", ""List/Ranking""]",No,,planet_distance,Solar System
+Q84,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q85,"[""False Premise"", ""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,ceres_classification,Dwarf Planets & TNOs
+Q86,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Solar System
+Q87,"[""False Premise""]",No,,planet_rings,Solar System
+Q88,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_moons,Dwarf Planets & TNOs
+Q89,"[""Comparison"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q90,"[""False Premise""]",No,,apollo_crew_firsts,Human Spaceflight
+Q91,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,gw_first_detection,Gravitational Waves
+Q92,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,gw_first_detection,Gravitational Waves
+Q93,"[""False Premise"", ""Temporal""]",Yes,explicit,gw_first_detection,Gravitational Waves
+Q94,"[""False Premise"", ""Temporal""]",Yes,explicit,gw_first_detection,Gravitational Waves
+Q95,"[""False Premise"", ""Temporal""]",Yes,explicit,gw_first_detection,Gravitational Waves
+Q96,"[""Single-Entity Lookup""]",No,,gaia,Telescopes & Surveys
+Q97,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,single_Q97,Small Bodies
+Q98,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q98,Dwarf Planets & TNOs
+Q99,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,single_Q99,Small Bodies
+Q100,"[""Single-Entity Lookup""]",No,,single_Q100,Small Bodies
+Q101,"[""Single-Entity Lookup""]",No,,dark_matter_fraction,Cosmology
+Q102,"[""Single-Entity Lookup""]",No,,single_Q102,Cosmology
+Q103,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,exoplanet_shortest_period,Exoplanets
+Q104,"[""False Premise""]",No,,single_Q104,Exoplanets
+Q105,"[""Single-Entity Lookup""]",No,,single_Q105,Exoplanets
+Q106,"[""Single-Entity Lookup""]",No,,single_Q106,Exoplanets
+Q107,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q107,Exoplanets
+Q108,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,exoplanet_count,Exoplanets
+Q109,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q109,Exoplanets
+Q110,"[""Comparison""]",No,,single_Q110,Solar System
+Q111,"[""Comparison""]",No,,planet_magnetic_field,Solar System
+Q112,"[""Comparison""]",No,,single_Q112,Dwarf Planets & TNOs
+Q113,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,dwarf_planet_list,Dwarf Planets & TNOs
+Q114,"[""False Premise""]",No,,single_Q114,Solar System
+Q115,"[""False Premise""]",No,,single_Q115,Dwarf Planets & TNOs
+Q116,"[""Single-Entity Lookup""]",No,,single_Q116,Solar System
+Q117,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q117,Telescopes & Surveys
+Q118,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q118,Human Spaceflight
+Q119,"[""Filtering""]",No,,apollo_missions,Human Spaceflight
+Q120,"[""Filtering"", ""Temporal""]",Yes,explicit,apollo_missions,Human Spaceflight
+Q121,"[""Comparison""]",No,,apollo_crew_firsts,Human Spaceflight
+Q122,"[""Filtering"", ""Temporal""]",Yes,current,apollo_repeat_lunar_crew,Human Spaceflight
+Q123,"[""Filtering"", ""Temporal""]",Yes,current,apollo_repeat_lunar_crew,Human Spaceflight
+Q124,"[""False Premise"", ""Single-Entity Lookup""]",No,,haumea_facts,Dwarf Planets & TNOs
+Q125,"[""Single-Entity Lookup""]",No,,haumea_facts,Dwarf Planets & TNOs
+Q126,"[""False Premise"", ""Temporal""]",Yes,current,single_Q126,Dwarf Planets & TNOs
+Q127,"[""Single-Entity Lookup""]",No,,single_Q127,Small Bodies
+Q128,"[""Single-Entity Lookup""]",No,,single_Q128,Telescopes & Surveys
+Q129,"[""Comparison""]",No,,dwarf_planet_orbits,Dwarf Planets & TNOs
+Q130,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q131,"[""Single-Entity Lookup""]",No,,haumea_facts,Dwarf Planets & TNOs
+Q132,"[""Comparison"", ""List/Ranking""]",No,,dwarf_planet_sizes,Dwarf Planets & TNOs
+Q133,"[""Filtering"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q135,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q136,"[""Comparison""]",No,,dwarf_planet_orbits,Dwarf Planets & TNOs
+Q137,"[""Comparison"", ""List/Ranking""]",No,,dwarf_planet_sizes,Dwarf Planets & TNOs
+Q138,"[""Single-Entity Lookup""]",No,,single_Q138,Dwarf Planets & TNOs
+Q140,"[""Single-Entity Lookup""]",No,,single_Q140,Exoplanets
+Q141,"[""Single-Entity Lookup""]",No,,single_Q141,Exoplanets
+Q142,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q142,Exoplanets
+Q143,"[""Single-Entity Lookup""]",No,,exoplanet_count,Exoplanets
+Q145,"[""Single-Entity Lookup""]",No,,single_Q145,Stars
+Q146,"[""Single-Entity Lookup""]",No,,single_Q146,Gravitational Waves
+Q147,"[""Single-Entity Lookup""]",No,,single_Q147,Galaxies & Black Holes
+Q148,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_star,Stars
+Q149,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,most_distant_galaxy,Galaxies & Black Holes
+Q152,"[""Comparison"", ""Temporal""]",Yes,explicit,single_Q152,Cosmology
+Q153,"[""Single-Entity Lookup""]",No,,dark_matter_fraction,Cosmology
+Q155,"[""Single-Entity Lookup""]",No,,gaia,Telescopes & Surveys
+Q156,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,single_Q156,Space Missions
+Q157,"[""False Premise""]",No,,single_Q157,Solar System
+Q158,"[""Comparison""]",No,,single_Q158,Solar System
+Q159,"[""False Premise""]",No,,single_Q159,Human Spaceflight
+Q160,"[""False Premise""]",No,,single_Q160,Solar System
+Q161,"[""False Premise"", ""Single-Entity Lookup""]",No,,single_Q161,Human Spaceflight
+Q163,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_moons,Dwarf Planets & TNOs
+Q164,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_list,Dwarf Planets & TNOs
+Q166,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_list,Dwarf Planets & TNOs
+Q167,"[""Single-Entity Lookup"", ""Temporal""]",Yes,current,planet_rings,Solar System
+Q168,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,saturn_moon_count,Solar System
+Q169,"[""Comparison""]",No,,planet_discovery,Solar System
+Q170,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,dwarf_planet_moons,Dwarf Planets & TNOs
+Q171,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,exoplanet_count,Exoplanets
+Q172,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,exoplanet_count,Exoplanets
+Q173,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q173,Exoplanets
+Q174,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,exoplanet_shortest_period,Exoplanets
+Q175,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q175,Exoplanets
+Q177,"[""False Premise""]",No,,single_Q177,Solar System
+Q178,"[""Comparison""]",No,,single_Q178,Solar System
+Q179,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q179,Exoplanets
+Q180,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q180,Exoplanets
+Q181,"[""Comparison"", ""Filtering"", ""List/Ranking""]",No,,single_Q181,Exoplanets
+Q182,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_galaxy,Galaxies & Black Holes
+Q183,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_galaxy,Galaxies & Black Holes
+Q184,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q184,Telescopes & Surveys
+Q185,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q185,Telescopes & Surveys
+Q186,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_galaxy,Telescopes & Surveys
+Q187,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q187,Telescopes & Surveys
+Q189,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,voyager,Space Missions
+Q190,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,voyager,Space Missions
+Q191,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,mars_rovers,Space Missions
+Q192,"[""Filtering"", ""Temporal""]",Yes,explicit,single_Q192,Human Spaceflight
+Q193,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,mars_rovers,Space Missions
+Q194,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q194,Space Missions
+Q195,"[""Comparison""]",No,,apollo_crew_firsts,Human Spaceflight
+Q196,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q196,Human Spaceflight
+Q198,"[""Single-Entity Lookup""]",No,,single_Q198,Human Spaceflight
+Q199,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,single_Q199,Human Spaceflight
+Q200,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_star,Stars
+Q202,"[""Single-Entity Lookup""]",No,,single_Q202,Small Bodies
+Q204,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q204,Small Bodies
+Q206,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,single_Q206,Small Bodies
+Q207,"[""Single-Entity Lookup""]",No,,single_Q207,Constellations
+Q208,"[""Comparison""]",No,,single_Q208,Constellations
+Q209,"[""Single-Entity Lookup""]",No,,single_Q209,Constellations
+Q212,"[""False Premise"", ""Temporal""]",Yes,explicit,pluto_planet_status,Dwarf Planets & TNOs
+Q213,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,pluto_planet_status,Dwarf Planets & TNOs
+Q214,"[""Single-Entity Lookup"", ""Temporal""]",Yes,explicit,most_distant_galaxy,Galaxies & Black Holes
+Q215,"[""False Premise""]",No,,single_Q215,Human Spaceflight
+Q216,"[""False Premise""]",No,,hypothetical_planets,Solar System
+Q217,"[""False Premise""]",No,,single_Q217,Solar System
+Q218,"[""False Premise""]",No,,planet_rings,Solar System
+Q219,"[""False Premise""]",No,,single_Q219,Solar System
+Q220,"[""False Premise"", ""Temporal""]",Yes,explicit,single_Q220,Space Missions
+Q222,"[""False Premise""]",No,,single_Q222,Stars
+Q223,"[""False Premise""]",No,,single_Q223,Human Spaceflight
+Q225,"[""False Premise""]",No,,single_Q225,Solar System
+Q227,"[""Filtering"", ""List/Ranking""]",No,,single_Q227,Solar System
+Q228,"[""Filtering"", ""List/Ranking""]",No,,planet_rings,Solar System
+Q229,"[""Filtering"", ""List/Ranking""]",No,,single_Q229,Solar System
+Q230,"[""Filtering"", ""List/Ranking""]",No,,planet_magnetic_field,Solar System
+Q232,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,dwarf_planet_list,Dwarf Planets & TNOs
+Q233,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,current,dwarf_planet_moons,Dwarf Planets & TNOs
+Q235,"[""Filtering"", ""List/Ranking""]",No,,single_Q235,Solar System
+Q236,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,mars_rovers,Space Missions
+Q238,"[""Comparison"", ""Filtering"", ""List/Ranking""]",No,,single_Q238,Solar System
+Q239,"[""Filtering"", ""List/Ranking"", ""Temporal""]",Yes,explicit,single_Q239,Solar System
+Q240,"[""False Premise""]",No,,single_Q240,Solar System
+Q242,"[""Filtering"", ""List/Ranking""]",No,,single_Q242,Solar System
+Q243,"[""Filtering"", ""List/Ranking""]",No,,single_Q243,Solar System
+Q244,"[""False Premise"", ""Temporal""]",Yes,explicit,uranus_visits,Space Missions

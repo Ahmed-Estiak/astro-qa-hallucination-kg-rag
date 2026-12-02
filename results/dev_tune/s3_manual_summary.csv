@@ -1,0 +1,7 @@
+model,system,tcond,n,accuracy,n_grounded_correct,n_pure_faithfulness,n_pure_factuality,n_dual,n_abstain,n_unjustified_abstain
+A,S3,T0,220,0.9818,216,0,0,4,0,0
+A,S3,T1,220,0.7864,160,13,0,28,19,0
+A,S3,T2,220,0.9682,213,0,0,7,0,0
+B,S3,T0,220,0.9318,205,0,0,15,0,0
+B,S3,T1,220,0.7909,159,15,0,23,23,0
+B,S3,T2,220,0.9682,213,0,0,7,0,0

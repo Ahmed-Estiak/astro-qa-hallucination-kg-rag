@@ -1,0 +1,13 @@
+# Versions used for the thesis runs (Python 3.13, Windows); newer patch versions should work.
+google-genai>=1.47,<2      # model A (Gemini 3.5 Flash-Lite)
+openai>=2.7,<3             # model B (GPT-5.6 Luna)
+deepeval==4.3.2            # LLM-as-judge (evidence support)
+python-dotenv>=1.1,<2
+PyYAML>=6.0,<7
+numpy>=2.0,<3
+rank_bm25>=0.2.2,<0.3
+pdfplumber>=0.11,<1        # corpus build from PDF sources
+openpyxl>=3.1,<4           # reading the manual review workbooks (cell_summary, build_scored_runs_final)
+# matplotlib is deliberately not listed: the thesis results package was built without it
+# (figures skipped). With matplotlib installed, the optional outcome figure fails on the
+# 'unjustified_abstain' label; all CSV tables are written before that step.

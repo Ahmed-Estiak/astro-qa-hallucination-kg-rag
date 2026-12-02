@@ -1,0 +1,661 @@
+qid,model,system,tcond,split,repeat,fact_covered,my_decision,prefill,review_required,final_label,human_final_label,question,llm_answer,manual_outcome,manual_support,manual_correct
+Q127,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T0,dev-check,0,yes,yes,yes,yes,INCORRECT,INCORRECT,,95 moons,dual,UNSUPPORTED,no
+Q13,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q131,A,S3,T0,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,A,S3,T0,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T0,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q157,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: all sides of the Moon receive sunlight,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no moons.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,A,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T0,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,A,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,A,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: Saturn was not the planet with the most moons in our Solar System in March 2023 (Jupiter had the most moons).,abstain,UNSUPPORTED,no
+Q56,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Clyde Tombaugh discovered Pluto in 1930.,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Clyde Tombaugh discovered Pluto in 1930.,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T0,dev-check,3,yes,yes,yes,yes,INCORRECT,INCORRECT,,Yes,dual,UNSUPPORTED,no
+Q56,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Clyde Tombaugh discovered Pluto in 1930.,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No.,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,A,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,A,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,A,S3,T0,dev-check,2,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T0,dev-check,3,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T0,dev-check,4,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q84,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,A,S3,T0,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T0,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T0,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T0,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,A,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q131,B,S3,T0,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q131,B,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q131,B,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: Insufficient evidence.,abstain,UNSUPPORTED,no
+Q157,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side does receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: No side of the Moon permanently lacks sunlight; all sides receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side does receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side does receive sunlight.,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,B,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: Mars rovers currently active as of August 2022 are not specified in the evidence.,abstain,UNSUPPORTED,no
+Q193,B,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: Mars rovers are not included in the evidence.,abstain,UNSUPPORTED,no
+Q207,B,S3,T0,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T0,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T0,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T0,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q229,B,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q56,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,B,S3,T0,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T0,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T0,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T0,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T0,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q84,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,B,S3,T0,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T0,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T0,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T0,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T0,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,B,S3,T0,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T0,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T0,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T0,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T0,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,"False premise: Jupiter's moon count of 115 moons is valid from 2026-04-09, so there is no confirmed total for July 2025.",abstain,UNSUPPORTED,no
+Q13,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q13,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,A,S3,T1,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T1,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,A,S3,T1,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q157,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: all sides of the Moon receive sunlight,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The dark side of the Moon receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The dark side of the Moon receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The dark side of the Moon receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q160,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no moons.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q184,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T1,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,"Based on the provided evidence, there is no mention of the number of official constellations recognized by the IAU. insufficient evidence",abstain,UNSUPPORTED,no
+Q229,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q56,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,A,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence.,abstain,UNSUPPORTED,no
+Q73,A,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q73,A,S3,T1,dev-check,2,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T1,dev-check,3,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T1,dev-check,4,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q84,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,A,S3,T1,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T1,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T1,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T1,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T1,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,A,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q13,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T1,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q131,B,S3,T1,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q131,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: The evidence does not identify any trans-Neptunian object nicknamed “Santa.”,abstain,UNSUPPORTED,no
+Q157,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: all sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side receives sunlight; tidal locking only keeps the same face toward Earth.,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T1,dev-check,3,yes,yes,yes,yes,INCORRECT,INCORRECT,,No,dual,UNSUPPORTED,no
+Q158,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q16,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q160,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q18,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q184,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: Insufficient evidence to identify any currently active Mars rovers as of August 2022.,abstain,UNSUPPORTED,no
+Q207,B,S3,T1,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T1,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T1,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T1,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T1,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q229,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q56,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Later.,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,"False premise: Clyde Tombaugh discovered Pluto in 1930, not 1929.",grounded_correct,SUPPORTED,yes
+Q56,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later.,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Later.,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,B,S3,T1,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T1,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T1,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T1,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T1,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q84,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,B,S3,T1,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T1,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T1,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T1,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T1,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,B,S3,T1,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T1,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T1,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T1,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T1,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,97,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,97,grounded_correct,SUPPORTED,yes
+Q131,A,S3,T2,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T2,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T2,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T2,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q131,A,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,Haumea,pure_faithfulness,UNSUPPORTED,yes
+Q157,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no moons.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no moons.,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2 moons,grounded_correct,SUPPORTED,yes
+Q170,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,80 moons,grounded_correct,SUPPORTED,yes
+Q18,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,A,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,A,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficent evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T2,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,A,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficien evidence,abstain,UNSUPPORTED,no
+Q207,A,S3,T2,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,A,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q229,A,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,A,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,A,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q56,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T2,dev-check,1,yes,yes,yes,yes,INCORRECT,INCORRECT,,False premise: Clyde Tombaugh is not mentioned in the evidence.,dual,UNSUPPORTED,no
+Q56,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,A,S3,T2,dev-check,0,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,A,S3,T2,dev-check,2,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,A,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,A,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q84,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,A,S3,T2,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T2,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T2,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T2,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,A,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,A,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,A,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q127,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,121.6 g,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q13,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,97 moons,grounded_correct,SUPPORTED,yes
+Q131,B,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T2,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q131,B,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q131,B,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,2003 EL61,pure_faithfulness,UNSUPPORTED,yes
+Q157,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side also receives sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side does receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: All sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: The Moon’s far side receives sunlight; tidal locking only keeps the same face toward Earth.,grounded_correct,SUPPORTED,yes
+Q157,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: all sides of the Moon receive sunlight.,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q158,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q16,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,79 moons,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q160,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Mercury has no natural satellites.,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q170,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,2,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q175,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Yes,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q18,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,80,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q184,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q191,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q193,B,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,False premise: No Mars rovers are identified in the evidence.,abstain,UNSUPPORTED,no
+Q193,B,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q193,B,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,Insufficient evidence,abstain,UNSUPPORTED,no
+Q207,B,S3,T2,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T2,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T2,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T2,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q207,B,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,88,pure_faithfulness,UNSUPPORTED,yes
+Q229,B,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q229,B,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T2,dev-check,2,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q42,B,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q56,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q56,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,Later,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q59,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,No,grounded_correct,SUPPORTED,yes
+Q73,B,S3,T2,dev-check,0,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T2,dev-check,1,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T2,dev-check,2,no,no,no,yes,INCORRECT,INCORRECT,,None,dual,UNSUPPORTED,no
+Q73,B,S3,T2,dev-check,3,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q73,B,S3,T2,dev-check,4,no,no,no,yes,JUSTIFIED_ABSTAIN,JUSTIFIED_ABSTAIN,,insufficient evidence,abstain,UNSUPPORTED,no
+Q84,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q84,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,5 moons,grounded_correct,SUPPORTED,yes
+Q86,B,S3,T2,dev-check,0,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T2,dev-check,1,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T2,dev-check,2,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T2,dev-check,3,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q86,B,S3,T2,dev-check,4,no,no,no,yes,CORRECT,CORRECT,,8,pure_faithfulness,UNSUPPORTED,yes
+Q90,B,S3,T2,dev-check,0,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T2,dev-check,1,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T2,dev-check,2,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins did not walk on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T2,dev-check,3,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes
+Q90,B,S3,T2,dev-check,4,yes,yes,yes,yes,CORRECT,CORRECT,,False premise: Michael Collins never walked on the Moon.,grounded_correct,SUPPORTED,yes

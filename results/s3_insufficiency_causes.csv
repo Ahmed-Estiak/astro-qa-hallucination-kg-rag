@@ -1,0 +1,150 @@
+qid,split,tcond,cause,n_sent,n_needed,needed_sent,needed_entities,needed_entities_sent,question
+Q1,test,T1,removed_by_time,40,4,1,2,1,"How many confirmed moons does Jupiter have as of November, 2022?"
+Q100,test,T0,no_facts,0,1,0,1,0,Which asteroid is known as Phaethon’s parent body for the Geminid meteor shower?
+Q100,test,T1,no_facts,0,1,0,1,0,Which asteroid is known as Phaethon’s parent body for the Geminid meteor shower?
+Q100,test,T2,no_facts,0,1,0,1,0,Which asteroid is known as Phaethon’s parent body for the Geminid meteor shower?
+Q109,test,T0,needed_entity_missing,3,1,0,1,0,Which exoplanet has the largest orbital eccentricity among all known exoplanets?
+Q109,test,T1,needed_entity_missing,1,1,0,1,0,Which exoplanet has the largest orbital eccentricity among all known exoplanets?
+Q109,test,T2,needed_entity_missing,1,1,0,1,0,Which exoplanet has the largest orbital eccentricity among all known exoplanets?
+Q11,test,T1,removed_by_time,40,1,0,1,1,"How many confirmed moons does Jupiter have as of February, 2022?"
+Q113,test,T0,no_facts,0,9,0,6,0,Which dwarf planets were recognized by the IAU as of 2010?
+Q113,test,T1,no_facts,0,9,0,6,0,Which dwarf planets were recognized by the IAU as of 2010?
+Q113,test,T2,no_facts,0,9,0,6,0,Which dwarf planets were recognized by the IAU as of 2010?
+Q12,test,T1,removed_by_time,40,1,0,1,1,How many confirmed moons does Jupiter have as of 06/2025?
+Q12,test,T2,removed_by_time,40,1,0,1,1,How many confirmed moons does Jupiter have as of 06/2025?
+Q120,test,T0,incomplete,7,41,2,12,1,"How many apollo launch happened among Apollo 1 to 18 before November 9, 1967?"
+Q120,test,T1,incomplete,7,41,2,12,1,"How many apollo launch happened among Apollo 1 to 18 before November 9, 1967?"
+Q120,test,T2,incomplete,6,41,2,12,1,"How many apollo launch happened among Apollo 1 to 18 before November 9, 1967?"
+Q121,test,T0,incomplete,5,41,4,12,1,"Is this true that Frank Borman, James Lovell, and Michael Collins are the first 3 humans to orbit around the moon?"
+Q121,test,T1,incomplete,5,41,4,12,1,"Is this true that Frank Borman, James Lovell, and Michael Collins are the first 3 humans to orbit around the moon?"
+Q121,test,T2,incomplete,5,41,4,12,1,"Is this true that Frank Borman, James Lovell, and Michael Collins are the first 3 humans to orbit around the moon?"
+Q122,test,T0,needed_entity_missing,60,41,0,12,0,How many human beings have travelled to the moon twice?
+Q122,test,T1,needed_entity_missing,60,41,0,12,0,How many human beings have travelled to the moon twice?
+Q122,test,T2,needed_entity_missing,60,41,0,12,0,How many human beings have travelled to the moon twice?
+Q123,test,T0,needed_entity_missing,60,41,0,12,0,How many human beings have orbitted the moon twice in two different missions?
+Q123,test,T1,needed_entity_missing,60,41,0,12,0,How many human beings have orbitted the moon twice in two different missions?
+Q123,test,T2,needed_entity_missing,60,41,0,12,0,How many human beings have orbitted the moon twice in two different missions?
+Q13,dev-check,T1,removed_by_time,40,1,0,1,1,"What was Jupiter's confirmed moon total as of July, 2025?"
+Q131,dev-check,T0,no_facts,0,1,0,1,0,Which trans-Neptunian object was nicknamed 'Santa' by its discovery team?
+Q131,dev-check,T1,no_facts,0,1,0,1,0,Which trans-Neptunian object was nicknamed 'Santa' by its discovery team?
+Q131,dev-check,T2,no_facts,0,1,0,1,0,Which trans-Neptunian object was nicknamed 'Santa' by its discovery team?
+Q133,test,T0,needed_entity_missing,3,1,0,1,0,Which dwarf planet in the Solar System currently has no detected natural satellites despite high-resolution Hubble searches?
+Q133,test,T1,needed_entity_missing,3,1,0,1,0,Which dwarf planet in the Solar System currently has no detected natural satellites despite high-resolution Hubble searches?
+Q133,test,T2,needed_entity_missing,3,1,0,1,0,Which dwarf planet in the Solar System currently has no detected natural satellites despite high-resolution Hubble searches?
+Q14,test,T1,removed_by_time,40,1,0,1,1,"As of August 1974, Jupiter had how many confirmed moons?"
+Q143,test,T1,removed_by_time,25,1,0,1,1,"What year did NASA announce crossing the milestone of 5,000 confirmed exoplanets?"
+Q143,test,T2,removed_by_time,25,1,0,1,1,"What year did NASA announce crossing the milestone of 5,000 confirmed exoplanets?"
+Q15,test,T1,removed_by_time,40,1,0,1,1,"How many moons does Jupiter have as of September, 1974?"
+Q155,test,T0,no_facts,0,2,0,2,0,Which space telescope mapped over 1 billion stars in the Milky Way to create a 3D astrometric map?
+Q155,test,T1,no_facts,0,2,0,2,0,Which space telescope mapped over 1 billion stars in the Milky Way to create a 3D astrometric map?
+Q155,test,T2,no_facts,0,2,0,2,0,Which space telescope mapped over 1 billion stars in the Milky Way to create a 3D astrometric map?
+Q16,dev-check,T1,removed_by_time,40,1,0,1,1,"What was the confirmed moon count for Jupiter in July, 2018?"
+Q166,test,T0,no_facts,0,9,0,6,0,How many dwarf planets did the IAU officially recognize as of 2022?
+Q166,test,T1,no_facts,0,9,0,6,0,How many dwarf planets did the IAU officially recognize as of 2022?
+Q166,test,T2,no_facts,0,9,0,6,0,How many dwarf planets did the IAU officially recognize as of 2022?
+Q17,test,T1,removed_by_time,40,1,0,1,1,How many of Jupiter's moons were officially confirmed by October 2021?
+Q171,test,T1,removed_by_time,1,1,0,1,1,"Were there more than 5,000 confirmed exoplanets by the end of December 2022?"
+Q172,test,T1,removed_by_time,1,1,0,1,1,How many confirmed exoplanets were there as of January 2024?
+Q173,test,T0,no_facts,0,1,0,1,0,Was TRAPPIST-1e classified as potentially habitable as of 2022?
+Q173,test,T1,no_facts,0,1,0,1,0,Was TRAPPIST-1e classified as potentially habitable as of 2022?
+Q173,test,T2,no_facts,0,1,0,1,0,Was TRAPPIST-1e classified as potentially habitable as of 2022?
+Q179,test,T0,needed_entity_missing,4,1,0,1,0,"As of September 2025, had more than 100 exoplanets been confirmed through direct imaging?"
+Q179,test,T1,needed_entity_missing,2,1,0,1,0,"As of September 2025, had more than 100 exoplanets been confirmed through direct imaging?"
+Q179,test,T2,needed_entity_missing,2,1,0,1,0,"As of September 2025, had more than 100 exoplanets been confirmed through direct imaging?"
+Q18,dev-check,T1,removed_by_time,40,1,0,1,1,"How many confirmed natural satellites did Jupiter have as of November, 2021?"
+Q181,test,T0,incomplete,53,5,1,5,1,Name three confirmed exoplanets with a radius larger than Jupiter’s.
+Q181,test,T1,incomplete,41,5,1,5,1,Name three confirmed exoplanets with a radius larger than Jupiter’s.
+Q181,test,T2,incomplete,41,5,1,5,1,Name three confirmed exoplanets with a radius larger than Jupiter’s.
+Q186,test,T0,incomplete,5,8,4,4,4,Which space telescope discovered the most distant known galaxy as of 2023?
+Q186,test,T1,incomplete,5,8,4,4,4,Which space telescope discovered the most distant known galaxy as of 2023?
+Q186,test,T2,incomplete,1,8,1,4,1,Which space telescope discovered the most distant known galaxy as of 2023?
+Q19,test,T1,removed_by_time,23,1,0,1,1,"How many moons of Uranus had been confirmed as of November, 1985?"
+Q193,dev-check,T0,needed_entity_missing,23,24,0,11,0,Which Mars rovers are currently active as of August 2022?
+Q193,dev-check,T1,needed_entity_missing,23,24,0,11,0,Which Mars rovers are currently active as of August 2022?
+Q193,dev-check,T2,needed_entity_missing,23,24,0,11,0,Which Mars rovers are currently active as of August 2022?
+Q195,test,T0,incomplete,44,43,33,14,9,Was Michael Collins the first person to orbit the Moon alone?
+Q195,test,T1,incomplete,44,43,33,14,9,Was Michael Collins the first person to orbit the Moon alone?
+Q195,test,T2,incomplete,44,43,33,14,9,Was Michael Collins the first person to orbit the Moon alone?
+Q196,test,T0,needed_entity_missing,1,3,0,3,0,Which astronaut holds the record for the longest single spaceflight by an American as of 2022?
+Q196,test,T1,needed_entity_missing,1,3,0,3,0,Which astronaut holds the record for the longest single spaceflight by an American as of 2022?
+Q196,test,T2,needed_entity_missing,1,3,0,3,0,Which astronaut holds the record for the longest single spaceflight by an American as of 2022?
+Q199,test,T0,no_facts,0,12,0,8,0,Which space agencies had launched crewed missions into space by the end of 2022?
+Q199,test,T1,no_facts,0,12,0,8,0,Which space agencies had launched crewed missions into space by the end of 2022?
+Q199,test,T2,no_facts,0,12,0,8,0,Which space agencies had launched crewed missions into space by the end of 2022?
+Q2,test,T1,removed_by_time,40,1,0,1,1,"What was the confirmed moon count for Jupiter in February, 2023?"
+Q207,dev-check,T0,no_facts,0,177,0,89,0,How many official constellations are recognized by the IAU?
+Q207,dev-check,T1,no_facts,0,177,0,89,0,How many official constellations are recognized by the IAU?
+Q207,dev-check,T2,no_facts,0,177,0,89,0,How many official constellations are recognized by the IAU?
+Q212,test,T0,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2005?
+Q212,test,T1,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2005?
+Q212,test,T2,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2005?
+Q213,test,T0,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2006?
+Q213,test,T1,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2006?
+Q213,test,T2,no_facts,0,2,0,1,0,Which planet was reclassified as a dwarf planet by the IAU in 2006?
+Q219,test,T0,no_facts,0,1,0,1,0,What is the name of the black hole located at the center of our Solar System?
+Q219,test,T1,no_facts,0,1,0,1,0,What is the name of the black hole located at the center of our Solar System?
+Q219,test,T2,no_facts,0,1,0,1,0,What is the name of the black hole located at the center of our Solar System?
+Q22,test,T1,removed_by_time,23,1,0,1,1,"How many confirmed moons does Uranus have as of January, 2025?"
+Q229,dev-check,T0,needed_entity_missing,35,7,0,7,0,Which planets in our Solar System are visible to the naked eye from Earth without a telescope?
+Q229,dev-check,T1,needed_entity_missing,35,7,0,7,0,Which planets in our Solar System are visible to the naked eye from Earth without a telescope?
+Q229,dev-check,T2,needed_entity_missing,35,7,0,7,0,Which planets in our Solar System are visible to the naked eye from Earth without a telescope?
+Q23,test,T1,removed_by_time,23,1,0,1,1,How many confirmed moons does Uranus have as of 01/2024?
+Q23,test,T2,removed_by_time,23,1,0,1,1,How many confirmed moons does Uranus have as of 01/2024?
+Q232,test,T0,no_facts,0,6,0,5,0,Which IAU-recognized dwarf planets lie outside the Kuiper Belt?
+Q232,test,T1,no_facts,0,6,0,5,0,Which IAU-recognized dwarf planets lie outside the Kuiper Belt?
+Q232,test,T2,no_facts,0,6,0,5,0,Which IAU-recognized dwarf planets lie outside the Kuiper Belt?
+Q233,test,T0,needed_attribute_missing,14,9,0,5,5,Which confirmed dwarf planets have more than one known moon?
+Q233,test,T1,needed_attribute_missing,11,9,0,5,5,Which confirmed dwarf planets have more than one known moon?
+Q233,test,T2,needed_attribute_missing,11,9,0,5,5,Which confirmed dwarf planets have more than one known moon?
+Q235,test,T0,needed_entity_missing,1,8,0,8,0,Which planets in the Solar System have average surface or cloud-top temperatures hot enough to melt lead?
+Q235,test,T1,needed_entity_missing,1,8,0,8,0,Which planets in the Solar System have average surface or cloud-top temperatures hot enough to melt lead?
+Q235,test,T2,needed_entity_missing,1,8,0,8,0,Which planets in the Solar System have average surface or cloud-top temperatures hot enough to melt lead?
+Q238,test,T0,incomplete,68,14,2,7,1,Which planets in the Solar System have at least one moon larger than Earth's Moon?
+Q238,test,T1,incomplete,68,14,2,7,1,Which planets in the Solar System have at least one moon larger than Earth's Moon?
+Q238,test,T2,incomplete,68,14,2,7,1,Which planets in the Solar System have at least one moon larger than Earth's Moon?
+Q24,test,T1,removed_by_time,23,2,1,1,1,"What was Uranus's confirmed moon total as of February, 2025?"
+Q26,test,T1,removed_by_time,52,1,0,1,1,"How many confirmed moons does Neptune have as of July, 1989?"
+Q3,test,T1,removed_by_time,24,3,1,1,1,"How many of Saturn's moons were officially confirmed by February, 2023?"
+Q31,test,T1,removed_by_time,52,1,0,1,1,"How many confirmed moons does Neptune have as of September, 2003?"
+Q33,test,T1,removed_by_time,24,1,0,1,1,How many confirmed moons does Saturn have before 1980?
+Q34,test,T1,removed_by_time,24,1,0,1,1,How many confirmed moons does Saturn have as of 1980?
+Q35,test,T1,removed_by_time,24,1,0,1,1,How many confirmed moons does Saturn have as of 11/2021?
+Q35,test,T2,removed_by_time,24,1,0,1,1,How many confirmed moons does Saturn have as of 11/2021?
+Q36,test,T1,removed_by_time,24,1,0,1,1,What was Saturn's confirmed moon total as of 1981?
+Q37,test,T1,removed_by_time,24,1,0,1,1,"As of October 1990, Saturn had how many confirmed moons?"
+Q38,test,T1,removed_by_time,24,1,0,1,1,How many confirmed moons does Saturn have as of September 2019?
+Q39,test,T1,removed_by_time,24,1,0,1,1,What was the confirmed moon count for Saturn in October 2019?
+Q40,test,T1,removed_by_time,24,2,0,1,1,How many of Saturn's moons were officially confirmed by May 2023?
+Q41,test,T1,removed_by_time,40,1,0,1,1,How many confirmed natural satellites did Jupiter have as of March 2025?
+Q42,dev-check,T0,needed_entity_missing,1,41,0,8,0,Was Saturn still the planet with the most moons in our Solar System in March 2023?
+Q42,dev-check,T1,needed_entity_missing,1,41,0,8,0,Was Saturn still the planet with the most moons in our Solar System in March 2023?
+Q42,dev-check,T2,needed_entity_missing,1,41,0,8,0,Was Saturn still the planet with the most moons in our Solar System in March 2023?
+Q46,test,T1,removed_by_time,64,41,2,8,2,"Had Jupiter overtaken Saturn in moon count as of February, 2023?"
+Q47,test,T1,removed_by_time,40,1,0,1,1,How many moons of Jupiter had been confirmed as of April 2022?
+Q50,test,T0,incomplete,15,5,1,5,1,Was Pluto the largest dwarf planet by diameter recognized by the IAU as of 2025?
+Q50,test,T1,incomplete,11,5,1,5,1,Was Pluto the largest dwarf planet by diameter recognized by the IAU as of 2025?
+Q50,test,T2,incomplete,11,5,1,5,1,Was Pluto the largest dwarf planet by diameter recognized by the IAU as of 2025?
+Q52,test,T1,removed_by_time,11,2,1,1,1,Did the IAU still consider Pluto a planet in July 2006?
+Q58,test,T1,removed_by_time,7,3,1,1,1,Was Ceres classified as a planet when it was discovered in 1801?
+Q6,test,T1,removed_by_time,11,2,1,1,1,Is Pluto classified as a planet as of 2004?
+Q65,test,T1,removed_by_time,64,41,2,8,2,Which planet had more moons as of 2023: Saturn or Jupiter?
+Q71,test,T1,removed_by_time,24,41,8,8,8,List all planets in our Solar System that have more than 10 confirmed moons as of 2023.
+Q73,dev-check,T0,incomplete,39,8,1,8,1,Name all planets in our Solar System with surface gravity lower than Earth's.
+Q73,dev-check,T1,incomplete,39,8,1,8,1,Name all planets in our Solar System with surface gravity lower than Earth's.
+Q73,dev-check,T2,incomplete,39,8,1,8,1,Name all planets in our Solar System with surface gravity lower than Earth's.
+Q77,test,T1,removed_by_time,24,41,8,8,8,Which planets in our Solar System have the highest to lowest number of moons as of 2023?
+Q8,test,T1,removed_by_time,40,5,4,5,5,How many confirmed natural satellites did Jupiter have as of 1904?
+Q82,test,T1,removed_by_time,12,57,6,8,3,Which gas giants in our Solar System are less massive than Jupiter but have more moons than Uranus as of 2022?
+Q86,dev-check,T0,needed_entity_missing,211,2,0,1,0,How many planets are there in the Solar System as of 2022?
+Q86,dev-check,T1,needed_entity_missing,176,2,0,1,0,How many planets are there in the Solar System as of 2022?
+Q86,dev-check,T2,needed_entity_missing,176,2,0,1,0,How many planets are there in the Solar System as of 2022?
+Q9,test,T1,removed_by_time,40,5,4,5,5,How many moons of Jupiter had been confirmed as of January 1905?
+Q91,test,T0,needed_entity_missing,2,1,0,1,0,Which observatory network detected the first gravitational-wave event of 2019?
+Q91,test,T1,needed_entity_missing,2,1,0,1,0,Which observatory network detected the first gravitational-wave event of 2019?
+Q91,test,T2,needed_entity_missing,1,1,0,1,0,Which observatory network detected the first gravitational-wave event of 2019?
+Q92,test,T0,needed_entity_missing,1,1,0,1,0,Which observatory network announced new gravitational-wave detections in 2018?
+Q92,test,T1,needed_entity_missing,1,1,0,1,0,Which observatory network announced new gravitational-wave detections in 2018?
+Q92,test,T2,no_facts,0,1,0,1,0,Which observatory network announced new gravitational-wave detections in 2018?
+Q98,test,T0,incomplete,15,4,2,2,2,Which was the first identified Kuiper Belt Object discovered after 1992?
+Q98,test,T1,incomplete,14,4,2,2,2,Which was the first identified Kuiper Belt Object discovered after 1992?
+Q98,test,T2,incomplete,12,4,1,2,1,Which was the first identified Kuiper Belt Object discovered after 1992?

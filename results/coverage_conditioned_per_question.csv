@@ -497,7 +497,7 @@ A,S1,T1,S1-T1,Q65,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q66,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q67,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q68,grounded_correct,yes,yes,no,yes
-A,S1,T1,S1-T1,Q7,pure_factuality,yes,no,no,yes
+A,S1,T1,S1-T1,Q7,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q70,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q71,grounded_correct,yes,yes,no,yes
 A,S1,T1,S1-T1,Q73,abstain,yes,no,yes,no
@@ -1055,7 +1055,7 @@ A,S2,T1,S2-T1,Q96,grounded_correct,yes,yes,no,yes
 A,S2,T1,S2-T1,Q97,grounded_correct,yes,yes,no,yes
 A,S2,T1,S2-T1,Q98,grounded_correct,yes,yes,no,yes
 A,S2,T1,S2-T1,Q99,grounded_correct,yes,yes,no,yes
-A,S2,T2,S2-T2,Q1,grounded_correct,yes,yes,no,yes
+A,S2,T2,S2-T2,Q1,pure_factuality,yes,no,no,yes
 A,S2,T2,S2-T2,Q100,pure_faithfulness,yes,yes,no,yes
 A,S2,T2,S2-T2,Q101,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q102,grounded_correct,yes,yes,no,yes
@@ -1157,7 +1157,7 @@ A,S2,T2,S2-T2,Q229,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q23,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q230,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q232,grounded_correct,yes,yes,no,yes
-A,S2,T2,S2-T2,Q233,grounded_correct,yes,yes,no,yes
+A,S2,T2,S2-T2,Q233,pure_factuality,yes,no,no,yes
 A,S2,T2,S2-T2,Q235,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q236,grounded_correct,yes,yes,no,yes
 A,S2,T2,S2-T2,Q238,grounded_correct,yes,yes,no,yes
@@ -1859,7 +1859,7 @@ B,S0,none,S0,Q225,correct_no_evidence,yes,yes,no,yes
 B,S0,none,S0,Q227,correct_no_evidence,yes,yes,no,yes
 B,S0,none,S0,Q229,correct_no_evidence,yes,yes,no,yes
 B,S0,none,S0,Q23,correct_no_evidence,yes,yes,no,yes
-B,S0,none,S0,Q230,incorrect_no_evidence,yes,no,no,yes
+B,S0,none,S0,Q230,correct_no_evidence,yes,yes,no,yes
 B,S0,none,S0,Q232,incorrect_no_evidence,yes,no,no,yes
 B,S0,none,S0,Q233,correct_no_evidence,yes,yes,no,yes
 B,S0,none,S0,Q235,correct_no_evidence,yes,yes,no,yes

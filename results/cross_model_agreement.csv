@@ -1,10 +1,10 @@
 comparison,models,same_direction,same_decision,diff_A,diff_B,reject_A,reject_B
-RQ1-S0vsS2,A|B,yes,yes,-0.0398,-0.0739,no,no
-RQ1-S0vsS3,A|B,yes,yes,0.0682,0.0455,no,no
+RQ1-S0vsS2,A|B,yes,yes,-0.0398,-0.0682,no,no
+RQ1-S0vsS3,A|B,yes,yes,0.0682,0.0511,no,no
 RQ2-S2vsS3,A|B,yes,yes,0.1080,0.1193,yes,yes
 RQ3-S2-T0vsT1,A|B,yes,yes,0.0463,0.0093,no,no
-RQ3-S2-T0vsT2,A|B,no,yes,0.0185,0.0000,no,no
-RQ3-S2-T1vsT2,A|B,yes,yes,-0.0278,-0.0093,no,no
+RQ3-S2-T0vsT2,A|B,no,yes,0.0370,0.0000,no,no
+RQ3-S2-T1vsT2,A|B,yes,yes,-0.0093,-0.0093,no,no
 RQ3-S3-T0vsT1,A|B,yes,yes,0.3519,0.2963,yes,yes
 RQ3-S3-T0vsT2,A|B,no,yes,0.0370,-0.0278,no,no
 RQ3-S3-T1vsT2,A|B,yes,yes,-0.3148,-0.3241,yes,yes

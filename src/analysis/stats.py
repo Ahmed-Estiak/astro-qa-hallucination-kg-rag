@@ -107,7 +107,7 @@ def mcnemar(b: int, c: int) -> McNemarResult:
 
 
 def paired_difference_ci(a: int, b: int, c: int, d: int, level: float = 0.95) -> tuple[float, float, float]:
-    """Paired accuracy difference p_A − p_B with Newcombe's hybrid score CI (Newcombe 1998, method 10).
+    """Paired accuracy difference p_A − p_B with Newcombe's square-and-add (hybrid score) CI without continuity correction (Newcombe 1998, method 8).
 
     a = both correct, b = only A correct, c = only B correct, d = neither. Returns (diff, lo, hi).
     """

@@ -1,0 +1,13 @@
+model,system,tcond,arm,fact_covered,n,n_correct,majority_correct_rate
+A,S3,T0,S3-T0,no,28,6,0.2143
+A,S3,T0,S3-T0,yes,126,124,0.9841
+A,S3,T1,S3-T1,no,65,6,0.0923
+A,S3,T1,S3-T1,yes,89,87,0.9775
+A,S3,T2,S3-T2,no,32,4,0.1250
+A,S3,T2,S3-T2,yes,122,120,0.9836
+B,S3,T0,S3-T0,no,28,5,0.1786
+B,S3,T0,S3-T0,yes,126,118,0.9365
+B,S3,T1,S3-T1,no,65,8,0.1231
+B,S3,T1,S3-T1,yes,89,86,0.9663
+B,S3,T2,S3-T2,no,32,6,0.1875
+B,S3,T2,S3-T2,yes,122,120,0.9836

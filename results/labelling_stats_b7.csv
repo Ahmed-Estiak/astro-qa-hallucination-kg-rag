@@ -1,0 +1,12 @@
+system,split,runs,scorer_undecided,scorer_decided,changed_by_manual_check
+S0,dev-check,220,24,196,3
+S0,test,1540,135,1405,44
+S1,dev-check,660,60,600,0
+S1,test,4620,334,4286,179
+S2,dev-check,660,63,597,0
+S2,test,4620,338,4282,180
+S3,dev-check,660,21,639,9
+S3,test,4620,239,4381,177
+all,all,17600,1214,16386,592
+all,dev-check,2200,168,2032,12
+all,test,15400,1046,14354,580

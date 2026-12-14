@@ -1,0 +1,61 @@
+qid,split,empty_documents,other_sources_with_chunks,gold_type,gold,answer_in_other_sources
+Q1,test,W-U0719,32,number,80,found
+Q2,test,W-U0719,32,number,95,found
+Q3,test,W-U0569 W-U0719,22,number,83,found
+Q7,test,W-U0698,4,number,0.723 AU,found
+Q8,test,W-U0856 W-U0857,1,number,5,found
+Q9,test,W-U0856 W-U0857,1,number,6,found
+Q10,dev-tune,W-U0719,32,number,69,found
+Q11,test,W-U0719,32,number,80,found
+Q16,dev-check,W-U0719,32,number,79,found
+Q17,test,W-U0719,32,number,79,found
+Q18,dev-check,W-U0719,32,number,80,found
+Q35,test,W-U0569 W-U0719,22,number,83,found
+Q37,test,W-U0858,3,number,18,found
+Q38,test,W-U0569 W-U0719,22,number,62,found
+Q39,test,W-U0569 W-U0719,22,number,82,found
+Q40,test,W-U0569 W-U0719,22,number,146,found
+Q42,dev-check,W-U0569,7,yes_no,No,manual check
+Q45,dev-tune,W-U0569,20,name,Jupiter,found
+Q46,test,W-U0569,8,yes_no,Yes,manual check
+Q48,test,W-U0720 W-U0862,5,yes_no,No,manual check
+Q54,dev-tune,W-U0940,2,yes_no,No,manual check
+Q61,test,W-U0217 W-U0943,3,yes_no,No,manual check
+Q65,test,W-U0569,8,name,Saturn,found
+Q70,test,W-U0719,10,name,Jupiter,found
+Q71,test,W-U0569,8,set,Jupiter; Saturn; Uranus; Neptune,found
+Q72,dev-tune,W-U0719,22,set,Mars; Uranus; Neptune,found
+Q73,dev-check,W-U0541,9,set,Mercury; Venus; Mars; Uranus,found
+Q75,test,W-U0719,17,set,Jupiter; Saturn; Uranus; Neptune,found
+Q77,test,W-U0569,8,ordered_list,Saturn > Jupiter > Uranus > Neptune > Mars > Earth > Mercury = Venus,found
+Q82,test,W-U0569,8,set,Saturn,found
+Q85,test,W-U0720,4,false_premise,False premise: Neither,manual check
+Q89,test,W-U0863,5,name,Pluto,found
+Q92,test,W-U0884,3,name,LIGO–Virgo network,found
+Q110,test,W-U0541,5,name,Mercury,found
+Q111,test,W-U0221 W-U0318,3,name,Jupiter,found
+Q113,test,W-U0720 W-U0721,6,set,Ceres; Pluto; Eris; Haumea; Makemake,found
+Q118,test,W-U0836,3,name,Artemis program,found
+Q120,test,W-U0897,9,number,0,found
+Q123,test,W-U0942,8,number,2,found
+Q125,test,W-U0859 W-U0861 W-U0864,4,multi_part,Haumea; 2017,manual check
+Q129,test,W-U0703 W-U0704,11,multi_part,Yes; Eris,manual check
+Q133,test,W-U0756,5,name,Ceres,found
+Q135,test,W-U0702,6,multi_part,1 moon; (225088) Gonggong,manual check
+Q136,test,W-U0705,4,text,Smaller,manual check
+Q137,dev-tune,W-U0939,14,set,Eris; Haumea,found
+Q138,test,W-U0722,5,name,2003 UB313,found
+Q140,dev-tune,W-U0860,3,name,HD 189733 b,found
+Q142,test,W-U0865,9,yes_no,Yes,manual check
+Q149,test,W-U0866,3,number,14.32,found
+Q166,test,W-U0720 W-U0721,6,number,5,found
+Q168,dev-tune,W-U0569 W-U0719,22,number,274,found
+Q170,dev-check,W-U0863,2,number,2,found
+Q198,test,W-U0070,4,name,Joseph A. Walker,found
+Q199,test,W-U0301 W-U0952,9,set,Soviet space programme / Roscosmos; NASA; CMSA (China),found
+Q200,test,W-U0227,11,name,Earendel,found
+Q212,test,W-U0718 W-U0720,2,false_premise,False premise: No planet,manual check
+Q227,test,W-U0567,5,set,Venus; Uranus,found
+Q233,test,W-U0863,5,set,Pluto; Haumea,found
+Q238,test,W-U0938 W-U0941,20,set,Jupiter; Saturn,found
+Q242,test,W-U0528 W-U0542,22,set,Venus,found

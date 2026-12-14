@@ -15,16 +15,19 @@ table of Chapter 5. Section and table numbers below refer to the thesis.
 | Path | What it is |
 |---|---|
 | `data/questions.csv` | 220 questions with gold answer, aliases, match rule, validity date, reasoning types, temporal flag, sub-domain, source URLs and split (Ch. 3.1) |
-| `data/questions.freeze.json`, `data/split_assignments.csv`, `data/split_freeze_manifest.json`, `data/raw/split_input.csv` | Benchmark freeze, the frozen split (44 dev-tune, 22 dev-check, 154 test; held-out = dev-check + test = 176) and the split labels |
-| `data/kg/fact_bank.csv`, `data/kg/registry.csv` | KG fact bank (768 facts) and entity registry (307 entities) (Ch. 3.2; schema in Appendix C and `src/kg/schema.py`) |
+| `data/questions.freeze.json`, `data/split_assignments.csv`, `data/split_freeze_manifest.json`, `data/raw/split_input.csv` | Benchmark freeze, the frozen split (44 dev-tune, 22 dev-check, 154 test; evaluation set = dev-check + test = 176) and the split labels |
+| `data/kg/fact_bank.csv`, `data/kg/registry.csv` | KG fact bank (768 facts) and entity registry (273 entities in 40 categories; an entity in several categories has one row per category) (Ch. 3.2; schema in Appendix C and `src/kg/schema.py`) |
 | `data/kg/build/` | KG built from the fact bank (`triples.jsonl`, manifest with hashes) |
 | `data/source_url_union.csv` | All 1,028 source URLs; column `fact_ids` links KG facts to their sources |
 | `data/raw/source_urls.csv`, `data/raw/source_reliability_domains.csv`, `data/source_url_overrides.csv` | URL list and domain tiers used to fetch the corpus |
 | `data/corpus_manifest_web.csv`, `data/corpus_manifest_docs.csv` | Corpus manifests (URL, retrieval time, SHA-256, dates); **no page text** |
 | `data/corpus_provenance.csv` | Source of each corpus document: kind (web page, web PDF, local PDF, manually saved page), URL ids, file name of local PDFs and the questions it was collected for; **no page text** |
+| `data/model_check_questions.json` | The 20 questions of the small check used to choose the reasoning level (Ch. 4.1); not part of the benchmark |
+| `data/cancelled_questions.csv` | The 24 questions that were cancelled during the review of the benchmark (Ch. 3.1) |
 | `data/audit/s3_reviewed_fact_covered_final.csv` | Manual S3 Fact Covered and correctness labels per run (Ch. 4.3) |
-| `outputs/scored/scored_runs_final.csv` | All 17,600 held-out answers (2 models × 10 cells × 176 questions × 5 runs) with the manual correctness label, Fact Covered, manual S3 outcome and the judge verdict |
-| `results/` | Every CSV behind the Chapter 5 tables (held-out set) |
+| `outputs/scored/scored_runs_final.csv` | All 17,600 answers of the evaluation set (2 models × 10 cells × 176 questions × 5 runs) with the manual correctness label, Fact Covered, manual S3 outcome and the judge verdict |
+| `results/` | Every CSV behind the Chapter 5 tables (evaluation set) and the further numbers listed below |
+| `results/test_only/` | The same tables for the 154 test questions alone (Ch. 4.6, Ch. 5.3) |
 | `results/dev_check/`, `results/dev_tune/` | Inspection-only tables of Appendix E |
 | `prompts/` | Prompt v4 for S0 and for the grounded systems S1–S3 (Appendix A) |
 | `judge/` | Final judge instructions (G-Eval criterion) for S1/S2 and for S3 (Ch. 4.3, Appendix D) |
@@ -67,7 +70,8 @@ cp .env.example .env                                 # add GEMINI_API_KEY / OPEN
 All result tables can be recomputed from the scored runs:
 
 ```bash
-python scripts/results_package.py --out results_check            # held-out set → compare with results/
+python scripts/results_package.py --out results_check            # evaluation set → compare with results/
+python scripts/results_package.py --split test --out results_check/test_only
 python scripts/results_package.py --split dev-check --out results_check/dev_check
 ```
 
@@ -76,6 +80,29 @@ built the same way from the dev-tune scored runs, which are not included.)
 The package was built without matplotlib, so figures are skipped; with
 matplotlib installed the optional outcome figure fails after all tables have
 been written.
+
+### Further tables and numbers
+
+These scripts write the remaining CSVs in `results/`. Unless stated otherwise
+they need only the files of this repository.
+
+| Thesis | Script | Output in `results/` |
+|---|---|---|
+| Table 5.2 (correct runs per question) | `scripts/correct_runs_per_question.py` | `correct_runs_per_question.csv` |
+| Table 5.3 (length of the evidence) | `scripts/evidence_length.py` (needs the raw run files, not included) | `evidence_length_per_question.csv`, `evidence_length_summary.csv` |
+| Table 5.6 (RQ2 by reasoning type) and the power statement of Ch. 4.5 | `scripts/c20_c21_power_subgroups.py` | `rq2_types_ci.csv` |
+| Table 5.9 (change of the evidence between conditions) | `scripts/evidence_change_by_tcond.py` | `evidence_change_by_tcond.csv` |
+| Ch. 5.5, judge against the manual S3 labels by group | `scripts/s3_judge_agreement_split.py` | `s3_judge_agreement_split.csv` |
+| Ch. 5.6, causes of insufficient S3 evidence | `scripts/s3_insufficiency_causes.py` | `s3_insufficiency_causes.csv` |
+| Ch. 4.2.2, labelling statistics | `scripts/labelling_stats_b7.py` | `labelling_stats_b7.csv` |
+| Ch. 3.1.2, Q15 with the gold answer 12 | `scripts/q15_sensitivity.py` | `q15_sensitivity_cells.csv`, `q15_sensitivity_comparisons.csv` |
+| Ch. 3.3, corpus documents without chunks | `scripts/empty_documents_check.py` (needs the corpus, not included) | `empty_documents_facts.csv`, `empty_documents_questions.csv` |
+| Ch. 6.2, S3 fact delivery on dev-tune and the evaluation set | `scripts/s3_fact_delivery_by_split.py` (needs the dev-tune scored runs, not included) | `s3_fact_delivery_by_split.csv` |
+| Appendix E, Q27 with the gold answer 6 | `scripts/dev_tune_q27_sensitivity.py` (needs the dev-tune scored runs, not included) | `dev_tune_q27_sensitivity.csv` |
+
+`scripts/judge_abstention_reasons.py` lists how the judge treated the
+abstentions of S1 and S2 (Ch. 4.3); it needs the raw judge outputs, and its
+output is not included because it quotes the evidence.
 
 ## Re-running the pipeline (API calls)
 

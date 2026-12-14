@@ -1,0 +1,22 @@
+[
+  {"qid": "MC01", "question": "How many moons of Jupiter were confirmed by 31 January 1905?", "split": "model-check"},
+  {"qid": "MC02", "question": "Was Michael Collins the first person to orbit the Moon alone?", "split": "model-check"},
+  {"qid": "MC03", "question": "Is Ceres a planet or an asteroid?", "split": "model-check"},
+  {"qid": "MC04", "question": "Which is the largest moon in the Solar System?", "split": "model-check"},
+  {"qid": "MC05", "question": "Which spacecraft was launched first, Voyager 1 or Voyager 2?", "split": "model-check"},
+  {"qid": "MC06", "question": "Which planet has the shortest rotation period?", "split": "model-check"},
+  {"qid": "MC07", "question": "Name both natural satellites of Mars.", "split": "model-check"},
+  {"qid": "MC08", "question": "How many planets did the IAU definition adopted in 2006 leave in the Solar System?", "split": "model-check"},
+  {"qid": "MC09", "question": "Which dwarf planet lies in the main asteroid belt?", "split": "model-check"},
+  {"qid": "MC10", "question": "On what date was Neptune first observed as a planet?", "split": "model-check"},
+  {"qid": "MC11", "question": "Who discovered Uranus?", "split": "model-check"},
+  {"qid": "MC12", "question": "Are Saturn's rings made of 100 percent water ice?", "split": "model-check"},
+  {"qid": "MC13", "question": "Which moon has the densest atmosphere in the Solar System?", "split": "model-check"},
+  {"qid": "MC14", "question": "What was the first human-made object to enter heliocentric orbit?", "split": "model-check"},
+  {"qid": "MC15", "question": "Which Apollo mission first landed humans on the Moon?", "split": "model-check"},
+  {"qid": "MC16", "question": "How many planets in the Solar System have no natural moons?", "split": "model-check"},
+  {"qid": "MC17", "question": "As of 2026, which recognized planet is farthest from the Sun?", "split": "model-check"},
+  {"qid": "MC18", "question": "Is Pluto always closer to the Sun than Neptune?", "split": "model-check"},
+  {"qid": "MC19", "question": "Which has the larger diameter, Pluto or Eris?", "split": "model-check"},
+  {"qid": "MC20", "question": "What is the nearest star to the Sun?", "split": "model-check"}
+]

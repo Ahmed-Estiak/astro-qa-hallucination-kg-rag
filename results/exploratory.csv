@@ -7,7 +7,7 @@ A-RQ2-S2vsS3-Filtering,exploratory,RQ2-by-type,A,rt:Filtering,S2-T0,S3-T0,27,0,1
 A-RQ2-S2vsS3-List/Ranking,exploratory,RQ2-by-type,A,rt:List/Ranking,S2-T0,S3-T0,26,0,16,9,0,1,0.9615,0.6154,0.3462,0.1560,0.5307,exact,0.0000,0.0039,,
 A-RQ2-S2vsS3-Single-Entity Lookup,exploratory,RQ2-by-type,A,rt:Single-Entity Lookup,S2-T0,S3-T0,104,0,87,10,6,1,0.9327,0.8942,0.0385,-0.0399,0.1188,exact,6.0000,0.4545,,
 A-RQ2-S2vsS3-Temporal,exploratory,RQ2-by-type,A,rt:Temporal,S2-T0,S3-T0,108,0,82,17,6,3,0.9167,0.8148,0.1019,0.0156,0.1899,exact,6.0000,0.0347,,
-B-S0vsS1,exploratory,RQ1-secondary,B,all,S0,S1-T0,176,0,141,7,20,8,0.8409,0.9148,-0.0739,-0.1336,-0.0167,exact,7.0000,0.0192,,
+B-S0vsS1,exploratory,RQ1-secondary,B,all,S0,S1-T0,176,0,142,7,19,8,0.8466,0.9148,-0.0682,-0.1271,-0.0119,exact,7.0000,0.0290,,
 B-S1vsS2,exploratory,RQ2-secondary,B,all,S1-T0,S2-T0,176,0,158,3,3,12,0.9148,0.9148,0.0000,-0.0323,0.0323,exact,3.0000,1.0000,,
 B-RQ2-S2vsS3-Comparison,exploratory,RQ2-by-type,B,rt:Comparison,S2-T0,S3-T0,31,0,23,8,0,0,1.0000,0.7419,0.2581,0.0943,0.4325,exact,0.0000,0.0078,,
 B-RQ2-S2vsS3-False Premise,exploratory,RQ2-by-type,B,rt:False Premise,S2-T0,S3-T0,22,0,19,1,1,1,0.9091,0.9091,0.0000,-0.1682,0.1682,exact,1.0000,1.0000,,

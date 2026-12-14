@@ -1,0 +1,13 @@
+tcond,questions,n,n_sufficient,pct_sufficient,n_all_mapped_facts_sent,pct_all_mapped_facts_sent,mean_mapped_fact_recall_pct
+T0,dev-tune,44,44,100.0,44,100.0,100.0
+T0,evaluation set,176,141,80.1,112,63.6,71.8
+T0,test,154,126,81.8,101,65.6,74.5
+T0,dev-check,22,15,68.2,11,50.0,53.5
+T1,dev-tune,44,33,75.0,33,75.0,78.1
+T1,evaluation set,176,101,57.4,69,39.2,49.5
+T1,test,154,89,57.8,63,40.9,51.6
+T1,dev-check,22,12,54.5,6,27.3,34.2
+T2,dev-tune,44,44,100.0,38,86.4,92.5
+T2,evaluation set,176,137,77.8,88,50.0,60.0
+T2,test,154,122,79.2,80,51.9,62.1
+T2,dev-check,22,15,68.2,8,36.4,45.6

@@ -1,0 +1,25 @@
+system,group,n,pair,n_questions_changed,mean_items_added,mean_items_removed
+S1,"Temporal, explicit date",88,T0->T1,88,21.3,21.3
+S1,"Temporal, explicit date",88,T0->T2,83,10.5,10.5
+S1,"Temporal, current state",20,T0->T1,20,20.6,20.6
+S1,"Temporal, current state",20,T0->T2,0,0.0,0.0
+S1,non-Temporal,68,T0->T1,68,20.7,20.7
+S1,non-Temporal,68,T0->T2,0,0.0,0.0
+S1,all,176,T0->T1,176,21.0,21.0
+S1,all,176,T0->T2,83,5.2,5.2
+S2,"Temporal, explicit date",88,T0->T1,85,13.7,13.7
+S2,"Temporal, explicit date",88,T0->T2,84,13.5,13.5
+S2,"Temporal, current state",20,T0->T1,20,13.8,13.8
+S2,"Temporal, current state",20,T0->T2,0,0.0,0.0
+S2,non-Temporal,68,T0->T1,68,14.2,14.2
+S2,non-Temporal,68,T0->T2,0,0.0,0.0
+S2,all,176,T0->T1,173,13.9,13.9
+S2,all,176,T0->T2,84,6.7,6.7
+S3,"Temporal, explicit date",88,T0->T1,58,0.0,6.4
+S3,"Temporal, explicit date",88,T0->T2,68,0.0,7.1
+S3,"Temporal, current state",20,T0->T1,9,0.0,2.2
+S3,"Temporal, current state",20,T0->T2,11,0.0,2.5
+S3,non-Temporal,68,T0->T1,22,0.0,4.8
+S3,non-Temporal,68,T0->T2,22,0.0,4.8
+S3,all,176,T0->T1,89,0.0,5.3
+S3,all,176,T0->T2,101,0.0,5.7

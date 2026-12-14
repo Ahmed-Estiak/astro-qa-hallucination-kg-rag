@@ -1,0 +1,11 @@
+model,group,n_runs,judge_pass,judge_fail,agreement_with_manual_rule_pct,agreement_with_correctness_only_pct
+A,all runs except justified abstentions,2048,,,94.7,92.3
+A,"correct, facts sufficient (manual: supported)",1864,1806,58,96.9,
+A,"correct, facts not sufficient (manual: unsupported)",121,36,85,70.2,
+A,"incorrect, facts sufficient (manual: unsupported)",14,1,13,92.9,
+A,"incorrect, facts not sufficient (manual: unsupported)",49,13,36,73.5,
+B,all runs except justified abstentions,2059,,,92.9,93.4
+B,"correct, facts sufficient (manual: supported)",1819,1781,38,97.9,
+B,"correct, facts not sufficient (manual: unsupported)",143,77,66,46.2,
+B,"incorrect, facts sufficient (manual: unsupported)",44,9,35,79.5,
+B,"incorrect, facts not sufficient (manual: unsupported)",53,22,31,58.5,

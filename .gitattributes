@@ -1,0 +1,2 @@
+# Keep every file byte for byte as committed, so the SHA-256 values in the manifests match on any system.
+* -text

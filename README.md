@@ -24,8 +24,8 @@ table of Chapter 5. Section and table numbers below refer to the thesis.
 | `data/corpus_provenance.csv` | Source of each corpus document: kind (web page, web PDF, local PDF, manually saved page), URL ids, file name of local PDFs and the questions it was collected for; **no page text** |
 | `data/model_check_questions.json` | The 20 questions of the small check used to choose the reasoning level (Ch. 4.1); not part of the benchmark |
 | `data/cancelled_questions.csv` | The 24 questions that were cancelled during the review of the benchmark (Ch. 3.1) |
-| `data/audit/s3_reviewed_fact_covered_final.csv` | Manual S3 Fact Covered and correctness labels per run (Ch. 4.3) |
-| `outputs/scored/scored_runs_final.csv` | All 17,600 answers of the evaluation set (2 models × 10 cells × 176 questions × 5 runs) with the manual correctness label, Fact Covered, manual S3 outcome and the judge verdict |
+| `data/audit/s3_reviewed_fact_covered_final.csv` | Manual S3 evidence sufficiency (Fact Covered) and correctness labels per run (Ch. 4.3) |
+| `outputs/scored/scored_runs_final.csv` | All 17,600 answers of the evaluation set (2 models × 10 cells × 176 questions × 5 runs) with the manual correctness label, evidence sufficiency (Fact Covered), manual S3 outcome and the judge verdict |
 | `results/` | Every CSV behind the Chapter 5 tables (evaluation set) and the further numbers listed below |
 | `results/test_only/` | The same tables for the 154 test questions alone (Ch. 4.6, Ch. 5.3) |
 | `results/dev_check/`, `results/dev_tune/` | Inspection-only tables of Appendix E |
@@ -136,7 +136,7 @@ output is not included because it quotes the evidence.
 
 ## Labels
 
-All correctness labels and all S3 Fact Covered decisions were made by one
+All correctness labels and all S3 evidence sufficiency (Fact Covered) decisions were made by one
 annotator, the author. The judge verdicts come from the two models as
 described above.
 
